@@ -1,0 +1,31 @@
+{
+  "version": "14.0.0",
+  "sample_count": 200,
+  "metrics": {
+    "sample_count": 200,
+    "tp": 100,
+    "tn": 36,
+    "fp": 64,
+    "fn": 0,
+    "accuracy": 0.68,
+    "accuracy_ci_95": [
+      0.6125,
+      0.7407
+    ],
+    "precision": 0.6098,
+    "recall": 1.0,
+    "specificity": 0.36,
+    "false_positive_rate": 0.64,
+    "false_negative_rate": 0.0,
+    "f1": 0.7576,
+    "roc_auc": 0.9712,
+    "roc_auc_ci_95": [
+      0.9474,
+      0.995
+    ],
+    "decision_threshold": 0.45
+  },
+  "gates": {
+    "celebdf_auc_ge_0_85": true
+  }
+}

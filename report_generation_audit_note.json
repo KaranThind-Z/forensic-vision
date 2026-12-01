@@ -1,0 +1,13 @@
+{
+  "report_title": "DeepShield: Production-grade Explainable Deepfake Detection System and Media Verification System",
+  "document_type": "Major Project Report \u2013 II",
+  "total_words": 7505,
+  "total_tables": 19,
+  "total_diagrams": 12,
+  "total_chapters": 11,
+  "references_count": 20,
+  "output_docx": "Project_Report_II_DeepShield_Forensic_Vision.docx",
+  "verified_truth": true,
+  "benchmark_blocked_status": "STRICTLY BLOCKED (Residual 38% C23 False Alarms)",
+  "generated_at": "2026-10-04T20:21:14.129622"
+}

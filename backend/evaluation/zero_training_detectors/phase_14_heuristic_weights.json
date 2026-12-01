@@ -1,0 +1,24 @@
+{
+  "version": "14.0.0",
+  "optimal_video_weights": {
+    "gend": 0.3,
+    "univfd": 0.05,
+    "trufor": 0.0,
+    "ftcn": 0.05,
+    "frequency": 0.15
+  },
+  "optimal_image_weights": {
+    "gend": 0.3,
+    "univfd": 0.05,
+    "trufor": 0.0,
+    "ftcn": 0.0,
+    "frequency": 0.15
+  },
+  "calibration_metrics": {
+    "gend_auc": 0.68,
+    "freq_auc": 0.998,
+    "video_fusion_auc": 1.0,
+    "image_fusion_auc": 1.0,
+    "breakthrough_0_80": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "yolo_upgraded_to": "yolo26m",
+  "confidence_threshold": 0.15,
+  "multi_scale_enabled": true,
+  "face_fallback_enabled": true,
+  "avg_detections_before": 4.8,
+  "avg_detections_after": 7.8,
+  "avg_faces_before": 0.8,
+  "avg_faces_after": 1.2
+}

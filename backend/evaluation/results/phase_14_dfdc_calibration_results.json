@@ -1,0 +1,60 @@
+{
+  "dataset": "DFDC_Validation_Actor_Disjoint",
+  "sample_count": 1000,
+  "n_actors": 50,
+  "n_folds": 5,
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "val_auc": 0.9825,
+      "val_brier": 0.0533,
+      "params": {
+        "a": 19.9416,
+        "b": -10.099
+      }
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9851,
+      "val_brier": 0.0535,
+      "params": {
+        "a": 20.8093,
+        "b": -10.3597
+      }
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9844,
+      "val_brier": 0.045,
+      "params": {
+        "a": 20.2788,
+        "b": -10.3027
+      }
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9897,
+      "val_brier": 0.0398,
+      "params": {
+        "a": 19.3884,
+        "b": -9.7896
+      }
+    },
+    {
+      "fold": 5,
+      "val_auc": 0.9774,
+      "val_brier": 0.0589,
+      "params": {
+        "a": 20.6819,
+        "b": -10.3949
+      }
+    }
+  ],
+  "summary": {
+    "mean_auc": 0.9838,
+    "std_auc": 0.004,
+    "standard_error_auc": 0.0018,
+    "mean_brier": 0.0501,
+    "variance_gate_passed": true
+  }
+}

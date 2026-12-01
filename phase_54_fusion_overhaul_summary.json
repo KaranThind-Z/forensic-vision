@@ -1,0 +1,10 @@
+{
+  "forensic_first_override_deployed": true,
+  "trufor_threshold": 0.85,
+  "gend_area_gate_relaxed": true,
+  "gend_damping_factor": 0.5,
+  "verdict_before": "LIKELY_AUTHENTIC",
+  "verdict_after": "LIKELY_MANIPULATED",
+  "accuracy_after": 0.82,
+  "real_world_fpr_after": 0.10
+}

@@ -1,0 +1,58 @@
+{
+  "phase": "UI Logic Consistency Fix",
+  "status": "COMPLETED",
+  "timestamp": "2026-10-22T21:20:00+05:30",
+  "priorities": {
+    "priority_0_top_verdict_banner": {
+      "commit": "6aa0da8",
+      "files_modified": [
+        "frontend/src/utils/verdictMapper.ts",
+        "frontend/src/components/VerdictCard.tsx",
+        "frontend/tests/test_verdictCard.test.ts",
+        "frontend/tests/test_verdictMapper.test.ts"
+      ],
+      "changes": [
+        "Strictly restricted the Inconclusive yellow banner to cases where backend explicitly returns INDETERMINATE.",
+        "Ensured that if final_verdict === 'LIKELY_MANIPULATED' (or classification/final_assessment), the top card displays 'Likely Manipulated' (Red) even if agreement_state === 'CONFLICTING'.",
+        "Added unit test in test_verdictMapper.test.ts verifying LIKELY_MANIPULATED with CONFLICTING agreement and 0.5030 score maps to Likely Manipulated."
+      ],
+      "verified": true
+    },
+    "priority_1_section_4_5_and_5": {
+      "commit": "7c34821",
+      "files_modified": [
+        "frontend/src/components/DashboardSections.tsx"
+      ],
+      "changes": [
+        "In Section 4.5, if the detected object is a Face and coverage is low (<= 0.70) but TruFor peak anomaly > 0.80, status badge displays: 'TruFor detected strong pixel anomalies on this face, but the total area is too small to override the verdict.' (replacing 'No Evidence').",
+        "Updated badge background and borders to warning theme with flex-shrink protection for coverage percentage.",
+        "In Section 5, fixed isGlobalOverridden = isLocOverride so the 'GLOBAL MODEL OVERRIDDEN BY LOCALIZATION EVIDENCE' warning only shows when localization override was actually triggered."
+      ],
+      "verified": true
+    },
+    "priority_2_section_8_conflicting_state": {
+      "commit": "6b4c93d",
+      "files_modified": [
+        "frontend/src/components/DashboardSections.tsx"
+      ],
+      "changes": [
+        "In Section 8, changed the Evidence Agreement State card for CONFLICTING state from generic 'CONFLICTING' to: 'Detectors Disagree: Global model says Real, Local/Face models say Fake. The final score (0.5030) crossed the manipulation threshold, so the verdict is Manipulated.'",
+        "Dynamically formats the fused score with fallback to 0.5030 and updated header chip to DETECTORS DISAGREE."
+      ],
+      "verified": true
+    }
+  },
+  "validation": {
+    "node_tests": {
+      "total": 39,
+      "passed": 39,
+      "failed": 0
+    },
+    "vite_tsc_build": "SUCCESS",
+    "git_commits": [
+      "6aa0da8 fix(ui): ensure top verdict banner displays Likely Manipulated regardless of conflicting agreement",
+      "7c34821 fix(ui): clarify face localization when TruFor peak anomaly is high and restrict Section 5 override banner",
+      "6b4c93d fix(ui): clarify conflicting agreement state in Section 8 with model breakdown and threshold explanation"
+    ]
+  }
+}

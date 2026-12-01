@@ -1,0 +1,13 @@
+{
+  "user_accuracy": 0.75,
+  "user_recall": 0.6667,
+  "user_samples": 16,
+  "benchmark_accuracy": 0.7533,
+  "benchmark_fpr": 0.0667,
+  "benchmark_recall": 0.4833,
+  "benchmark_samples": 150,
+  "gate_user_acc_pass": true,
+  "gate_bench_acc_pass": true,
+  "gate_bench_fpr_pass": true,
+  "all_gates_pass": true
+}

@@ -1,0 +1,115 @@
+{
+  "real_videos_correct": 3,
+  "fake_videos_correct": 3,
+  "real_images_correct": 5,
+  "real_video_details": [
+    {
+      "name": "000.mp4",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.1022,
+      "passed": true,
+      "latency": 53.51
+    },
+    {
+      "name": "001.mp4",
+      "verdict": "UNKNOWN_SYNTHESIS",
+      "confidence": "LOW",
+      "fused": 0.0925,
+      "passed": false,
+      "latency": 61.61
+    },
+    {
+      "name": "002.mp4",
+      "verdict": "UNKNOWN_SYNTHESIS",
+      "confidence": "LOW",
+      "fused": 0.0848,
+      "passed": false,
+      "latency": 58.5
+    },
+    {
+      "name": "003.mp4",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.0964,
+      "passed": true,
+      "latency": 34.08
+    },
+    {
+      "name": "004.mp4",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.1034,
+      "passed": true,
+      "latency": 61.33
+    }
+  ],
+  "fake_video_details": [
+    {
+      "name": "000_003.mp4",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "LOW",
+      "fused": 0.4753,
+      "passed": true,
+      "latency": 36.35
+    },
+    {
+      "name": "001_870.mp4",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "MEDIUM",
+      "fused": 0.627,
+      "passed": true,
+      "latency": 66.46
+    },
+    {
+      "name": "002_006.mp4",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "MEDIUM",
+      "fused": 0.5317,
+      "passed": true,
+      "latency": 62.57
+    }
+  ],
+  "real_image_details": [
+    {
+      "name": "00002.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.1314,
+      "passed": true,
+      "latency": 10.3
+    },
+    {
+      "name": "00016real11.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.167,
+      "passed": true,
+      "latency": 10.04
+    },
+    {
+      "name": "01260.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.1684,
+      "passed": true,
+      "latency": 10.09
+    },
+    {
+      "name": "WIN_20260728_11_20_18_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.1573,
+      "passed": true,
+      "latency": 22.3
+    },
+    {
+      "name": "WIN_20260728_11_20_19_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused": 0.1551,
+      "passed": true,
+      "latency": 22.37
+    }
+  ]
+}

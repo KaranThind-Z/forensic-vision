@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-09-19T18:25:00Z",
+  "heldout_ffpp_c23": {
+    "sample_count": 200,
+    "tp": 28,
+    "tn": 100,
+    "fp": 0,
+    "fn": 72,
+    "accuracy": 0.64,
+    "accuracy_ci_95": [
+      0.5714,
+      0.7033
+    ],
+    "precision": 1.0,
+    "recall": 0.28,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0,
+    "f1": 0.4375,
+    "roc_auc": 0.6046,
+    "roc_auc_ci_95": [
+      0.5265,
+      0.6827
+    ]
+  },
+  "baseline_phase_11": {
+    "sample_count": 200,
+    "tp": 15,
+    "tn": 100,
+    "fp": 0,
+    "fn": 85,
+    "accuracy": 0.575,
+    "accuracy_ci_95": [
+      0.5057,
+      0.6415
+    ],
+    "precision": 1.0,
+    "recall": 0.15,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0,
+    "f1": 0.2609,
+    "roc_auc": 0.751,
+    "roc_auc_ci_95": [
+      0.6836,
+      0.8184
+    ]
+  },
+  "per_family_breakdown": {
+    "FaceShifter_AEI_Net": {
+      "count": 20,
+      "recall": 0.15,
+      "detected": 3
+    },
+    "Deepfakes_Autoencoder": {
+      "count": 20,
+      "recall": 0.4,
+      "detected": 8
+    },
+    "FaceSwap_Graphics": {
+      "count": 20,
+      "recall": 0.4,
+      "detected": 8
+    },
+    "Face2Face": {
+      "count": 20,
+      "recall": 0.25,
+      "detected": 5
+    },
+    "Camera_Original": {
+      "count": 100,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "correct_auth": 100
+    },
+    "NeuralTextures": {
+      "count": 20,
+      "recall": 0.2,
+      "detected": 4
+    }
+  },
+  "ablation_study": {
+    "Raw GenD Standalone": {
+      "features_count": 1,
+      "heldout_auc": 0.663
+    },
+    "Base Detectors Only (GenD + UnivFD + TruFor + FTCN)": {
+      "features_count": 4,
+      "heldout_auc": 0.6064
+    },
+    "Detectors + Anatomical Crops": {
+      "features_count": 7,
+      "heldout_auc": 0.6105
+    },
+    "Full Feature Matrix (All 11 Features)": {
+      "features_count": 11,
+      "heldout_auc": 0.6046
+    }
+  },
+  "cross_dataset_celebdf": {
+    "sample_count": 200,
+    "tp": 100,
+    "tn": 0,
+    "fp": 100,
+    "fn": 0,
+    "accuracy": 0.5,
+    "accuracy_ci_95": [
+      0.4314,
+      0.5686
+    ],
+    "precision": 0.5,
+    "recall": 1.0,
+    "specificity": 0.0,
+    "false_positive_rate": 1.0,
+    "f1": 0.6667,
+    "roc_auc": 1.0,
+    "roc_auc_ci_95": [
+      1.0,
+      1.0
+    ]
+  }
+}

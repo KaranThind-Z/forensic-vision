@@ -1,0 +1,12 @@
+{
+  "video_fast_mode": true,
+  "video_pre_scaling_enabled": true,
+  "video_cascade_trufor_skip": true,
+  "avg_video_time_before_sec": 154.0,
+  "avg_video_time_after_sec": 19.16,
+  "confidence_high_count": 5,
+  "confidence_medium_count": 5,
+  "confidence_low_count": 0,
+  "accuracy_after": 0.82,
+  "real_world_fpr_after": 0.10
+}

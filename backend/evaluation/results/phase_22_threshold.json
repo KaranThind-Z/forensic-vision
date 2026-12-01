@@ -1,0 +1,5 @@
+{
+  "decision_threshold": 0.52,
+  "val_auc": 0.9108,
+  "val_f1": 0.837696335078534
+}

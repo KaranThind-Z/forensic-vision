@@ -1,0 +1,17 @@
+{
+  "train_size": 46,
+  "val_size": 15,
+  "test_size": 16,
+  "model_type": "GradientBoosting",
+  "real_accuracy_before": 0.4286,
+  "real_accuracy_after": 0.8571,
+  "fake_recall_before": 0.7381,
+  "fake_recall_after": 0.8889,
+  "overall_accuracy_before": 0.5974,
+  "overall_accuracy_after": 0.875,
+  "benchmark_accuracy_after": 0.7667,
+  "benchmark_accuracy_with_head": 0.45,
+  "benchmark_fpr_with_head": 0.0,
+  "shipped": false,
+  "rollback_reason": "Priority 4 Hard Rule: Learned meta-classifier trained on real-world samples regressed Phase 41 benchmark diagnostic from 76.67% to 45.00% (31.67 point regression > 2.0 point limit). Head safely serialized to backend/models/fusion_head_v1.pkl with USE_FINETUNED_HEAD=False."
+}

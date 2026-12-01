@@ -1,0 +1,410 @@
+{
+  "manifest_name": "FaceForensics++ C23 20-Sample Benchmark Pilot Manifest",
+  "manifest_version": "1.0.0",
+  "description": "Controlled 20-sample pilot (10 AUTHENTIC, 10 MANIPULATED across 6 manipulation families) from real FaceForensics++ C23 media.",
+  "dataset_source": "FaceForensics++",
+  "dataset_version": "C23",
+  "acquisition_date": "2026-09-13",
+  "entries": [
+    {
+      "sample_id": "FFPP_C23_ORIG_000",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/000.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "0e51b9b46acc7eaeca62022e1b869541406d2ca887cd401dcc03cc5db28bc8ed",
+      "metadata": {
+        "frame_count": 396,
+        "file_size_mb": 0.85,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_001",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/001.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "dae9a32342131ab7361082228035c303cd2b9b3f6b7da4052ea690e26c8770d6",
+      "metadata": {
+        "frame_count": 460,
+        "file_size_mb": 2.78,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_002",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/002.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "de1255946b86a3045d5747b38d69f56de1fa5d2eb5e2ec8276451888f41748c0",
+      "metadata": {
+        "frame_count": 693,
+        "file_size_mb": 2.02,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_003",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/003.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "ceb791c999342cc2bc06136d61ded45f52e3e1af1f1dd2a6e091478012cb512d",
+      "metadata": {
+        "frame_count": 303,
+        "file_size_mb": 0.58,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_004",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/004.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "0cfa78bae0795125d33ed4aefbf8bb2d081baf4d18d1b46b11840bb96af3717a",
+      "metadata": {
+        "frame_count": 309,
+        "file_size_mb": 1.2,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_005",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/005.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "720x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "130aa380bd35c326fc7080370a030e06a32920d88675d11647677ffb6b0e30cb",
+      "metadata": {
+        "frame_count": 385,
+        "file_size_mb": 1.51,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_006",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/006.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "581ad4825e104e2a34daf865de5deb83a943bf4cbefb0bbeec896647f15b743b",
+      "metadata": {
+        "frame_count": 310,
+        "file_size_mb": 0.82,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_007",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/007.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "600x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "88994bbd1e1a77a4a41c8c13c63b596d21caf2005944bca6d985ef40c3ef47ab",
+      "metadata": {
+        "frame_count": 505,
+        "file_size_mb": 1.02,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_008",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/008.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "b2bf7a47ad63091730b9aaeeeb658fac3953af501084c3a6943cdb25513d6fe5",
+      "metadata": {
+        "frame_count": 637,
+        "file_size_mb": 0.99,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_009",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/009.mp4",
+      "media_type": "video",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "825a2a3155cc858cc865f9e75f1a7226cfc819bdd2580e712452b8c31b0cc736",
+      "metadata": {
+        "frame_count": 588,
+        "file_size_mb": 0.74,
+        "codec": "h264",
+        "category": "original"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_DEEPFAKES_000_003",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/000_003.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Deepfakes_Autoencoder",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_000",
+      "sha256_hash": "6e83d0e0c51a0f7cdf2db48f796617db43148b3390011555dfa758f2b7ab811b",
+      "metadata": {
+        "frame_count": 396,
+        "file_size_mb": 0.85,
+        "codec": "h264",
+        "category": "Deepfakes"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_DEEPFAKES_001_870",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/001_870.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Deepfakes_Autoencoder",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_001",
+      "sha256_hash": "dabb11cf7e619f74a9b63ce895646e64780bfcea816b4e034d47ef4d23415982",
+      "metadata": {
+        "frame_count": 460,
+        "file_size_mb": 2.74,
+        "codec": "h264",
+        "category": "Deepfakes"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_DFD_01_02__meeting_serious__YVGY8LOK",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/DeepFakeDetection/01_02__meeting_serious__YVGY8LOK.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Google_Jigsaw_DFD",
+      "resolution": "1920x1080",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "00b1565e2e0816e32f7b552bab09e1cec49b82d3550ef25bfa8c604d100f7c44",
+      "metadata": {
+        "frame_count": 1044,
+        "file_size_mb": 6.43,
+        "codec": "h264",
+        "category": "DeepFakeDetection"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_DFD_01_02__outside_talking_still_laughing__YVGY8LOK",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/DeepFakeDetection/01_02__outside_talking_still_laughing__YVGY8LOK.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Google_Jigsaw_DFD",
+      "resolution": "1920x1080",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": null,
+      "sha256_hash": "3d925d4db8a962161bacebd024d7ce5f97d4d22555ab34b8898d633c0c4a5131",
+      "metadata": {
+        "frame_count": 727,
+        "file_size_mb": 5.05,
+        "codec": "h264",
+        "category": "DeepFakeDetection"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_FACE2FACE_000_003",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/000_003.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "expression_reenactment",
+      "generator_family": "Face2Face",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_000",
+      "sha256_hash": "9da2e69ad26986215b4aa8032ab38d965f9c64dcd8042257b68b8ed4fd55f08e",
+      "metadata": {
+        "frame_count": 303,
+        "file_size_mb": 0.64,
+        "codec": "h264",
+        "category": "Face2Face"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_FACE2FACE_001_870",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/001_870.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "expression_reenactment",
+      "generator_family": "Face2Face",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_001",
+      "sha256_hash": "306e2daf32f10660bdb9adab2cd2b7974ff3d3a75cfff02b37e7d6cc3df1a929",
+      "metadata": {
+        "frame_count": 604,
+        "file_size_mb": 3.51,
+        "codec": "h264",
+        "category": "Face2Face"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_FACESHIFTER_000_003",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/000_003.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "FaceShifter_AEI_Net",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_000",
+      "sha256_hash": "3656f2e67243053af5b998f0b5020b65309309ab725a074105747952d51f9e5f",
+      "metadata": {
+        "frame_count": 396,
+        "file_size_mb": 0.85,
+        "codec": "h264",
+        "category": "FaceShifter"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_FACESWAP_000_003",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/000_003.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "FaceSwap_Graphics",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_000",
+      "sha256_hash": "8c1f22494178f5bcabec840234b9568de69bd0cb795737865496a1b56264bde5",
+      "metadata": {
+        "frame_count": 303,
+        "file_size_mb": 0.69,
+        "codec": "h264",
+        "category": "FaceSwap"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_FACESWAP_001_870",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/001_870.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "FaceSwap_Graphics",
+      "resolution": "1280x720",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_001",
+      "sha256_hash": "d425d169a201734adcf7f73dc8f5354e1493727f9f517200910bab6f33f9edd2",
+      "metadata": {
+        "frame_count": 460,
+        "file_size_mb": 2.77,
+        "codec": "h264",
+        "category": "FaceSwap"
+      }
+    },
+    {
+      "sample_id": "FFPP_C23_NEURALTEXTURES_000_003",
+      "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/000_003.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "expression_reenactment",
+      "generator_family": "NeuralTextures",
+      "resolution": "640x480",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "parent_sample_id": "FFPP_C23_ORIG_000",
+      "sha256_hash": "81a7301ff18885c769f9f9284b2bcd1eecb035a61e23c4dbc527a17146742b7f",
+      "metadata": {
+        "frame_count": 303,
+        "file_size_mb": 0.62,
+        "codec": "h264",
+        "category": "NeuralTextures"
+      }
+    }
+  ]
+}

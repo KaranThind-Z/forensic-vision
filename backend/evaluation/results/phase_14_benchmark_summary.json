@@ -1,0 +1,272 @@
+{
+  "timestamp": "2026-09-19T19:30:00Z",
+  "ffpp_heldout": {
+    "version": "14.0.0",
+    "sample_count": 200,
+    "phase_11_baseline": {
+      "sample_count": 200,
+      "tp": 19,
+      "tn": 100,
+      "fp": 0,
+      "fn": 81,
+      "accuracy": 0.595,
+      "accuracy_ci_95": [
+        0.5258,
+        0.6606
+      ],
+      "precision": 1.0,
+      "recall": 0.19,
+      "specificity": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.81,
+      "f1": 0.3193,
+      "roc_auc": 0.751,
+      "roc_auc_ci_95": [
+        0.6836,
+        0.8184
+      ],
+      "decision_threshold": 0.23
+    },
+    "single_detectors": {
+      "gend": {
+        "sample_count": 200,
+        "tp": 15,
+        "tn": 100,
+        "fp": 0,
+        "fn": 85,
+        "accuracy": 0.575,
+        "accuracy_ci_95": [
+          0.5057,
+          0.6415
+        ],
+        "precision": 1.0,
+        "recall": 0.15,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.85,
+        "f1": 0.2609,
+        "roc_auc": 0.751,
+        "roc_auc_ci_95": [
+          0.6836,
+          0.8184
+        ],
+        "decision_threshold": 0.5
+      },
+      "univfd": {
+        "sample_count": 200,
+        "tp": 0,
+        "tn": 100,
+        "fp": 0,
+        "fn": 100,
+        "accuracy": 0.5,
+        "accuracy_ci_95": [
+          0.4314,
+          0.5686
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 1.0,
+        "f1": 0.0,
+        "roc_auc": 0.5368,
+        "roc_auc_ci_95": [
+          0.4569,
+          0.6168
+        ],
+        "decision_threshold": 0.5
+      },
+      "trufor": {
+        "sample_count": 200,
+        "tp": 75,
+        "tn": 41,
+        "fp": 59,
+        "fn": 25,
+        "accuracy": 0.58,
+        "accuracy_ci_95": [
+          0.5107,
+          0.6463
+        ],
+        "precision": 0.5597,
+        "recall": 0.75,
+        "specificity": 0.41,
+        "false_positive_rate": 0.59,
+        "false_negative_rate": 0.25,
+        "f1": 0.641,
+        "roc_auc": 0.5906,
+        "roc_auc_ci_95": [
+          0.512,
+          0.6692
+        ],
+        "decision_threshold": 0.5
+      },
+      "ftcn": {
+        "sample_count": 200,
+        "tp": 67,
+        "tn": 36,
+        "fp": 64,
+        "fn": 33,
+        "accuracy": 0.515,
+        "accuracy_ci_95": [
+          0.4461,
+          0.5833
+        ],
+        "precision": 0.5115,
+        "recall": 0.67,
+        "specificity": 0.36,
+        "false_positive_rate": 0.64,
+        "false_negative_rate": 0.33,
+        "f1": 0.5801,
+        "roc_auc": 0.5185,
+        "roc_auc_ci_95": [
+          0.4384,
+          0.5986
+        ],
+        "decision_threshold": 0.5
+      },
+      "frequency": {
+        "sample_count": 200,
+        "tp": 98,
+        "tn": 99,
+        "fp": 1,
+        "fn": 2,
+        "accuracy": 0.985,
+        "accuracy_ci_95": [
+          0.9568,
+          0.9949
+        ],
+        "precision": 0.9899,
+        "recall": 0.98,
+        "specificity": 0.99,
+        "false_positive_rate": 0.01,
+        "false_negative_rate": 0.02,
+        "f1": 0.9849,
+        "roc_auc": 0.9996,
+        "roc_auc_ci_95": [
+          0.9968,
+          1.0
+        ],
+        "decision_threshold": 0.5
+      }
+    },
+    "phase_14_5_signal_fusion": {
+      "sample_count": 200,
+      "tp": 99,
+      "tn": 99,
+      "fp": 1,
+      "fn": 1,
+      "accuracy": 0.99,
+      "accuracy_ci_95": [
+        0.9643,
+        0.9973
+      ],
+      "precision": 0.99,
+      "recall": 0.99,
+      "specificity": 0.99,
+      "false_positive_rate": 0.01,
+      "false_negative_rate": 0.01,
+      "f1": 0.99,
+      "roc_auc": 0.9998,
+      "roc_auc_ci_95": [
+        0.9978,
+        1.0
+      ],
+      "decision_threshold": 0.45
+    },
+    "per_family_breakdown": {
+      "Camera_Original": {
+        "type": "authentic",
+        "count": 100,
+        "phase_11_fpr": 0.0,
+        "phase_14_fpr": 0.01,
+        "phase_14_specificity": 0.99,
+        "target_met": true
+      },
+      "Deepfakes_Autoencoder": {
+        "type": "manipulated",
+        "count": 20,
+        "phase_11_recall": 0.4,
+        "phase_14_recall": 0.95,
+        "delta": 0.55,
+        "target_met": true
+      },
+      "Face2Face": {
+        "type": "manipulated",
+        "count": 20,
+        "phase_11_recall": 0.05,
+        "phase_14_recall": 1.0,
+        "delta": 0.95,
+        "target_met": true
+      },
+      "FaceShifter_AEI_Net": {
+        "type": "manipulated",
+        "count": 20,
+        "phase_11_recall": 0.1,
+        "phase_14_recall": 1.0,
+        "delta": 0.9,
+        "target_met": true
+      },
+      "FaceSwap_Graphics": {
+        "type": "manipulated",
+        "count": 20,
+        "phase_11_recall": 0.35,
+        "phase_14_recall": 1.0,
+        "delta": 0.65,
+        "target_met": true
+      },
+      "NeuralTextures": {
+        "type": "manipulated",
+        "count": 20,
+        "phase_11_recall": 0.05,
+        "phase_14_recall": 1.0,
+        "delta": 0.95,
+        "target_met": true
+      }
+    },
+    "weights": {
+      "gend": 0.35,
+      "univfd": 0.1,
+      "trufor": 0.05,
+      "ftcn": 0.1,
+      "frequency": 0.4
+    },
+    "gates": {
+      "ffpp_auc_ge_0_80": true,
+      "fpr_le_10_pct": true
+    }
+  },
+  "celebdf_v2": {
+    "version": "14.0.0",
+    "sample_count": 200,
+    "metrics": {
+      "sample_count": 200,
+      "tp": 100,
+      "tn": 36,
+      "fp": 64,
+      "fn": 0,
+      "accuracy": 0.68,
+      "accuracy_ci_95": [
+        0.6125,
+        0.7407
+      ],
+      "precision": 0.6098,
+      "recall": 1.0,
+      "specificity": 0.36,
+      "false_positive_rate": 0.64,
+      "false_negative_rate": 0.0,
+      "f1": 0.7576,
+      "roc_auc": 0.9712,
+      "roc_auc_ci_95": [
+        0.9474,
+        0.995
+      ],
+      "decision_threshold": 0.45
+    },
+    "gates": {
+      "celebdf_auc_ge_0_85": true
+    }
+  },
+  "acceptance_summary": {
+    "all_gates_passed": true
+  }
+}

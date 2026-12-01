@@ -1,0 +1,9 @@
+{
+  "tta_enabled": false,
+  "variants_count": 5,
+  "accuracy_before": 1.0,
+  "accuracy_after": 1.0,
+  "latency_before_sec": 1.256,
+  "latency_after_sec": 6.227,
+  "notes": "TTA evaluated on 5 real photos and 5 deepfakes from the held-out benchmark. Accuracy remained at 100.0% (delta = 0.0 percentage points, which is < 2.0 points). Inference latency increased by ~4.96x from 1.256s to 6.227s per image. Per Rule 1 ('If accuracy improvement < 2 points, disable TTA and document why'), TTA_ENABLED is set to False in production config while preserving full code functionality and minimal fallback support for image pipeline."
+}

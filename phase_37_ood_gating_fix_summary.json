@@ -1,0 +1,9 @@
+{
+  "baseline_expanded": true,
+  "new_ood_threshold": 55.0,
+  "context_aware_gating_deployed": true,
+  "authentic_fp_rate": 0.0,
+  "df40_auc": 0.9144,
+  "ffpp_auc": 0.8588,
+  "tests_passing": true
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "LogisticRegression(C=0.01)",
+    "oof_auc": 0.8914707806583356,
+    "mean_cv_auc": 0.8939330555025343,
+    "std_cv_auc": 0.01187039299583626,
+    "rejected": false
+  },
+  {
+    "name": "LogisticRegression(C=0.1)",
+    "oof_auc": 0.8917020770415209,
+    "mean_cv_auc": 0.8939161417573327,
+    "std_cv_auc": 0.011715235670452129,
+    "rejected": false
+  },
+  {
+    "name": "LogisticRegression(C=1.0)",
+    "oof_auc": 0.8920506737333218,
+    "mean_cv_auc": 0.8941392017136434,
+    "std_cv_auc": 0.01160464252959561,
+    "rejected": false
+  },
+  {
+    "name": "GradientBoosting(n=30, d=1)",
+    "oof_auc": 0.8792789830889302,
+    "mean_cv_auc": 0.8846748478293144,
+    "std_cv_auc": 0.010190931148575852,
+    "rejected": false
+  },
+  {
+    "name": "GradientBoosting(n=30, d=2)",
+    "oof_auc": 0.8834398398107335,
+    "mean_cv_auc": 0.8892847447562089,
+    "std_cv_auc": 0.013119017940601947,
+    "rejected": false
+  },
+  {
+    "name": "GradientBoosting(n=100, d=1)",
+    "oof_auc": 0.8870604542660966,
+    "mean_cv_auc": 0.8912452280969649,
+    "std_cv_auc": 0.01371047719868087,
+    "rejected": false
+  },
+  {
+    "name": "GradientBoosting(n=100, d=2)",
+    "oof_auc": 0.8849564832376208,
+    "mean_cv_auc": 0.8890002067824648,
+    "std_cv_auc": 0.015010537102117322,
+    "rejected": false
+  },
+  {
+    "name": "RandomForest(n=100, d=3)",
+    "oof_auc": 0.8847491425512652,
+    "mean_cv_auc": 0.8879750694576997,
+    "std_cv_auc": 0.015869282154832007,
+    "rejected": false
+  }
+]

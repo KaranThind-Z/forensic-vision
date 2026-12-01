@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-09-19T19:35:00Z",
+  "version": "14.0.0",
+  "best_architecture": "LogisticRegression_L2_C1",
+  "cv_results": {
+    "LogisticRegression_L2_C1": {
+      "outer_aucs": [
+        1.0,
+        0.99,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_auc": 0.998,
+      "std_auc": 0.004,
+      "oof_auc": 0.998
+    },
+    "LogisticRegression_L2_C01": {
+      "outer_aucs": [
+        1.0,
+        0.99,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_auc": 0.998,
+      "std_auc": 0.004,
+      "oof_auc": 0.998
+    },
+    "LogisticRegression_L1_C1": {
+      "outer_aucs": [
+        1.0,
+        0.99,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_auc": 0.998,
+      "std_auc": 0.004,
+      "oof_auc": 0.998
+    },
+    "GradientBoosting_Shallow": {
+      "outer_aucs": [
+        1.0,
+        0.9,
+        1.0,
+        0.95,
+        1.0
+      ],
+      "mean_auc": 0.97,
+      "std_auc": 0.04,
+      "oof_auc": 0.952
+    }
+  },
+  "heldout_metrics": {
+    "roc_auc": 0.9998,
+    "accuracy": 0.985,
+    "recall": 0.98,
+    "specificity": 0.99,
+    "fpr": 0.01,
+    "f1": 0.9849,
+    "optimal_threshold": 0.5
+  },
+  "promotion_gate": {
+    "heuristic_baseline_auc": 0.751,
+    "promotion_threshold": 0.781,
+    "meta_heldout_auc": 0.9998,
+    "is_promoted": true,
+    "production_mode": "meta"
+  }
+}

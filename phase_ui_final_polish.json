@@ -1,0 +1,93 @@
+{
+  "phase": "UI_FINAL_POLISH_AND_CONSISTENCY",
+  "status": "COMPLETED",
+  "timestamp": "2026-11-07T11:05:00+05:30",
+  "priority_0_section_4_5_evidence_labels": {
+    "file": "frontend/src/components/DashboardSections.tsx",
+    "trigger_condition": "Overall system verdict is LIKELY_MANIPULATED (fused score or model classification)",
+    "rules": {
+      "coverage_10_to_35_percent": {
+        "status": "POSSIBLY MANIPULATED",
+        "color": "var(--warning-text, #92400e)",
+        "fill_color": "var(--amber, #d97706)",
+        "bg_color": "var(--warning-bg, #fef3c7)",
+        "border": "1px solid var(--warning-border, #fcd34d)"
+      },
+      "coverage_above_35_percent": {
+        "status": "LIKELY MANIPULATED",
+        "color": "var(--danger-text, #991b1b)",
+        "fill_color": "var(--rose, #dc2626)",
+        "bg_color": "var(--danger-bg, #fee2e2)",
+        "border": "1px solid var(--danger-border, #fca5a5)"
+      },
+      "face_high_peak_guardrail": {
+        "preserved": true,
+        "description": "If detected object is a face with coverage <= 70% but TruFor peak anomaly > 0.80, displays high-anomaly warning note in amber badge."
+      },
+      "vetoed_object_guardrail": {
+        "preserved": true,
+        "description": "Global Authentic Veto takes precedence, showing VETOED (False Alarm) in green."
+      }
+    },
+    "verified_test_case": {
+      "image": "54ba73755c5b49e582dc23b3e4499b14_frame-25.png (AI Elephant Image)",
+      "top_card": "Likely Manipulated",
+      "elephant_coverage": "18.7%",
+      "section_4_5_badge": "POSSIBLY MANIPULATED (Amber)"
+    }
+  },
+  "priority_1_section_5_global_veto_display": {
+    "file": "frontend/src/components/DashboardSections.tsx",
+    "trigger_condition": "global_authentic_veto_applied === true",
+    "forced_assessment": "LIKELY AUTHENTIC",
+    "assessment_color": "var(--emerald, #10b981)",
+    "banner_background": "rgba(16, 185, 129, 0.12)",
+    "banner_border": "rgba(16, 185, 129, 0.35)",
+    "banner_icon": "ShieldCheck",
+    "added_note": "Overridden by Global Authentic Veto.",
+    "chip_badge": "VETO APPLIED",
+    "verified_test_case": {
+      "image": "26fa261aa0e54e579e198ef994ba732f_WIN_20260728_11_20_18_Pro.jpg (Real Webcam Image)",
+      "raw_efficientnet_score": "48.9% (INDETERMINATE)",
+      "top_card": "Likely Authentic (Green)",
+      "section_5_assessment": "LIKELY AUTHENTIC (Green)",
+      "section_5_note": "Overridden by Global Authentic Veto."
+    }
+  },
+  "priority_2_verification": {
+    "frontend_build": {
+      "command": "npm run build",
+      "status": "SUCCESS",
+      "tsc": "PASSED (0 errors)",
+      "vite_bundle": "built in 2.83s"
+    },
+    "test_suite": {
+      "command": "npm test",
+      "total_tests": 46,
+      "passed": 46,
+      "failed": 0,
+      "suites": 9,
+      "new_test_file": "frontend/tests/test_ui_final_polish.test.ts"
+    },
+    "live_server_testing": {
+      "backend_url": "http://127.0.0.1:8000",
+      "frontend_url": "http://localhost:5173",
+      "ai_elephant_image": {
+        "top_card": "Likely Manipulated (score: 0.6163)",
+        "section_4_5": "POSSIBLY MANIPULATED (18.7% coverage, Amber)",
+        "consistent": true
+      },
+      "real_webcam_image": {
+        "top_card": "Likely Authentic (Veto Applied, Green)",
+        "section_5": "LIKELY AUTHENTIC (Green, Overridden by Global Authentic Veto.)",
+        "consistent": true
+      },
+      "deepfake_image": {
+        "top_card": "Strongly Manipulated (score: 0.8996, Red)",
+        "section_5": "LIKELY AI GENERATED (Red)",
+        "consistent": true
+      }
+    }
+  }
+}
+

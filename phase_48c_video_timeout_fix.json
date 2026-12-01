@@ -1,0 +1,7 @@
+{
+  "uvicorn_timeout_updated": true,
+  "video_endpoint_offloaded": true,
+  "frontend_timeout_added": true,
+  "video_fast_mode_available": true,
+  "recommended_run_command": "uvicorn app.main:app --host 127.0.0.1 --port 8000 --timeout-keep-alive 600 --timeout-graceful-shutdown 60"
+}

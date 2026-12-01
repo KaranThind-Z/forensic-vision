@@ -1,0 +1,7 @@
+{
+  "localization_model": "DeCLIP",
+  "localization_model_loaded": true,
+  "objects_with_coverage_computed": true,
+  "ui_section_added": true,
+  "tests_passing": true
+}

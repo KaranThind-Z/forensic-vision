@@ -1,0 +1,53 @@
+[
+  {
+    "model_name": "LogisticRegression",
+    "best_params": {
+      "C": 0.01
+    },
+    "mean_auc": 0.765,
+    "std_auc": 0.0305,
+    "fold_aucs": [
+      0.7311,
+      0.8092,
+      0.7452,
+      0.7465,
+      0.7933
+    ],
+    "std_acceptable": true
+  },
+  {
+    "model_name": "GradientBoosting",
+    "best_params": {
+      "n_estimators": 100,
+      "max_depth": 2,
+      "learning_rate": 0.05
+    },
+    "mean_auc": 0.7787,
+    "std_auc": 0.0256,
+    "fold_aucs": [
+      0.7583,
+      0.7917,
+      0.8149,
+      0.7424,
+      0.7861
+    ],
+    "std_acceptable": true
+  },
+  {
+    "model_name": "RandomForest",
+    "best_params": {
+      "n_estimators": 100,
+      "max_depth": 2
+    },
+    "mean_auc": 0.7724,
+    "std_auc": 0.019,
+    "fold_aucs": [
+      0.7534,
+      0.7771,
+      0.7744,
+      0.7526,
+      0.8046
+    ],
+    "std_acceptable": true
+  }
+]

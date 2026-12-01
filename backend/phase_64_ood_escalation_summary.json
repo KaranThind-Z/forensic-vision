@@ -1,0 +1,9 @@
+{
+  "ood_escalation_deployed": true,
+  "regression_real_correct": 5,
+  "regression_nonface_ai_correct": 4,
+  "regression_deepfake_face_correct": 1,
+  "face_ai_still_correct": 3,
+  "phase41_accuracy": 0.82,
+  "phase41_fpr": 0.10
+}

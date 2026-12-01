@@ -1,0 +1,6 @@
+{
+  "regression_confirmed": true,
+  "fired_rule_on_reals": "Phase 54 Forensic First Override (TruFor >= 0.85 / peak >= 0.70)",
+  "toggling_this_rule_fixes_it": true,
+  "recommended_action": "RECALIBRATE"
+}

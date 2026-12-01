@@ -1,0 +1,74 @@
+[
+  {
+    "id": "REAL_VID_000",
+    "name": "000.mp4",
+    "expected": "LIKELY_AUTHENTIC",
+    "verdict": "LIKELY_AUTHENTIC",
+    "confidence": "MEDIUM",
+    "fused_score": 0.1022,
+    "elapsed_sec": 31.13,
+    "analyzed_frames": 8,
+    "skipped_trufor_frames": 0,
+    "passed": true
+  },
+  {
+    "id": "REAL_VID_001",
+    "name": "001.mp4",
+    "expected": "LIKELY_AUTHENTIC",
+    "verdict": "LIKELY_AUTHENTIC",
+    "confidence": "HIGH",
+    "fused_score": 0.0925,
+    "elapsed_sec": 17.5,
+    "analyzed_frames": 8,
+    "skipped_trufor_frames": 0,
+    "passed": true
+  },
+  {
+    "id": "REAL_VID_002",
+    "name": "002.mp4",
+    "expected": "LIKELY_AUTHENTIC",
+    "verdict": "LIKELY_AUTHENTIC",
+    "confidence": "HIGH",
+    "fused_score": 0.0848,
+    "elapsed_sec": 17.58,
+    "analyzed_frames": 8,
+    "skipped_trufor_frames": 0,
+    "passed": true
+  },
+  {
+    "id": "FAKE_VID_DF_000_003",
+    "name": "000_003.mp4",
+    "expected": "LIKELY_MANIPULATED",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "LOW",
+    "fused_score": 0.4753,
+    "elapsed_sec": 13.17,
+    "analyzed_frames": 8,
+    "skipped_trufor_frames": 0,
+    "passed": true
+  },
+  {
+    "id": "FAKE_VID_DF_001_870",
+    "name": "001_870.mp4",
+    "expected": "LIKELY_MANIPULATED",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "fused_score": 0.627,
+    "elapsed_sec": 17.93,
+    "analyzed_frames": 8,
+    "skipped_trufor_frames": 0,
+    "passed": true
+  },
+  {
+    "id": "FAKE_VID_FS_002_006",
+    "name": "002_006.mp4",
+    "expected": "LIKELY_MANIPULATED",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "fused_score": 0.5317,
+    "elapsed_sec": 17.66,
+    "analyzed_frames": 8,
+    "skipped_trufor_frames": 0,
+    "passed": true
+  }
+]

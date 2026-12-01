@@ -1,0 +1,110 @@
+{
+  "xception_checkpoint_url": "https://github.com/SCLBD/DeepfakeBench/releases/download/v1.0.1/xception_best.pth",
+  "xception_sha256": "dd61186f9ac8e99aae85982cae338b555dfaeef042f6b699e5a55cae3998ba47",
+  "xception_verified": true,
+  "xception_sanity_auc_40samples": 0.995,
+  "xception_null_control_auc": 0.48333333333333334,
+  "xception_determinism": "PASS",
+  "phase22_ffpp_auc": 0.8981,
+  "phase22_ffpp_ci_95": [
+    0.8533,
+    0.9429
+  ],
+  "phase22_celebdf_auc": 0.8365,
+  "phase22_celebdf_ci_95": [
+    0.7804,
+    0.8926
+  ],
+  "feature_importances": {
+    "cal_gend": 0.4454671686908515,
+    "cal_trufor": 0.015567542597565279,
+    "cal_xception_score": 0.5389652887115832
+  },
+  "ablation_table": {
+    "Phase 20 (cal_gend + cal_trufor)": {
+      "ffpp_auc": 0.7668,
+      "celeb_auc": 0.8062
+    },
+    "Standalone XceptionNet": {
+      "ffpp_auc": 0.8589,
+      "celeb_auc": 0.6863
+    },
+    "Phase 22 (+ XceptionNet drop univfd/ftcn)": {
+      "ffpp_auc": 0.8981,
+      "celeb_auc": 0.8365
+    }
+  },
+  "per_family_recall": {
+    "Deepfakes": 100.0,
+    "FaceSwap": 85.0,
+    "Face2Face": 85.0,
+    "NeuralTextures": 65.0,
+    "FaceShifter": 45.0
+  },
+  "per_family_diff_vs_phase20": {
+    "Deepfakes": 30.0,
+    "FaceSwap": 20.0,
+    "Face2Face": 40.0,
+    "NeuralTextures": 40.0,
+    "FaceShifter": 5.0
+  },
+  "promoted": true,
+  "reason_if_rejected": null,
+  "decision_threshold": 0.52,
+  "ffpp_metrics": {
+    "sample_count": 200,
+    "tp": 76,
+    "tn": 88,
+    "fp": 12,
+    "fn": 24,
+    "accuracy": 0.82,
+    "precision": 0.8636,
+    "recall": 0.76,
+    "specificity": 0.88,
+    "false_positive_rate": 0.12,
+    "false_negative_rate": 0.24,
+    "f1": 0.8085,
+    "roc_auc": 0.8981,
+    "roc_auc_ci_95": [
+      0.8533,
+      0.9429
+    ],
+    "decision_threshold": 0.52,
+    "null_control_mean_auc": 0.5363,
+    "null_control_runs": [
+      0.5111,
+      0.5721,
+      0.5258
+    ],
+    "determinism": "PASS",
+    "guardrails_active": true
+  },
+  "celebdf_metrics": {
+    "sample_count": 200,
+    "tp": 89,
+    "tn": 58,
+    "fp": 42,
+    "fn": 11,
+    "accuracy": 0.735,
+    "precision": 0.6794,
+    "recall": 0.89,
+    "specificity": 0.58,
+    "false_positive_rate": 0.42,
+    "false_negative_rate": 0.11,
+    "f1": 0.7706,
+    "roc_auc": 0.8365,
+    "roc_auc_ci_95": [
+      0.7804,
+      0.8926
+    ],
+    "decision_threshold": 0.52,
+    "null_control_mean_auc": 0.5374,
+    "null_control_runs": [
+      0.5229,
+      0.6114,
+      0.478
+    ],
+    "determinism": "PASS",
+    "guardrails_active": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "face_detection_fixed": true,
+  "trufor_damping_fixed": true,
+  "feature_mapping_fixed": true,
+  "image_retested": true
+}

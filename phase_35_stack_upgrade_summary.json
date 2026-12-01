@@ -1,0 +1,51 @@
+{
+  "phase": "Phase 35 - Detector Stack Upgrade",
+  "status": "STOP_GATE_TRIGGERED_PRIORITY_3",
+  "reason": "Standalone AUC on FF++ C23 held-out test set is < 0.60 for UniversalFakeDetect (0.5661) and Wavelet-CLIP (0.5584). Rule specifies: 'Do NOT proceed to Priority 4 if the standalone AUC of any new detector is < 0.60 on FF++.'",
+  "benchmarks": {
+    "ffpp_c23_held_out": {
+      "samples": 200,
+      "authentic": 100,
+      "fake": 100,
+      "format": "Video frame extraction (C23 compressed)"
+    },
+    "df40_ood_manifest": {
+      "samples": 200,
+      "authentic": 100,
+      "fake": 100,
+      "format": "Modern multi-generator synthetic & manipulation dataset (40 families)"
+    }
+  },
+  "standalone_detectors": {
+    "UniversalFakeDetect": {
+      "backbone": "OpenAI CLIP ViT-L/14",
+      "head": "Pretrained Linear Probe (ProFake / Ojha et al.)",
+      "ffpp_c23_auc": 0.5661,
+      "ffpp_c23_central_crop_auc": 0.5724,
+      "df40_ood_auc": 0.9700,
+      "status": "Below FF++ threshold (<0.60), outstanding on DF40 OOD (0.9700)"
+    },
+    "EfficientNetDetector": {
+      "backbone": "EfficientNet (facetorch deepfake pretrained)",
+      "weights": "models/forensic/efficientnet_deepfake.pt",
+      "ffpp_c23_auc": 0.6208,
+      "df40_ood_auc": 0.5186,
+      "status": "Passed FF++ threshold (0.6208 >= 0.60), poor generalization on DF40 (0.5186)"
+    },
+    "WaveletCLIPDetector": {
+      "backbone": "OpenAI CLIP ViT-L/14 + 2D Multi-Level DWT (PyWavelets Haar)",
+      "features": "768-d semantic projection + 64-d wavelets sub-band energy statistics",
+      "ffpp_c23_auc": 0.5584,
+      "df40_ood_auc": 0.8242,
+      "status": "Below FF++ threshold (<0.60), strong on DF40 OOD (0.8242)"
+    }
+  },
+  "meta_classifier_retraining": {
+    "status": "BLOCKED_BY_RULE",
+    "required_conditions": {
+      "all_standalone_ffpp_auc_ge_0_60": false,
+      "target_fused_ffpp_auc": 0.85,
+      "target_fused_df40_auc": 0.75
+    }
+  }
+}

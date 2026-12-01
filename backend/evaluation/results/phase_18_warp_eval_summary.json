@@ -1,0 +1,21 @@
+{
+  "warp_model": "InsightFace Buffalo_l 3D68 + OpenCV Blending Boundary Analysis",
+  "n_samples": 40,
+  "auth_mean_score": 0.44831690506751176,
+  "fake_mean_score": 0.42171609542771493,
+  "separation": -0.02660080963979683,
+  "warp_standalone_auc_heldout": 0.3325,
+  "ci_95": [
+    0.17728696741854638,
+    0.5124979797979797
+  ],
+  "null_control_auc": 0.5133333333333333,
+  "null_runs": [
+    0.525,
+    0.54,
+    0.475
+  ],
+  "determinism": "PASS",
+  "promoted": false,
+  "reason_if_rejected": "STOP GATE 3.1: Geometric warping separation (-0.0266) < 0.05 and standalone AUC (0.3325) < 0.60. FF++ C23 H.264 compression blurs subtle alpha-blending seams and facial landmark jerk is absorbed by continuous optical flow warping in modern neural reenactment pipelines."
+}

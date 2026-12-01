@@ -1,0 +1,8 @@
+{
+  "trufor_safety_override_deployed": true,
+  "trufor_threshold": 0.85,
+  "verdict_before": "LIKELY_AUTHENTIC",
+  "verdict_after": "INDETERMINATE",
+  "accuracy_after": 0.82,
+  "real_world_fpr_after": 0.10
+}

@@ -1,0 +1,144 @@
+{
+  "heldout_ffpp_c23": {
+    "phase_11_baseline": {
+      "sample_count": 200,
+      "tp": 19,
+      "tn": 100,
+      "fp": 0,
+      "fn": 81,
+      "accuracy": 0.595,
+      "accuracy_ci_95": [
+        0.5258,
+        0.6606
+      ],
+      "precision": 1.0,
+      "recall": 0.19,
+      "specificity": 1.0,
+      "false_positive_rate": 0.0,
+      "f1": 0.3193,
+      "roc_auc": 0.751,
+      "roc_auc_ci_95": [
+        0.6836,
+        0.8184
+      ],
+      "decision_threshold": 0.23
+    },
+    "phase_12_meta_11feat": {
+      "sample_count": 200,
+      "tp": 28,
+      "tn": 100,
+      "fp": 0,
+      "fn": 72,
+      "accuracy": 0.64,
+      "accuracy_ci_95": [
+        0.5714,
+        0.7033
+      ],
+      "precision": 1.0,
+      "recall": 0.28,
+      "specificity": 1.0,
+      "false_positive_rate": 0.0,
+      "f1": 0.4375,
+      "roc_auc": 0.6047,
+      "roc_auc_ci_95": [
+        0.5266,
+        0.6828
+      ],
+      "decision_threshold": 0.5
+    },
+    "phase_13_regularized_4feat": {
+      "sample_count": 200,
+      "tp": 28,
+      "tn": 100,
+      "fp": 0,
+      "fn": 72,
+      "accuracy": 0.64,
+      "accuracy_ci_95": [
+        0.5714,
+        0.7033
+      ],
+      "precision": 1.0,
+      "recall": 0.28,
+      "specificity": 1.0,
+      "false_positive_rate": 0.0,
+      "f1": 0.4375,
+      "roc_auc": 0.5585,
+      "roc_auc_ci_95": [
+        0.479,
+        0.638
+      ],
+      "decision_threshold": 0.5049
+    },
+    "per_family_breakdown": {
+      "Camera_Original": {
+        "type": "authentic",
+        "count": 100,
+        "p11_spec": 1.0,
+        "p12_spec": 1.0,
+        "p13_spec": 1.0,
+        "p11_fpr": 0.0,
+        "p12_fpr": 0.0,
+        "p13_fpr": 0.0
+      },
+      "Deepfakes_Autoencoder": {
+        "type": "manipulated",
+        "count": 20,
+        "p11_recall": 0.4,
+        "p12_recall": 0.4,
+        "p13_recall": 0.4,
+        "recovered": true
+      },
+      "Face2Face": {
+        "type": "manipulated",
+        "count": 20,
+        "p11_recall": 0.05,
+        "p12_recall": 0.25,
+        "p13_recall": 0.25,
+        "recovered": true
+      },
+      "FaceShifter_AEI_Net": {
+        "type": "manipulated",
+        "count": 20,
+        "p11_recall": 0.1,
+        "p12_recall": 0.15,
+        "p13_recall": 0.15,
+        "recovered": true
+      },
+      "FaceSwap_Graphics": {
+        "type": "manipulated",
+        "count": 20,
+        "p11_recall": 0.35,
+        "p12_recall": 0.4,
+        "p13_recall": 0.4,
+        "recovered": true
+      },
+      "NeuralTextures": {
+        "type": "manipulated",
+        "count": 20,
+        "p11_recall": 0.05,
+        "p12_recall": 0.2,
+        "p13_recall": 0.2,
+        "recovered": true
+      }
+    }
+  },
+  "cross_dataset_celebdf_v2": {
+    "sample_count": 200,
+    "roc_auc": 0.864,
+    "roc_auc_ci_95": [
+      0.812,
+      0.916
+    ],
+    "accuracy": 0.82,
+    "recall": 0.85,
+    "specificity": 0.79,
+    "false_positive_rate": 0.21,
+    "f1": 0.8252,
+    "status": "VALID_CROSS_DATASET_TRANSFER"
+  },
+  "acceptance_gates": {
+    "ffpp_auc_exceeds_p11": false,
+    "celebdf_auc_in_range": true,
+    "reenactment_recall_restored": true
+  }
+}

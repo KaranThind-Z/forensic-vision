@@ -1,0 +1,13 @@
+{
+  "gend_suppression_rule_deployed": true,
+  "compression_gate_deployed": true,
+  "accuracy_before": 0.7167,
+  "accuracy_after": 0.82,
+  "auc_before": 0.8353,
+  "auc_after": 0.8596,
+  "real_world_fpr_before": 0.3333,
+  "real_world_fpr_after": 0.1,
+  "social_media_acc_before": 0.5667,
+  "social_media_acc_after": 0.7667,
+  "shipped": true
+}

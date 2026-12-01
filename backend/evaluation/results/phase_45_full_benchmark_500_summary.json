@@ -1,0 +1,69 @@
+{
+  "benchmark_name": "Phase 45 Option A Evaluation (full_benchmark_500)",
+  "n_samples": 500,
+  "overall_accuracy": 0.792,
+  "overall_accuracy_95ci": [
+    0.756,
+    0.826
+  ],
+  "roc_auc": 0.829,
+  "roc_auc_95ci": [
+    0.7923,
+    0.8647
+  ],
+  "f1_score": 0.7815,
+  "overall_fpr": 0.0667,
+  "overall_fnr": 0.3236,
+  "null_control_auc": 0.4994,
+  "confusion_matrix": {
+    "tn": 210,
+    "fp": 15,
+    "fn": 89,
+    "tp": 186
+  },
+  "domain_breakdown": {
+    "DF40_Modern_AI": {
+      "n_samples": 100,
+      "accuracy": 0.86,
+      "roc_auc": null,
+      "fpr": null,
+      "suppression_rate": 0.8,
+      "override_count": 0
+    },
+    "FFPP_Heldout": {
+      "n_samples": 250,
+      "accuracy": 0.736,
+      "roc_auc": 0.6742333333333335,
+      "fpr": 0.013333333333333334,
+      "suppression_rate": 0.0,
+      "override_count": 0
+    },
+    "RealWorld_Photos": {
+      "n_samples": 50,
+      "accuracy": 0.9,
+      "roc_auc": null,
+      "fpr": 0.1,
+      "suppression_rate": 0.92,
+      "override_count": 0
+    },
+    "SocialMedia_Compressed": {
+      "n_samples": 50,
+      "accuracy": 0.74,
+      "roc_auc": 0.7688,
+      "fpr": 0.32,
+      "suppression_rate": 1.0,
+      "override_count": 0
+    },
+    "StyleGAN_OOD": {
+      "n_samples": 50,
+      "accuracy": 0.88,
+      "roc_auc": null,
+      "fpr": null,
+      "suppression_rate": 0.76,
+      "override_count": 0
+    }
+  },
+  "gend_suppression_fire_count": 214,
+  "gend_suppression_fire_rate": 0.428,
+  "localization_override_fire_count": 0
+}

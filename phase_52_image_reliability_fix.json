@@ -1,0 +1,12 @@
+{
+  "image_abort_controller_added": true,
+  "image_endpoint_offloaded": true,
+  "validation_thresholds_audited": true,
+  "reason_codes_added": true,
+  "diagnostic_logging_added": true,
+  "recommended_thresholds": {
+    "min_dimension": 128,
+    "blur_threshold": 50,
+    "brightness_range": [20, 235]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "offending_file": "DashboardSections.tsx",
+  "offending_line": 1011,
+  "safe_to_fixed_utility_created": true,
+  "all_to_fixed_calls_patched": true,
+  "api_numeric_defaults_fixed": true,
+  "frontend_build_clean": true
+}

@@ -1,0 +1,98 @@
+{
+  "train_size": 1556,
+  "val_size": 200,
+  "test_size": 200,
+  "best_model": "GradientBoosting",
+  "grouped_cv_auc_mean": 0.7787,
+  "grouped_cv_auc_std": 0.0256,
+  "val_auc": 0.7918,
+  "test_auc_ffpp": 0.7668,
+  "test_ci_ffpp": [
+    0.7012,
+    0.8324
+  ],
+  "test_auc_celebdf": 0.8062,
+  "test_ci_celebdf": [
+    0.7456,
+    0.8668
+  ],
+  "null_control_auc_ffpp": 0.4776,
+  "null_control_auc_celebdf": 0.5272,
+  "determinism": "PASS",
+  "per_family_recall": {
+    "Deepfakes": 70.0,
+    "FaceSwap": 65.0,
+    "Face2Face": 45.0,
+    "NeuralTextures": 25.0,
+    "FaceShifter": 40.0
+  },
+  "per_family_diff_vs_phase19": {
+    "Deepfakes": 0.0,
+    "FaceSwap": 5.0,
+    "Face2Face": 0.0,
+    "NeuralTextures": 0.0,
+    "FaceShifter": 10.0
+  },
+  "ablation_vs_phase19": {
+    "delta_ffpp_auc": -0.0029,
+    "delta_celebdf_auc": 0.0263
+  },
+  "promoted": false,
+  "reason_if_rejected": "FF++ C23 AUC (0.7668) failed promotion threshold (>= 0.7800).",
+  "ffpp_metrics": {
+    "sample_count": 200,
+    "tp": 49,
+    "tn": 95,
+    "fp": 5,
+    "fn": 51,
+    "accuracy": 0.72,
+    "precision": 0.9074,
+    "recall": 0.49,
+    "specificity": 0.95,
+    "false_positive_rate": 0.05,
+    "false_negative_rate": 0.51,
+    "f1": 0.6364,
+    "roc_auc": 0.7668,
+    "roc_auc_ci_95": [
+      0.7012,
+      0.8324
+    ],
+    "decision_threshold": 0.448,
+    "null_control_mean_auc": 0.4776,
+    "null_control_runs": [
+      0.435,
+      0.5133,
+      0.4845
+    ],
+    "determinism": "PASS",
+    "guardrails_active": true
+  },
+  "celebdf_metrics": {
+    "sample_count": 200,
+    "tp": 87,
+    "tn": 64,
+    "fp": 36,
+    "fn": 13,
+    "accuracy": 0.755,
+    "precision": 0.7073,
+    "recall": 0.87,
+    "specificity": 0.64,
+    "false_positive_rate": 0.36,
+    "false_negative_rate": 0.13,
+    "f1": 0.7803,
+    "roc_auc": 0.8062,
+    "roc_auc_ci_95": [
+      0.7456,
+      0.8668
+    ],
+    "decision_threshold": 0.448,
+    "null_control_mean_auc": 0.5272,
+    "null_control_runs": [
+      0.544,
+      0.5687,
+      0.4689
+    ],
+    "determinism": "PASS",
+    "guardrails_active": true
+  }
+}

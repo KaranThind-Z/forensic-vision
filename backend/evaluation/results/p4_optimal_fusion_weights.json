@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-09-19T17:55:00Z",
+  "optimal_video_weights": {
+    "gend": 0.4,
+    "univfd": 0.1,
+    "ftcn": 0.0
+  },
+  "optimal_image_weights": {
+    "gend": 0.4,
+    "univfd": 0.1,
+    "trufor": 0.0
+  },
+  "deployed_video_weights": {
+    "gend": 1.0,
+    "univfd": 0.0,
+    "ftcn": 0.0
+  },
+  "deployed_image_weights": {
+    "gend": 0.4,
+    "univfd": 0.1,
+    "trufor": 0.0
+  },
+  "calibration_metrics": {
+    "gend_standalone_auc": 0.68,
+    "video_fusion_auc": 0.6612,
+    "image_fusion_auc": 0.6612,
+    "sanity_gate_passed": false
+  },
+  "heldout_metrics": {
+    "gend_standalone": {
+      "accuracy": 0.575,
+      "precision": 1.0,
+      "recall": 0.15,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "f1": 0.2609,
+      "roc_auc": 0.751,
+      "tp": 15,
+      "tn": 100,
+      "fp": 0,
+      "fn": 85
+    },
+    "refit_video_fusion": {
+      "accuracy": 0.59,
+      "precision": 1.0,
+      "recall": 0.18,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "f1": 0.3051,
+      "roc_auc": 0.751,
+      "tp": 18,
+      "tn": 100,
+      "fp": 0,
+      "fn": 82
+    }
+  }
+}

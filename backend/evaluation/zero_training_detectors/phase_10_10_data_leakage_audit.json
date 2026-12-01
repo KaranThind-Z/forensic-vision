@@ -1,0 +1,16 @@
+{
+  "audit_timestamp": "2026-09-19T12:15:24Z",
+  "calibration_manifest": {
+    "path": "E:\\Uni,DF\\forensic-vision\\backend\\evaluation\\manifests\\faceforensics_c23_tuning_manifest.json",
+    "sample_count": 100,
+    "sha256": "cdbb83d110ab34b2ee3d22408597f71ecf66b08739f2adae1f301c26ea7c086d"
+  },
+  "validation_manifest": {
+    "path": "E:\\Uni,DF\\forensic-vision\\backend\\evaluation\\manifests\\faceforensics_c23_heldout_manifest.json",
+    "sample_count": 200,
+    "sha256": "e460b7e6802823c17a1f86fff73b85964aa5d907b12bd7d0ec06d50ab54639c2"
+  },
+  "overlap_sample_count": 0,
+  "intersection_empty": true,
+  "isolation_status": "VERIFIED_ZERO_LEAKAGE"
+}

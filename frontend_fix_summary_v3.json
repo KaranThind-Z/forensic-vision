@@ -1,0 +1,11 @@
+{
+  "all_replace_calls_patched": true,
+  "files_patched": [
+    "frontend/src/utils/safeString.ts",
+    "frontend/src/components/ValidationCard.tsx",
+    "frontend/src/components/DashboardSections.tsx",
+    "frontend/src/services/api.ts"
+  ],
+  "api_fallback_fixed": true,
+  "frontend_build_clean": true
+}

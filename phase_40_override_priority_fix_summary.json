@@ -1,0 +1,7 @@
+{
+  "localization_override_is_final": true,
+  "ood_trigger_logic_fixed": true,
+  "ai_image_verdict": "LIKELY_MANIPULATED",
+  "authentic_webcam_verdict": "LIKELY_AUTHENTIC",
+  "tests_passing": true
+}

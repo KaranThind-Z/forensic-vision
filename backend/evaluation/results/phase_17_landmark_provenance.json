@@ -1,0 +1,23 @@
+{
+  "landmark_model": "InsightFace Buffalo_l (3D 68-Point + 2D 106-Point Landmark & Pose Engine) + MediaPipe Tasks",
+  "package": "insightface==1.0.1, onnxruntime==1.21.0, mediapipe==1.0.1",
+  "provenance_verified": true,
+  "source_url": "https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip",
+  "models": {
+    "1k3d68.onnx": {
+      "purpose": "3D 68-point landmarks, 3DMM shape, and 3D head pose (yaw, pitch, roll)",
+      "size_bytes": 143607619,
+      "sha256": "df5c06b8a0c12e422b2ed8947b8869faa4105387f199c477af038aa01f9a45cc"
+    },
+    "2d106det.onnx": {
+      "purpose": "2D 106-point dense contour landmarks (EAR eye aspect ratio, MAR mouth aspect ratio, gaze vectors)",
+      "size_bytes": 5030888,
+      "sha256": "f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf"
+    },
+    "det_10g.onnx": {
+      "purpose": "RetinaFace 10G face detection bounding boxes and 5-point alignment keypoints",
+      "size_bytes": 16923827,
+      "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91"
+    }
+  }
+}

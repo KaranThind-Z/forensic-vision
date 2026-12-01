@@ -1,0 +1,15 @@
+{
+  "phase": 18,
+  "ffpp_c23_auc": 0.751,
+  "ffpp_c23_ci": [
+    0.6836,
+    0.8194
+  ],
+  "celebdf_auc": 0.796,
+  "celebdf_ci": [
+    0.734,
+    0.8598
+  ],
+  "fpr": 0.0,
+  "fusion_mode": "heuristic_fallback"
+}

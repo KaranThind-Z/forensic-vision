@@ -1,0 +1,1402 @@
+{
+  "timestamp": "2026-09-13T12:57:13.304501",
+  "experiment_name": "Phase 10.5 Candidate D Controlled Validation",
+  "pilot_csv_source": "E:\\Uni,DF\\forensic-vision\\backend\\evaluation\\results\\raw_evaluations_20260913_112626.csv",
+  "total_samples": 20,
+  "available_compression_tiers": [
+    "C23"
+  ],
+  "experimental_config": {
+    "GLOBAL_SYNTHETIC_HIGH": 0.65,
+    "GLOBAL_AUTHENTIC_LOW": 0.35,
+    "LOCAL_PEAK_HIGH_EVIDENCE": 0.7,
+    "LOCAL_PEAK_MODERATE_EVIDENCE": 0.65,
+    "LOCAL_PEAK_LOW_EVIDENCE": 0.4,
+    "FORGERY_SCORE_HIGH": 0.7,
+    "FORGERY_SCORE_MODERATE": 0.6,
+    "FORGERY_SCORE_LOW": 0.45,
+    "SPATIAL_OVERLAP_STRONG": 0.3,
+    "SPATIAL_OVERLAP_MINIMAL": 0.15,
+    "TEMPORAL_SUSPICIOUS_RATIO_MIN": 0.3
+  },
+  "baseline_metrics": {
+    "task_name": "Baseline Production Fusion (Control Group)",
+    "multiclass": {
+      "total_samples": 20,
+      "overall_accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "weighted_f1": 0.3333,
+      "per_class_metrics": {
+        "AUTHENTIC": {
+          "class_name": "AUTHENTIC",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        },
+        "MANIPULATED": {
+          "class_name": "MANIPULATED",
+          "support": 10,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1_score": 0.6667
+        },
+        "AI_GENERATED": {
+          "class_name": "AI_GENERATED",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        }
+      },
+      "indeterminate_count": 0,
+      "unscannable_count": 0
+    },
+    "binary": {
+      "task_name": "Baseline Production Fusion (Control Group)",
+      "total_samples": 20,
+      "tp": 10,
+      "fp": 10,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.6667,
+      "false_positive_rate": 1.0,
+      "false_negative_rate": 0.0,
+      "roc_auc": null,
+      "pr_auc": null
+    },
+    "confusion_matrix": {
+      "labels": [
+        "AUTHENTIC",
+        "MANIPULATED",
+        "AI_GENERATED",
+        "INDETERMINATE",
+        "UNSCANNABLE",
+        "ERROR"
+      ],
+      "matrix": {
+        "AUTHENTIC": {
+          "AUTHENTIC": 0,
+          "MANIPULATED": 10,
+          "AI_GENERATED": 0,
+          "INDETERMINATE": 0,
+          "UNSCANNABLE": 0,
+          "ERROR": 0
+        },
+        "MANIPULATED": {
+          "AUTHENTIC": 0,
+          "MANIPULATED": 10,
+          "AI_GENERATED": 0,
+          "INDETERMINATE": 0,
+          "UNSCANNABLE": 0,
+          "ERROR": 0
+        },
+        "AI_GENERATED": {
+          "AUTHENTIC": 0,
+          "MANIPULATED": 0,
+          "AI_GENERATED": 0,
+          "INDETERMINATE": 0,
+          "UNSCANNABLE": 0,
+          "ERROR": 0
+        }
+      },
+      "total_samples": 20
+    }
+  },
+  "candidate_d_metrics": {
+    "task_name": "Candidate D (Unified Multi-Factor)",
+    "multiclass": {
+      "total_samples": 20,
+      "overall_accuracy": 0.25,
+      "macro_f1": 0.2778,
+      "weighted_f1": 0.2778,
+      "per_class_metrics": {
+        "AUTHENTIC": {
+          "class_name": "AUTHENTIC",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        },
+        "MANIPULATED": {
+          "class_name": "MANIPULATED",
+          "support": 10,
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1_score": 0.5556
+        },
+        "AI_GENERATED": {
+          "class_name": "AI_GENERATED",
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        }
+      },
+      "indeterminate_count": 12,
+      "unscannable_count": 0
+    },
+    "binary": {
+      "task_name": "Candidate D (Unified Multi-Factor)",
+      "total_samples": 20,
+      "tp": 10,
+      "fp": 10,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.6667,
+      "false_positive_rate": 1.0,
+      "false_negative_rate": 0.0,
+      "roc_auc": null,
+      "pr_auc": null
+    },
+    "confusion_matrix": {
+      "labels": [
+        "AUTHENTIC",
+        "MANIPULATED",
+        "AI_GENERATED",
+        "INDETERMINATE",
+        "UNSCANNABLE",
+        "ERROR"
+      ],
+      "matrix": {
+        "AUTHENTIC": {
+          "AUTHENTIC": 0,
+          "MANIPULATED": 3,
+          "AI_GENERATED": 0,
+          "INDETERMINATE": 7,
+          "UNSCANNABLE": 0,
+          "ERROR": 0
+        },
+        "MANIPULATED": {
+          "AUTHENTIC": 0,
+          "MANIPULATED": 5,
+          "AI_GENERATED": 0,
+          "INDETERMINATE": 5,
+          "UNSCANNABLE": 0,
+          "ERROR": 0
+        },
+        "AI_GENERATED": {
+          "AUTHENTIC": 0,
+          "MANIPULATED": 0,
+          "AI_GENERATED": 0,
+          "INDETERMINATE": 0,
+          "UNSCANNABLE": 0,
+          "ERROR": 0
+        }
+      },
+      "total_samples": 20
+    }
+  },
+  "ablation_matrix": {
+    "A_UnivFD_Global_Alone": {
+      "task_name": "UnivFD Global Alone",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.5,
+        "macro_f1": 0.3333,
+        "weighted_f1": 0.3333,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1_score": 0.6667
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "UnivFD Global Alone",
+        "total_samples": 20,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 10,
+        "accuracy": 0.5,
+        "precision": 1.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1_score": 0.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 1.0,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 10,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 10,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "B_TruFor_Peak_Alone": {
+      "task_name": "TruFor Peak Alone (>=0.65)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.5,
+        "macro_f1": 0.3333,
+        "weighted_f1": 0.3333,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1_score": 0.6667
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "TruFor Peak Alone (>=0.65)",
+        "total_samples": 20,
+        "tp": 10,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1_score": 0.6667,
+        "false_positive_rate": 1.0,
+        "false_negative_rate": 0.0,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 10,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 10,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "C_TruFor_Forgery_Score_Alone": {
+      "task_name": "TruFor Forgery Score Alone (>=0.60)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.65,
+        "macro_f1": 0.6491,
+        "weighted_f1": 0.6491,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.6364,
+            "recall": 0.7,
+            "f1_score": 0.6667
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.6667,
+            "recall": 0.6,
+            "f1_score": 0.6316
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "TruFor Forgery Score Alone (>=0.60)",
+        "total_samples": 20,
+        "tp": 6,
+        "fp": 3,
+        "tn": 7,
+        "fn": 4,
+        "accuracy": 0.65,
+        "precision": 0.6667,
+        "recall": 0.6,
+        "specificity": 0.7,
+        "f1_score": 0.6316,
+        "false_positive_rate": 0.3,
+        "false_negative_rate": 0.4,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 7,
+            "MANIPULATED": 3,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 4,
+            "MANIPULATED": 6,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "D_Spatial_Overlap_Alone": {
+      "task_name": "Spatial Overlap Alone (>=30%)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.35,
+        "macro_f1": 0.3484,
+        "weighted_f1": 0.3484,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.3636,
+            "recall": 0.4,
+            "f1_score": 0.381
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.3333,
+            "recall": 0.3,
+            "f1_score": 0.3158
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Spatial Overlap Alone (>=30%)",
+        "total_samples": 20,
+        "tp": 3,
+        "fp": 6,
+        "tn": 4,
+        "fn": 7,
+        "accuracy": 0.35,
+        "precision": 0.3333,
+        "recall": 0.3,
+        "specificity": 0.4,
+        "f1_score": 0.3158,
+        "false_positive_rate": 0.6,
+        "false_negative_rate": 0.7,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 4,
+            "MANIPULATED": 6,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 7,
+            "MANIPULATED": 3,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "E_Temporal_Persistence_Alone": {
+      "task_name": "Temporal Persistence Alone",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.5,
+        "macro_f1": 0.3333,
+        "weighted_f1": 0.3333,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1_score": 0.6667
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Temporal Persistence Alone",
+        "total_samples": 20,
+        "tp": 10,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1_score": 0.6667,
+        "false_positive_rate": 1.0,
+        "false_negative_rate": 0.0,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 10,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 10,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "F_Baseline_Production_Fusion": {
+      "task_name": "Baseline Production Fusion (Control Group)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.5,
+        "macro_f1": 0.3333,
+        "weighted_f1": 0.3333,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1_score": 0.6667
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Baseline Production Fusion (Control Group)",
+        "total_samples": 20,
+        "tp": 10,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1_score": 0.6667,
+        "false_positive_rate": 1.0,
+        "false_negative_rate": 0.0,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 10,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 10,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "G_Candidate_A_Spatial": {
+      "task_name": "Candidate A (Spatial Corroboration)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.35,
+        "macro_f1": 0.3484,
+        "weighted_f1": 0.3484,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.3636,
+            "recall": 0.4,
+            "f1_score": 0.381
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.3333,
+            "recall": 0.3,
+            "f1_score": 0.3158
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 0,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Candidate A (Spatial Corroboration)",
+        "total_samples": 20,
+        "tp": 3,
+        "fp": 6,
+        "tn": 4,
+        "fn": 7,
+        "accuracy": 0.35,
+        "precision": 0.3333,
+        "recall": 0.3,
+        "specificity": 0.4,
+        "f1_score": 0.3158,
+        "false_positive_rate": 0.6,
+        "false_negative_rate": 0.7,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 4,
+            "MANIPULATED": 6,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 7,
+            "MANIPULATED": 3,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "H_Candidate_B_MultiHead": {
+      "task_name": "Candidate B (Multi-Head TruFor)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.5,
+        "macro_f1": 0.5825,
+        "weighted_f1": 0.5825,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.8,
+            "recall": 0.4,
+            "f1_score": 0.5333
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.6667,
+            "recall": 0.6,
+            "f1_score": 0.6316
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 6,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Candidate B (Multi-Head TruFor)",
+        "total_samples": 20,
+        "tp": 9,
+        "fp": 6,
+        "tn": 4,
+        "fn": 1,
+        "accuracy": 0.65,
+        "precision": 0.6,
+        "recall": 0.9,
+        "specificity": 0.4,
+        "f1_score": 0.72,
+        "false_positive_rate": 0.6,
+        "false_negative_rate": 0.1,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 4,
+            "MANIPULATED": 3,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 3,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 1,
+            "MANIPULATED": 6,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 3,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "I_Candidate_C_TemporalModulation": {
+      "task_name": "Candidate C (Temporal Modulation)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.25,
+        "macro_f1": 0.2941,
+        "weighted_f1": 0.2941,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.7143,
+            "recall": 0.5,
+            "f1_score": 0.5882
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 13,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Candidate C (Temporal Modulation)",
+        "total_samples": 20,
+        "tp": 10,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1_score": 0.6667,
+        "false_positive_rate": 1.0,
+        "false_negative_rate": 0.0,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 2,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 8,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 5,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 5,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    },
+    "J_Candidate_D_UnifiedMultiFactor": {
+      "task_name": "Candidate D (Unified Multi-Factor)",
+      "multiclass": {
+        "total_samples": 20,
+        "overall_accuracy": 0.25,
+        "macro_f1": 0.2778,
+        "weighted_f1": 0.2778,
+        "per_class_metrics": {
+          "AUTHENTIC": {
+            "class_name": "AUTHENTIC",
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          },
+          "MANIPULATED": {
+            "class_name": "MANIPULATED",
+            "support": 10,
+            "precision": 0.625,
+            "recall": 0.5,
+            "f1_score": 0.5556
+          },
+          "AI_GENERATED": {
+            "class_name": "AI_GENERATED",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0
+          }
+        },
+        "indeterminate_count": 12,
+        "unscannable_count": 0
+      },
+      "binary": {
+        "task_name": "Candidate D (Unified Multi-Factor)",
+        "total_samples": 20,
+        "tp": 10,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1_score": 0.6667,
+        "false_positive_rate": 1.0,
+        "false_negative_rate": 0.0,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "confusion_matrix": {
+        "labels": [
+          "AUTHENTIC",
+          "MANIPULATED",
+          "AI_GENERATED",
+          "INDETERMINATE",
+          "UNSCANNABLE",
+          "ERROR"
+        ],
+        "matrix": {
+          "AUTHENTIC": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 3,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 7,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "MANIPULATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 5,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 5,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          },
+          "AI_GENERATED": {
+            "AUTHENTIC": 0,
+            "MANIPULATED": 0,
+            "AI_GENERATED": 0,
+            "INDETERMINATE": 0,
+            "UNSCANNABLE": 0,
+            "ERROR": 0
+          }
+        },
+        "total_samples": 20
+      }
+    }
+  },
+  "sample_comparisons": [
+    {
+      "sample_id": "FFPP_C23_ORIG_000",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.58) against authentic global baseline (28.1%).",
+      "univfd_synthetic_probability": 0.2807,
+      "trufor_peak_local_evidence": 0.9963,
+      "trufor_forgery_detection_score": 0.5818,
+      "subject_max_anomaly_overlap_pct": 12.33,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_001",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.57) against authentic global baseline (26.6%).",
+      "univfd_synthetic_probability": 0.2655,
+      "trufor_peak_local_evidence": 0.9999,
+      "trufor_forgery_detection_score": 0.5692,
+      "subject_max_anomaly_overlap_pct": 52.5,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_002",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.56) against authentic global baseline (25.6%).",
+      "univfd_synthetic_probability": 0.2556,
+      "trufor_peak_local_evidence": 0.9979,
+      "trufor_forgery_detection_score": 0.5559,
+      "subject_max_anomaly_overlap_pct": 17.91,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_003",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Corroborated localized manipulation (peak: 1.00, forgery: 0.92, overlap: 67.1%, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2726,
+      "trufor_peak_local_evidence": 0.9962,
+      "trufor_forgery_detection_score": 0.9228,
+      "subject_max_anomaly_overlap_pct": 67.11,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_004",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.39) against authentic global baseline (28.5%).",
+      "univfd_synthetic_probability": 0.2849,
+      "trufor_peak_local_evidence": 0.9985,
+      "trufor_forgery_detection_score": 0.3948,
+      "subject_max_anomaly_overlap_pct": 99.08,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_005",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Corroborated localized manipulation (peak: 1.00, forgery: 0.62, overlap: 57.6%, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2954,
+      "trufor_peak_local_evidence": 0.9984,
+      "trufor_forgery_detection_score": 0.6223,
+      "subject_max_anomaly_overlap_pct": 57.61,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_006",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Corroborated localized manipulation (peak: 1.00, forgery: 0.91, overlap: 99.3%, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2177,
+      "trufor_peak_local_evidence": 0.9986,
+      "trufor_forgery_detection_score": 0.9053,
+      "subject_max_anomaly_overlap_pct": 99.32,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_007",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (0.99) uncorroborated by whole-frame forgery score (0.33) against authentic global baseline (26.6%).",
+      "univfd_synthetic_probability": 0.2655,
+      "trufor_peak_local_evidence": 0.9892,
+      "trufor_forgery_detection_score": 0.3344,
+      "subject_max_anomaly_overlap_pct": 63.6,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_008",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (0.99) uncorroborated by whole-frame forgery score (0.19) against authentic global baseline (26.1%).",
+      "univfd_synthetic_probability": 0.261,
+      "trufor_peak_local_evidence": 0.9931,
+      "trufor_forgery_detection_score": 0.1862,
+      "subject_max_anomaly_overlap_pct": 20.76,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_009",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Original",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (0.99) uncorroborated by whole-frame forgery score (0.38) against authentic global baseline (29.1%).",
+      "univfd_synthetic_probability": 0.2906,
+      "trufor_peak_local_evidence": 0.9912,
+      "trufor_forgery_detection_score": 0.3822,
+      "subject_max_anomaly_overlap_pct": 20.43,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_DEEPFAKES_000_003",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Deepfakes_Autoencoder",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Strong multi-head TruFor corroboration (peak: 1.00, forgery: 0.88, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2994,
+      "trufor_peak_local_evidence": 0.9992,
+      "trufor_forgery_detection_score": 0.8769,
+      "subject_max_anomaly_overlap_pct": 10.28,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_DEEPFAKES_001_870",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Deepfakes_Autoencoder",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.55) against authentic global baseline (32.5%).",
+      "univfd_synthetic_probability": 0.325,
+      "trufor_peak_local_evidence": 0.9999,
+      "trufor_forgery_detection_score": 0.5507,
+      "subject_max_anomaly_overlap_pct": 42.47,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_DFD_01_02__meeting_serious__YVGY8LOK",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Google_Jigsaw_DFD",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.28) against authentic global baseline (28.6%).",
+      "univfd_synthetic_probability": 0.286,
+      "trufor_peak_local_evidence": 0.9984,
+      "trufor_forgery_detection_score": 0.2801,
+      "subject_max_anomaly_overlap_pct": 73.02,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_DFD_01_02__outside_talking_still_laughing__YVGY8LOK",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "Google_Jigsaw_DFD",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (1.00) uncorroborated by whole-frame forgery score (0.59) against authentic global baseline (27.6%).",
+      "univfd_synthetic_probability": 0.2761,
+      "trufor_peak_local_evidence": 0.9984,
+      "trufor_forgery_detection_score": 0.5862,
+      "subject_max_anomaly_overlap_pct": 64.12,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_FACE2FACE_000_003",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "expression_reenactment",
+      "generator_family": "Face2Face",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Strong multi-head TruFor corroboration (peak: 1.00, forgery: 0.75, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2845,
+      "trufor_peak_local_evidence": 0.9986,
+      "trufor_forgery_detection_score": 0.7496,
+      "subject_max_anomaly_overlap_pct": 12.1,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_FACE2FACE_001_870",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "expression_reenactment",
+      "generator_family": "Face2Face",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Strong multi-head TruFor corroboration (peak: 1.00, forgery: 0.76, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2669,
+      "trufor_peak_local_evidence": 0.9998,
+      "trufor_forgery_detection_score": 0.7573,
+      "subject_max_anomaly_overlap_pct": 14.79,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_FACESHIFTER_000_003",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "FaceShifter_AEI_Net",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Strong multi-head TruFor corroboration (peak: 1.00, forgery: 0.86, persistent anomaly).",
+      "univfd_synthetic_probability": 0.2791,
+      "trufor_peak_local_evidence": 0.9977,
+      "trufor_forgery_detection_score": 0.8624,
+      "subject_max_anomaly_overlap_pct": 13.12,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_FACESWAP_000_003",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "FaceSwap_Graphics",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Conflicting evidence \u2014 elevated localized peak (0.99) uncorroborated by whole-frame forgery score (0.59) against authentic global baseline (28.4%).",
+      "univfd_synthetic_probability": 0.2836,
+      "trufor_peak_local_evidence": 0.9941,
+      "trufor_forgery_detection_score": 0.5939,
+      "subject_max_anomaly_overlap_pct": 11.69,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_FACESWAP_001_870",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "FaceSwap_Graphics",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "INDETERMINATE",
+      "candidate_d_confidence": "LOW",
+      "candidate_d_decision_reason": "Candidate D: Localized anomalies present (1.00) but lack spatial association with tracked subjects (12.1% overlap).",
+      "univfd_synthetic_probability": 0.2907,
+      "trufor_peak_local_evidence": 0.9998,
+      "trufor_forgery_detection_score": 0.6197,
+      "subject_max_anomaly_overlap_pct": 12.13,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    },
+    {
+      "sample_id": "FFPP_C23_NEURALTEXTURES_000_003",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "expression_reenactment",
+      "generator_family": "NeuralTextures",
+      "baseline_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_verdict": "LIKELY_MANIPULATED",
+      "candidate_d_confidence": "HIGH",
+      "candidate_d_decision_reason": "Candidate D: Strong multi-head TruFor corroboration (peak: 1.00, forgery: 0.83, persistent anomaly).",
+      "univfd_synthetic_probability": 0.286,
+      "trufor_peak_local_evidence": 0.9978,
+      "trufor_forgery_detection_score": 0.8311,
+      "subject_max_anomaly_overlap_pct": 13.92,
+      "video_persistent_anomaly": true,
+      "video_suspicious_frame_pct": 100.0
+    }
+  ]
+}

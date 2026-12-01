@@ -1,0 +1,1816 @@
+{
+  "manifest_name": "Celeb-DF v2 Cross-Dataset Validation Manifest (Phase 10.11)",
+  "manifest_version": "1.0.0",
+  "dataset_source": "Celeb-DF v2",
+  "dataset_root": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2",
+  "sample_count": 200,
+  "authentic_count": 100,
+  "manipulated_count": 100,
+  "category_distribution": {
+    "Celeb-real": 50,
+    "YouTube-real": 50,
+    "Celeb-synthesis": 100
+  },
+  "entries": [
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id10_0001_face_655",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id10_0001_face_655.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id11_0001_face_1234",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id11_0001_face_1234.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id11_0007_face_1579",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id11_0007_face_1579.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id12_0001_face_1846",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id12_0001_face_1846.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id13_0010_face_2834",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id13_0010_face_2834.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id13_0012_face_2909",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id13_0012_face_2909.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id13_0012_face_2960",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id13_0012_face_2960.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id16_0010_face_3726",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id16_0010_face_3726.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id17_0003_face_4136",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id17_0003_face_4136.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id1_0007_face_5482",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id1_0007_face_5482.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id20_0000_face_5659",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id20_0000_face_5659.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id22_0008_face_7219",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id22_0008_face_7219.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id24_0002_face_7999",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id24_0002_face_7999.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id26_0000_face_9085",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id26_0000_face_9085.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id26_0002_face_9194",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id26_0002_face_9194.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id26_0009_face_9634",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id26_0009_face_9634.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id27_0008_face_10088",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id27_0008_face_10088.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id29_0000_face_10741",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id29_0000_face_10741.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id29_0000_face_10764",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id29_0000_face_10764.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id2_0009_face_11822",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id2_0009_face_11822.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id30_0003_face_12084",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id30_0003_face_12084.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id30_0009_face_12406",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id30_0009_face_12406.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id31_0006_face_12791",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id31_0006_face_12791.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id34_0001_face_14188",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id34_0001_face_14188.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id34_0005_face_14385",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id34_0005_face_14385.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id34_0008_face_14593",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id34_0008_face_14593.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id36_0009_face_15753",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id36_0009_face_15753.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id38_0009_face_16933",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id38_0009_face_16933.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id39_0006_face_17281",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id39_0006_face_17281.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id39_0007_face_17349",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id39_0007_face_17349.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id39_0007_face_17375",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id39_0007_face_17375.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id45_0006_face_20784",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id45_0006_face_20784.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id46_0004_face_21236",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id46_0004_face_21236.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id47_0006_face_21922",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id47_0006_face_21922.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id49_0003_face_22890",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id49_0003_face_22890.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id4_0003_face_23462",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id4_0003_face_23462.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id4_0005_face_23576",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id4_0005_face_23576.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id4_0006_face_23662",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id4_0006_face_23662.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id50_0004_face_24122",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id50_0004_face_24122.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id50_0008_face_24324",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id50_0008_face_24324.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id52_0008_face_25490",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id52_0008_face_25490.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id53_0006_face_25939",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id53_0006_face_25939.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id54_0002_face_26285",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id54_0002_face_26285.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id54_0006_face_26472",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id54_0006_face_26472.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id54_0009_face_26689",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id54_0009_face_26689.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id5_0002_face_29716",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id5_0002_face_29716.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id5_0003_face_29775",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id5_0003_face_29775.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id5_0009_face_30104",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id5_0009_face_30104.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id7_0003_face_31821",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id7_0003_face_31821.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_CELEB_id9_0007_face_33227",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\id9_0007_face_33227.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00006_face_376",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00006_face_376.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00026_face_1515",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00026_face_1515.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00037_face_2153",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00037_face_2153.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00041_face_2348",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00041_face_2348.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00041_face_2352",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00041_face_2352.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00041_face_2358",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00041_face_2358.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00045_face_2587",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00045_face_2587.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00048_face_2750",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00048_face_2750.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00048_face_2756",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00048_face_2756.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00058_face_3312",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00058_face_3312.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00058_face_3313",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00058_face_3313.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00075_face_4283",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00075_face_4283.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00092_face_5208",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00092_face_5208.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00099_face_5610",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00099_face_5610.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00105_face_5956",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00105_face_5956.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00111_face_6337",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00111_face_6337.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00116_face_6584",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00116_face_6584.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00118_face_6737",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00118_face_6737.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00119_face_6743",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00119_face_6743.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00122_face_6964",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00122_face_6964.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00126_face_7189",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00126_face_7189.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00133_face_7558",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00133_face_7558.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00134_face_7646",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00134_face_7646.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00148_face_8432",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00148_face_8432.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00151_face_8573",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00151_face_8573.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00153_face_8715",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00153_face_8715.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00154_face_8738",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00154_face_8738.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00155_face_8813",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00155_face_8813.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00163_face_9297",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00163_face_9297.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00164_face_9312",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00164_face_9312.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00176_face_10025",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00176_face_10025.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00182_face_10350",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00182_face_10350.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00190_face_10798",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00190_face_10798.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00191_face_10877",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00191_face_10877.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00191_face_10885",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00191_face_10885.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00201_face_11450",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00201_face_11450.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00205_face_11630",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00205_face_11630.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00212_face_12041",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00212_face_12041.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00226_face_12864",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00226_face_12864.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00230_face_13098",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00230_face_13098.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00237_face_13472",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00237_face_13472.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00246_face_13982",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00246_face_13982.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00265_face_15064",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00265_face_15064.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00266_face_15081",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00266_face_15081.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00270_face_15324",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00270_face_15324.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00283_face_16064",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00283_face_16064.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00293_face_16623",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00293_face_16623.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00295_face_16746",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00295_face_16746.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00295_face_16770",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00295_face_16770.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_REAL_YT_00296_face_16793",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\real\\00296_face_16793.jpg",
+      "ground_truth": "AUTHENTIC",
+      "gt_binary": 0,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "YouTube-real",
+      "manipulation_type": "none"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id0_id21_0006_face_376",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id0_id21_0006_face_376.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id0_id6_0006_face_927",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id0_id6_0006_face_927.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id0_id6_0009_face_941",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id0_id6_0009_face_941.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id10_id11_0001_face_1034",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id10_id11_0001_face_1034.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id11_id7_0007_face_1408",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id11_id7_0007_face_1408.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id13_id10_0015_face_1633",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id13_id10_0015_face_1633.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id16_id23_0012_face_2427",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id16_id23_0012_face_2427.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id16_id26_0013_face_2550",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id16_id26_0013_face_2550.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id16_id31_0002_face_2924",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id16_id31_0002_face_2924.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id16_id31_0013_face_3000",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id16_id31_0013_face_3000.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id16_id35_0002_face_3028",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id16_id35_0002_face_3028.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id16_id3_0010_face_3310",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id16_id3_0010_face_3310.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id17_id2_0007_face_4283",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id17_id2_0007_face_4283.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id19_id25_0005_face_5257",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id19_id25_0005_face_5257.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id0_0002_face_5531",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id0_0002_face_5531.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id16_0002_face_5610",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id16_0002_face_5610.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id16_0003_face_5618",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id16_0003_face_5618.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id17_0009_face_5748",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id17_0009_face_5748.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id21_0005_face_5879",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id21_0005_face_5879.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id31_0006_face_6374",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id31_0006_face_6374.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id37_0001_face_6489",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id37_0001_face_6489.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id1_id4_0007_face_6705",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id1_id4_0007_face_6705.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id20_id17_0000_face_7038",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id20_id17_0000_face_7038.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id20_id4_0008_face_8637",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id20_id4_0008_face_8637.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id20_id9_0004_face_8743",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id20_id9_0004_face_8743.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id21_id38_0008_face_10403",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id21_id38_0008_face_10403.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id23_id1_0006_face_11439",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id23_id1_0006_face_11439.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id23_id22_0009_face_11638",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id23_id22_0009_face_11638.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id23_id24_0009_face_11708",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id23_id24_0009_face_11708.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id23_id38_0007_face_12721",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id23_id38_0007_face_12721.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id25_id20_0005_face_13829",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id25_id20_0005_face_13829.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id25_id21_0003_face_13880",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id25_id21_0003_face_13880.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id26_id19_0004_face_14501",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id26_id19_0004_face_14501.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id26_id33_0006_face_15344",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id26_id33_0006_face_15344.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id27_id21_0008_face_16046",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id27_id21_0008_face_16046.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id27_id22_0001_face_16077",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id27_id22_0001_face_16077.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id27_id24_0007_face_16263",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id27_id24_0007_face_16263.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id28_id21_0000_face_17023",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id28_id21_0000_face_17023.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id28_id22_0004_face_17141",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id28_id22_0004_face_17141.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id28_id30_0001_face_17756",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id28_id30_0001_face_17756.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id28_id31_0001_face_17852",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id28_id31_0001_face_17852.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id28_id31_0008_face_17889",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id28_id31_0008_face_17889.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id28_id32_0000_face_17915",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id28_id32_0000_face_17915.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id29_id20_0006_face_18783",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id29_id20_0006_face_18783.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id29_id20_0008_face_18793",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id29_id20_0008_face_18793.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id29_id30_0002_face_19088",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id29_id30_0002_face_19088.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id29_id34_0004_face_19380",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id29_id34_0004_face_19380.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id2_id23_0001_face_20208",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id2_id23_0001_face_20208.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id30_id29_0003_face_21817",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id30_id29_0003_face_21817.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id30_id37_0009_face_22469",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id30_id37_0009_face_22469.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id31_id1_0006_face_23105",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id31_id1_0006_face_23105.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id31_id32_0004_face_23854",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id31_id32_0004_face_23854.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id31_id33_0004_face_23938",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id31_id33_0004_face_23938.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id31_id35_0007_face_24140",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id31_id35_0007_face_24140.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id31_id9_0002_face_24598",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id31_id9_0002_face_24598.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id31_id9_0002_face_24603",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id31_id9_0002_face_24603.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id32_id26_0005_face_24807",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id32_id26_0005_face_24807.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id32_id28_0000_face_24846",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id32_id28_0000_face_24846.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id34_id30_0000_face_26621",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id34_id30_0000_face_26621.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id34_id31_0009_face_26777",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id34_id31_0009_face_26777.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id34_id33_0001_face_26879",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id34_id33_0001_face_26879.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id35_id21_0008_face_27514",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id35_id21_0008_face_27514.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id35_id32_0006_face_28136",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id35_id32_0006_face_28136.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id37_id1_0004_face_28958",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id37_id1_0004_face_28958.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id37_id1_0005_face_28973",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id37_id1_0005_face_28973.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id37_id2_0001_face_29408",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id37_id2_0001_face_29408.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id38_id33_0002_face_30954",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id38_id33_0002_face_30954.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id38_id35_0007_face_31184",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id38_id35_0007_face_31184.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id41_id42_0004_face_34208",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id41_id42_0004_face_34208.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id41_id42_0006_face_34212",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id41_id42_0006_face_34212.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id41_id43_0001_face_34261",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id41_id43_0001_face_34261.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id42_id39_0001_face_34744",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id42_id39_0001_face_34744.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id42_id45_0003_face_34944",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id42_id45_0003_face_34944.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id44_id48_0001_face_36152",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id44_id48_0001_face_36152.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id45_id42_0002_face_36481",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id45_id42_0002_face_36481.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id45_id47_0004_face_36842",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id45_id47_0004_face_36842.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id46_id41_0004_face_37144",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id46_id41_0004_face_37144.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id46_id42_0003_face_37221",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id46_id42_0003_face_37221.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id47_id41_0006_face_37892",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id47_id41_0006_face_37892.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id47_id45_0009_face_38284",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id47_id45_0009_face_38284.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id48_id40_0000_face_38560",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id48_id40_0000_face_38560.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id48_id47_0002_face_39155",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id48_id47_0002_face_39155.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id4_id30_0002_face_40676",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id4_id30_0002_face_40676.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id50_id52_0003_face_41445",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id50_id52_0003_face_41445.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id50_id53_0001_face_41495",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id50_id53_0001_face_41495.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id51_id54_0005_face_42139",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id51_id54_0005_face_42139.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id53_id54_0006_face_43591",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id53_id54_0006_face_43591.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id54_id56_0002_face_44459",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id54_id56_0002_face_44459.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id57_id58_0005_face_46529",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id57_id58_0005_face_46529.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id6_id16_0000_face_47887",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id6_id16_0000_face_47887.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id6_id37_0006_face_48734",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id6_id37_0006_face_48734.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id6_id3_0007_face_48823",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id6_id3_0007_face_48823.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id7_id10_0009_face_49055",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id7_id10_0009_face_49055.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id7_id11_0002_face_49083",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id7_id11_0002_face_49083.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id7_id13_0000_face_49188",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id7_id13_0000_face_49188.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id8_id3_0002_face_49375",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id8_id3_0002_face_49375.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id9_id17_0004_face_49759",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id9_id17_0004_face_49759.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id9_id2_0006_face_50238",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id9_id2_0006_face_50238.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id9_id35_0001_face_50368",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id9_id35_0001_face_50368.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    },
+    {
+      "sample_id": "CELEBDF_SYNTHESIS_id9_id3_0007_face_50520",
+      "file_path": "D:\\AutoCAD 2022\\deepfake_detection\\datasets\\Celeb-V2\\Test\\fake\\id9_id3_0007_face_50520.jpg",
+      "ground_truth": "MANIPULATED",
+      "gt_binary": 1,
+      "dataset_name": "Celeb-DF_v2",
+      "category": "Celeb-synthesis",
+      "manipulation_type": "face_swap_deepfake"
+    }
+  ]
+}

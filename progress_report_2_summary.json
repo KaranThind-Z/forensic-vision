@@ -1,0 +1,10 @@
+{
+  "report_type": "second_progress",
+  "phases_covered": "31-51",
+  "current_version": "v2.2.0-triage-ready",
+  "current_accuracy": 0.82,
+  "current_auc": 0.8596,
+  "current_fpr": 0.10,
+  "known_limitations_count": 7,
+  "recommendation": "SHIP_AS_TRIAGE_TOOL"
+}

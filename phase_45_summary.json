@@ -1,0 +1,11 @@
+{
+  "config": "option_A_localization_override_kept_gend_reverted",
+  "ai_image_verdict": "LIKELY_MANIPULATED",
+  "accuracy_final": 0.82,
+  "auc_final": 0.8596,
+  "real_world_fpr_final": 0.1,
+  "ffpp_accuracy_final": 0.76,
+  "null_control_auc": 0.5011,
+  "shipped": true,
+  "tag": "v2.2.0-triage-ready"
+}

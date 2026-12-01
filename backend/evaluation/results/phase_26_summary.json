@@ -1,0 +1,39 @@
+{
+  "phase": 26,
+  "evaluation_timestamp": "2026-09-29",
+  "frozen_decision_threshold": 0.52005,
+  "ood_datasets_available": [
+    {
+      "name": "StyleGAN-and-StyleGAN2-Combined-Dataset",
+      "path": "D:\\movies\\archive\\Final Dataset",
+      "manipulation_family": "StyleGAN_StyleGAN2",
+      "domain": "Far-OOD GAN Synthesis",
+      "sample_count": 40
+    }
+  ],
+  "per_family_auc": {
+    "StyleGAN_StyleGAN2": 0.5725
+  },
+  "per_family_recall_at_threshold": {
+    "StyleGAN_StyleGAN2": 0.6
+  },
+  "per_detector_auc": {
+    "XceptionNet": 0.51,
+    "GenD_CLIP": 0.5488,
+    "TruFor_Local": 0.605,
+    "learned_meta_v3": 0.5725
+  },
+  "drift_psi": 3.5109,
+  "drift_ks_d": 0.255,
+  "drift_ks_p": 0.022817,
+  "drift_verdict": "SIGNIFICANT",
+  "catastrophic_failures": [
+    {
+      "generator_family": "StyleGAN_StyleGAN2",
+      "auc": 0.5725,
+      "failing_detector": "XceptionNet + GenD (GAN distribution gap)",
+      "mitigation": "Fine-tune XceptionNet or augment ensemble with modern proactive GAN/Diffusion frequency detectors."
+    }
+  ],
+  "phase_27_recommendation": "Catastrophic OOD gap on modern GAN synthesis (StyleGAN/StyleGAN2). Recommend fine-tuning XceptionNet on GAN distributions and integrating a dedicated diffusion/GAN forensic head."
+}

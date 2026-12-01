@@ -1,0 +1,19 @@
+{
+  "phase_63_fix_present_in_video": false,
+  "phase_64_fix_present_in_video": false,
+  "aggregation_method": "max",
+  "anomaly_ratio_threshold": 0.30,
+  "root_cause_hypothesis": "aggregation uses max instead of mean: subject track max_coverage retains uncorroborated single-frame TruFor spatial overlap (>0.70) across all frames, triggering the Phase 44 Localization Override in EvidenceFusionEngine despite authentic UniVFD and GenD scores",
+  "failing_videos": [
+    "000.mp4",
+    "001.mp4",
+    "003.mp4",
+    "004.mp4"
+  ],
+  "failing_frame_examples": [
+    "000.mp4 frame #0: PeakLocal=0.9948, overlap Face (Subject #1)=100.0%, UniVFD=0.2081",
+    "001.mp4 frame #0: PeakLocal=0.9998, overlap backpack #30=93.4%, UniVFD=0.1989",
+    "003.mp4 frame #0: PeakLocal=0.9851, overlap Face (Subject #1)=100.0%, UniVFD=0.2084",
+    "004.mp4 frame #0: PeakLocal=0.9933, overlap Face (Subject #1)=100.0%, UniVFD=0.1849"
+  ]
+}

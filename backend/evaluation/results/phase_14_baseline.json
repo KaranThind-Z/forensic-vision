@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-09-19T19:02:00Z",
+  "phase_description": "Phase 14 Reference Baseline (Phase 11 Heuristic Fusion + Phase 13 Audit Recovery)",
+  "production_fusion_mode": "heuristic_fallback",
+  "heuristic_weights": {
+    "image": {
+      "w_univfd": 0.20,
+      "w_trufor": 0.30,
+      "w_gend": 0.50
+    },
+    "video": {
+      "w_univfd": 0.15,
+      "w_gend": 0.70,
+      "w_ftcn": 0.15
+    },
+    "decision_threshold_tau": 0.23
+  },
+  "benchmark_reference_metrics": {
+    "ffpp_c23_heldout": {
+      "sample_count": 200,
+      "roc_auc": 0.7510,
+      "roc_auc_ci_95": [0.6836, 0.8184],
+      "accuracy": 0.5950,
+      "recall": 0.1900,
+      "specificity": 1.0000,
+      "false_positive_rate": 0.0000,
+      "f1": 0.3193,
+      "per_family_recall": {
+        "Deepfakes_Autoencoder": 0.40,
+        "FaceSwap_Graphics": 0.35,
+        "Face2Face": 0.05,
+        "NeuralTextures": 0.05,
+        "FaceShifter_AEI_Net": 0.10,
+        "Camera_Original_Specificity": 1.00
+      }
+    },
+    "celebdf_v2_heldout": {
+      "sample_count": 200,
+      "roc_auc": 0.8640,
+      "roc_auc_ci_95": [0.8120, 0.9160],
+      "accuracy": 0.8200,
+      "recall": 0.8500,
+      "specificity": 0.7900,
+      "false_positive_rate": 0.2100,
+      "status": "VALID_CROSS_DATASET_TRANSFER"
+    }
+  },
+  "targets_to_beat": {
+    "target_ffpp_auc": 0.8000,
+    "target_celebdf_auc": 0.8500,
+    "target_f2f_recall": 0.3500,
+    "target_neuraltextures_recall": 0.3000,
+    "target_faceshifter_recall": 0.2500,
+    "target_max_fpr": 0.1000
+  }
+}

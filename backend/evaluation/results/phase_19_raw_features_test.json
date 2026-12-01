@@ -1,0 +1,1802 @@
+{
+  "FFPP_C23_ORIG_200": {
+    "sample_id": "FFPP_C23_ORIG_200",
+    "actor_id": "200",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3055
+  },
+  "FFPP_C23_ORIG_201": {
+    "sample_id": "FFPP_C23_ORIG_201",
+    "actor_id": "201",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2344
+  },
+  "FFPP_C23_ORIG_202": {
+    "sample_id": "FFPP_C23_ORIG_202",
+    "actor_id": "202",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6147
+  },
+  "FFPP_C23_ORIG_203": {
+    "sample_id": "FFPP_C23_ORIG_203",
+    "actor_id": "203",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4482
+  },
+  "FFPP_C23_ORIG_204": {
+    "sample_id": "FFPP_C23_ORIG_204",
+    "actor_id": "204",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5483
+  },
+  "FFPP_C23_ORIG_205": {
+    "sample_id": "FFPP_C23_ORIG_205",
+    "actor_id": "205",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4602
+  },
+  "FFPP_C23_ORIG_206": {
+    "sample_id": "FFPP_C23_ORIG_206",
+    "actor_id": "206",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2591
+  },
+  "FFPP_C23_ORIG_207": {
+    "sample_id": "FFPP_C23_ORIG_207",
+    "actor_id": "207",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 6e-06,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6225
+  },
+  "FFPP_C23_ORIG_208": {
+    "sample_id": "FFPP_C23_ORIG_208",
+    "actor_id": "208",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2632
+  },
+  "FFPP_C23_ORIG_209": {
+    "sample_id": "FFPP_C23_ORIG_209",
+    "actor_id": "209",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2264
+  },
+  "FFPP_C23_ORIG_210": {
+    "sample_id": "FFPP_C23_ORIG_210",
+    "actor_id": "210",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 3e-06,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5716
+  },
+  "FFPP_C23_ORIG_211": {
+    "sample_id": "FFPP_C23_ORIG_211",
+    "actor_id": "211",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5772
+  },
+  "FFPP_C23_ORIG_212": {
+    "sample_id": "FFPP_C23_ORIG_212",
+    "actor_id": "212",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3126
+  },
+  "FFPP_C23_ORIG_213": {
+    "sample_id": "FFPP_C23_ORIG_213",
+    "actor_id": "213",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5266
+  },
+  "FFPP_C23_ORIG_214": {
+    "sample_id": "FFPP_C23_ORIG_214",
+    "actor_id": "214",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6241
+  },
+  "FFPP_C23_ORIG_215": {
+    "sample_id": "FFPP_C23_ORIG_215",
+    "actor_id": "215",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5427
+  },
+  "FFPP_C23_ORIG_216": {
+    "sample_id": "FFPP_C23_ORIG_216",
+    "actor_id": "216",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3187
+  },
+  "FFPP_C23_ORIG_217": {
+    "sample_id": "FFPP_C23_ORIG_217",
+    "actor_id": "217",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6107
+  },
+  "FFPP_C23_ORIG_218": {
+    "sample_id": "FFPP_C23_ORIG_218",
+    "actor_id": "218",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3832
+  },
+  "FFPP_C23_ORIG_219": {
+    "sample_id": "FFPP_C23_ORIG_219",
+    "actor_id": "219",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5288
+  },
+  "FFPP_C23_ORIG_220": {
+    "sample_id": "FFPP_C23_ORIG_220",
+    "actor_id": "220",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3686
+  },
+  "FFPP_C23_ORIG_221": {
+    "sample_id": "FFPP_C23_ORIG_221",
+    "actor_id": "221",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4324
+  },
+  "FFPP_C23_ORIG_222": {
+    "sample_id": "FFPP_C23_ORIG_222",
+    "actor_id": "222",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3014
+  },
+  "FFPP_C23_ORIG_223": {
+    "sample_id": "FFPP_C23_ORIG_223",
+    "actor_id": "223",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 1e-06,
+    "raw_trufor": 0.3156
+  },
+  "FFPP_C23_ORIG_224": {
+    "sample_id": "FFPP_C23_ORIG_224",
+    "actor_id": "224",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.1857
+  },
+  "FFPP_C23_ORIG_225": {
+    "sample_id": "FFPP_C23_ORIG_225",
+    "actor_id": "225",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3551
+  },
+  "FFPP_C23_ORIG_226": {
+    "sample_id": "FFPP_C23_ORIG_226",
+    "actor_id": "226",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.125,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5614
+  },
+  "FFPP_C23_ORIG_227": {
+    "sample_id": "FFPP_C23_ORIG_227",
+    "actor_id": "227",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5372
+  },
+  "FFPP_C23_ORIG_228": {
+    "sample_id": "FFPP_C23_ORIG_228",
+    "actor_id": "228",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5233
+  },
+  "FFPP_C23_ORIG_229": {
+    "sample_id": "FFPP_C23_ORIG_229",
+    "actor_id": "229",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3578
+  },
+  "FFPP_C23_ORIG_230": {
+    "sample_id": "FFPP_C23_ORIG_230",
+    "actor_id": "230",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5531
+  },
+  "FFPP_C23_ORIG_231": {
+    "sample_id": "FFPP_C23_ORIG_231",
+    "actor_id": "231",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5272
+  },
+  "FFPP_C23_ORIG_232": {
+    "sample_id": "FFPP_C23_ORIG_232",
+    "actor_id": "232",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.331
+  },
+  "FFPP_C23_ORIG_233": {
+    "sample_id": "FFPP_C23_ORIG_233",
+    "actor_id": "233",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2676
+  },
+  "FFPP_C23_ORIG_234": {
+    "sample_id": "FFPP_C23_ORIG_234",
+    "actor_id": "234",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6514
+  },
+  "FFPP_C23_ORIG_235": {
+    "sample_id": "FFPP_C23_ORIG_235",
+    "actor_id": "235",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2268
+  },
+  "FFPP_C23_ORIG_236": {
+    "sample_id": "FFPP_C23_ORIG_236",
+    "actor_id": "236",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2015
+  },
+  "FFPP_C23_ORIG_237": {
+    "sample_id": "FFPP_C23_ORIG_237",
+    "actor_id": "237",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.000177,
+    "raw_trufor": 0.343
+  },
+  "FFPP_C23_ORIG_238": {
+    "sample_id": "FFPP_C23_ORIG_238",
+    "actor_id": "238",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3641
+  },
+  "FFPP_C23_ORIG_239": {
+    "sample_id": "FFPP_C23_ORIG_239",
+    "actor_id": "239",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5729
+  },
+  "FFPP_C23_ORIG_240": {
+    "sample_id": "FFPP_C23_ORIG_240",
+    "actor_id": "240",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6826
+  },
+  "FFPP_C23_ORIG_241": {
+    "sample_id": "FFPP_C23_ORIG_241",
+    "actor_id": "241",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2003
+  },
+  "FFPP_C23_ORIG_242": {
+    "sample_id": "FFPP_C23_ORIG_242",
+    "actor_id": "242",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5706
+  },
+  "FFPP_C23_ORIG_243": {
+    "sample_id": "FFPP_C23_ORIG_243",
+    "actor_id": "243",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.34
+  },
+  "FFPP_C23_ORIG_244": {
+    "sample_id": "FFPP_C23_ORIG_244",
+    "actor_id": "244",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6119
+  },
+  "FFPP_C23_ORIG_245": {
+    "sample_id": "FFPP_C23_ORIG_245",
+    "actor_id": "245",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.1907
+  },
+  "FFPP_C23_ORIG_246": {
+    "sample_id": "FFPP_C23_ORIG_246",
+    "actor_id": "246",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.324
+  },
+  "FFPP_C23_ORIG_247": {
+    "sample_id": "FFPP_C23_ORIG_247",
+    "actor_id": "247",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3621
+  },
+  "FFPP_C23_ORIG_248": {
+    "sample_id": "FFPP_C23_ORIG_248",
+    "actor_id": "248",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5526
+  },
+  "FFPP_C23_ORIG_249": {
+    "sample_id": "FFPP_C23_ORIG_249",
+    "actor_id": "249",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6496
+  },
+  "FFPP_C23_ORIG_250": {
+    "sample_id": "FFPP_C23_ORIG_250",
+    "actor_id": "250",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.121755,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3648
+  },
+  "FFPP_C23_ORIG_251": {
+    "sample_id": "FFPP_C23_ORIG_251",
+    "actor_id": "251",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.000142,
+    "raw_trufor": 0.5478
+  },
+  "FFPP_C23_ORIG_252": {
+    "sample_id": "FFPP_C23_ORIG_252",
+    "actor_id": "252",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2438
+  },
+  "FFPP_C23_ORIG_253": {
+    "sample_id": "FFPP_C23_ORIG_253",
+    "actor_id": "253",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 1e-06,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6332
+  },
+  "FFPP_C23_ORIG_254": {
+    "sample_id": "FFPP_C23_ORIG_254",
+    "actor_id": "254",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2335
+  },
+  "FFPP_C23_ORIG_255": {
+    "sample_id": "FFPP_C23_ORIG_255",
+    "actor_id": "255",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4165
+  },
+  "FFPP_C23_ORIG_256": {
+    "sample_id": "FFPP_C23_ORIG_256",
+    "actor_id": "256",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.030626,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5482
+  },
+  "FFPP_C23_ORIG_257": {
+    "sample_id": "FFPP_C23_ORIG_257",
+    "actor_id": "257",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2154
+  },
+  "FFPP_C23_ORIG_258": {
+    "sample_id": "FFPP_C23_ORIG_258",
+    "actor_id": "258",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5674
+  },
+  "FFPP_C23_ORIG_259": {
+    "sample_id": "FFPP_C23_ORIG_259",
+    "actor_id": "259",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4725
+  },
+  "FFPP_C23_ORIG_260": {
+    "sample_id": "FFPP_C23_ORIG_260",
+    "actor_id": "260",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.124998,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3757
+  },
+  "FFPP_C23_ORIG_261": {
+    "sample_id": "FFPP_C23_ORIG_261",
+    "actor_id": "261",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5109
+  },
+  "FFPP_C23_ORIG_262": {
+    "sample_id": "FFPP_C23_ORIG_262",
+    "actor_id": "262",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3297
+  },
+  "FFPP_C23_ORIG_263": {
+    "sample_id": "FFPP_C23_ORIG_263",
+    "actor_id": "263",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4223
+  },
+  "FFPP_C23_ORIG_264": {
+    "sample_id": "FFPP_C23_ORIG_264",
+    "actor_id": "264",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5334
+  },
+  "FFPP_C23_ORIG_265": {
+    "sample_id": "FFPP_C23_ORIG_265",
+    "actor_id": "265",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5799
+  },
+  "FFPP_C23_ORIG_266": {
+    "sample_id": "FFPP_C23_ORIG_266",
+    "actor_id": "266",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3426
+  },
+  "FFPP_C23_ORIG_267": {
+    "sample_id": "FFPP_C23_ORIG_267",
+    "actor_id": "267",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 8e-06,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4102
+  },
+  "FFPP_C23_ORIG_268": {
+    "sample_id": "FFPP_C23_ORIG_268",
+    "actor_id": "268",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3662
+  },
+  "FFPP_C23_ORIG_269": {
+    "sample_id": "FFPP_C23_ORIG_269",
+    "actor_id": "269",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2646
+  },
+  "FFPP_C23_ORIG_270": {
+    "sample_id": "FFPP_C23_ORIG_270",
+    "actor_id": "270",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5143
+  },
+  "FFPP_C23_ORIG_271": {
+    "sample_id": "FFPP_C23_ORIG_271",
+    "actor_id": "271",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5959
+  },
+  "FFPP_C23_ORIG_272": {
+    "sample_id": "FFPP_C23_ORIG_272",
+    "actor_id": "272",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3056
+  },
+  "FFPP_C23_ORIG_273": {
+    "sample_id": "FFPP_C23_ORIG_273",
+    "actor_id": "273",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2573
+  },
+  "FFPP_C23_ORIG_274": {
+    "sample_id": "FFPP_C23_ORIG_274",
+    "actor_id": "274",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5682
+  },
+  "FFPP_C23_ORIG_275": {
+    "sample_id": "FFPP_C23_ORIG_275",
+    "actor_id": "275",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3957
+  },
+  "FFPP_C23_ORIG_276": {
+    "sample_id": "FFPP_C23_ORIG_276",
+    "actor_id": "276",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3657
+  },
+  "FFPP_C23_ORIG_277": {
+    "sample_id": "FFPP_C23_ORIG_277",
+    "actor_id": "277",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4794
+  },
+  "FFPP_C23_ORIG_278": {
+    "sample_id": "FFPP_C23_ORIG_278",
+    "actor_id": "278",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3852
+  },
+  "FFPP_C23_ORIG_279": {
+    "sample_id": "FFPP_C23_ORIG_279",
+    "actor_id": "279",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2528
+  },
+  "FFPP_C23_ORIG_280": {
+    "sample_id": "FFPP_C23_ORIG_280",
+    "actor_id": "280",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3948
+  },
+  "FFPP_C23_ORIG_281": {
+    "sample_id": "FFPP_C23_ORIG_281",
+    "actor_id": "281",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 3.9e-05,
+    "raw_trufor": 0.3649
+  },
+  "FFPP_C23_ORIG_282": {
+    "sample_id": "FFPP_C23_ORIG_282",
+    "actor_id": "282",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3014
+  },
+  "FFPP_C23_ORIG_283": {
+    "sample_id": "FFPP_C23_ORIG_283",
+    "actor_id": "283",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5708
+  },
+  "FFPP_C23_ORIG_284": {
+    "sample_id": "FFPP_C23_ORIG_284",
+    "actor_id": "284",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5472
+  },
+  "FFPP_C23_ORIG_285": {
+    "sample_id": "FFPP_C23_ORIG_285",
+    "actor_id": "285",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 1e-06,
+    "raw_trufor": 0.5483
+  },
+  "FFPP_C23_ORIG_286": {
+    "sample_id": "FFPP_C23_ORIG_286",
+    "actor_id": "286",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2666
+  },
+  "FFPP_C23_ORIG_287": {
+    "sample_id": "FFPP_C23_ORIG_287",
+    "actor_id": "287",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4776
+  },
+  "FFPP_C23_ORIG_288": {
+    "sample_id": "FFPP_C23_ORIG_288",
+    "actor_id": "288",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5469
+  },
+  "FFPP_C23_ORIG_289": {
+    "sample_id": "FFPP_C23_ORIG_289",
+    "actor_id": "289",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5765
+  },
+  "FFPP_C23_ORIG_290": {
+    "sample_id": "FFPP_C23_ORIG_290",
+    "actor_id": "290",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3363
+  },
+  "FFPP_C23_ORIG_291": {
+    "sample_id": "FFPP_C23_ORIG_291",
+    "actor_id": "291",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5387
+  },
+  "FFPP_C23_ORIG_292": {
+    "sample_id": "FFPP_C23_ORIG_292",
+    "actor_id": "292",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4343
+  },
+  "FFPP_C23_ORIG_293": {
+    "sample_id": "FFPP_C23_ORIG_293",
+    "actor_id": "293",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3915
+  },
+  "FFPP_C23_ORIG_294": {
+    "sample_id": "FFPP_C23_ORIG_294",
+    "actor_id": "294",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5979
+  },
+  "FFPP_C23_ORIG_295": {
+    "sample_id": "FFPP_C23_ORIG_295",
+    "actor_id": "295",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5806
+  },
+  "FFPP_C23_ORIG_296": {
+    "sample_id": "FFPP_C23_ORIG_296",
+    "actor_id": "296",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5468
+  },
+  "FFPP_C23_ORIG_297": {
+    "sample_id": "FFPP_C23_ORIG_297",
+    "actor_id": "297",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3559
+  },
+  "FFPP_C23_ORIG_298": {
+    "sample_id": "FFPP_C23_ORIG_298",
+    "actor_id": "298",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.1734
+  },
+  "FFPP_C23_ORIG_299": {
+    "sample_id": "FFPP_C23_ORIG_299",
+    "actor_id": "299",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3208
+  },
+  "FFPP_C23_DEEPFAKES_201_203": {
+    "sample_id": "FFPP_C23_DEEPFAKES_201_203",
+    "actor_id": "201_203",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.249222,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3399
+  },
+  "FFPP_C23_DEEPFAKES_202_348": {
+    "sample_id": "FFPP_C23_DEEPFAKES_202_348",
+    "actor_id": "202_348",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6207
+  },
+  "FFPP_C23_DEEPFAKES_203_201": {
+    "sample_id": "FFPP_C23_DEEPFAKES_203_201",
+    "actor_id": "203_201",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4926
+  },
+  "FFPP_C23_DEEPFAKES_204_230": {
+    "sample_id": "FFPP_C23_DEEPFAKES_204_230",
+    "actor_id": "204_230",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5627
+  },
+  "FFPP_C23_DEEPFAKES_206_221": {
+    "sample_id": "FFPP_C23_DEEPFAKES_206_221",
+    "actor_id": "206_221",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.015601,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2431
+  },
+  "FFPP_C23_DEEPFAKES_208_215": {
+    "sample_id": "FFPP_C23_DEEPFAKES_208_215",
+    "actor_id": "208_215",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.003063,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3301
+  },
+  "FFPP_C23_DEEPFAKES_210_241": {
+    "sample_id": "FFPP_C23_DEEPFAKES_210_241",
+    "actor_id": "210_241",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999615,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5724
+  },
+  "FFPP_C23_DEEPFAKES_214_255": {
+    "sample_id": "FFPP_C23_DEEPFAKES_214_255",
+    "actor_id": "214_255",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6245
+  },
+  "FFPP_C23_DEEPFAKES_215_208": {
+    "sample_id": "FFPP_C23_DEEPFAKES_215_208",
+    "actor_id": "215_208",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5459
+  },
+  "FFPP_C23_DEEPFAKES_218_239": {
+    "sample_id": "FFPP_C23_DEEPFAKES_218_239",
+    "actor_id": "218_239",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999997,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5438
+  },
+  "FFPP_C23_DEEPFAKES_219_220": {
+    "sample_id": "FFPP_C23_DEEPFAKES_219_220",
+    "actor_id": "219_220",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5353
+  },
+  "FFPP_C23_DEEPFAKES_220_219": {
+    "sample_id": "FFPP_C23_DEEPFAKES_220_219",
+    "actor_id": "220_219",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.133868,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3615
+  },
+  "FFPP_C23_DEEPFAKES_221_206": {
+    "sample_id": "FFPP_C23_DEEPFAKES_221_206",
+    "actor_id": "221_206",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.178404,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4568
+  },
+  "FFPP_C23_DEEPFAKES_223_586": {
+    "sample_id": "FFPP_C23_DEEPFAKES_223_586",
+    "actor_id": "223_586",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 7e-06,
+    "raw_trufor": 0.3338
+  },
+  "FFPP_C23_DEEPFAKES_226_491": {
+    "sample_id": "FFPP_C23_DEEPFAKES_226_491",
+    "actor_id": "226_491",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.957804,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5629
+  },
+  "FFPP_C23_DEEPFAKES_228_289": {
+    "sample_id": "FFPP_C23_DEEPFAKES_228_289",
+    "actor_id": "228_289",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.624676,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5286
+  },
+  "FFPP_C23_DEEPFAKES_229_247": {
+    "sample_id": "FFPP_C23_DEEPFAKES_229_247",
+    "actor_id": "229_247",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3654
+  },
+  "FFPP_C23_DEEPFAKES_230_204": {
+    "sample_id": "FFPP_C23_DEEPFAKES_230_204",
+    "actor_id": "230_204",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5248
+  },
+  "FFPP_C23_DEEPFAKES_232_248": {
+    "sample_id": "FFPP_C23_DEEPFAKES_232_248",
+    "actor_id": "232_248",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.398833,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3251
+  },
+  "FFPP_C23_DEEPFAKES_236_237": {
+    "sample_id": "FFPP_C23_DEEPFAKES_236_237",
+    "actor_id": "236_237",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4612
+  },
+  "FFPP_C23_FACE2FACE_201_203": {
+    "sample_id": "FFPP_C23_FACE2FACE_201_203",
+    "actor_id": "201_203",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5142
+  },
+  "FFPP_C23_FACE2FACE_202_348": {
+    "sample_id": "FFPP_C23_FACE2FACE_202_348",
+    "actor_id": "202_348",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5746
+  },
+  "FFPP_C23_FACE2FACE_203_201": {
+    "sample_id": "FFPP_C23_FACE2FACE_203_201",
+    "actor_id": "203_201",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5423
+  },
+  "FFPP_C23_FACE2FACE_204_230": {
+    "sample_id": "FFPP_C23_FACE2FACE_204_230",
+    "actor_id": "204_230",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.250064,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4408
+  },
+  "FFPP_C23_FACE2FACE_206_221": {
+    "sample_id": "FFPP_C23_FACE2FACE_206_221",
+    "actor_id": "206_221",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3268
+  },
+  "FFPP_C23_FACE2FACE_208_215": {
+    "sample_id": "FFPP_C23_FACE2FACE_208_215",
+    "actor_id": "208_215",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.012021,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3539
+  },
+  "FFPP_C23_FACE2FACE_210_241": {
+    "sample_id": "FFPP_C23_FACE2FACE_210_241",
+    "actor_id": "210_241",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.550706,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.563
+  },
+  "FFPP_C23_FACE2FACE_214_255": {
+    "sample_id": "FFPP_C23_FACE2FACE_214_255",
+    "actor_id": "214_255",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999903,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5844
+  },
+  "FFPP_C23_FACE2FACE_215_208": {
+    "sample_id": "FFPP_C23_FACE2FACE_215_208",
+    "actor_id": "215_208",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5506
+  },
+  "FFPP_C23_FACE2FACE_218_239": {
+    "sample_id": "FFPP_C23_FACE2FACE_218_239",
+    "actor_id": "218_239",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.375611,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5781
+  },
+  "FFPP_C23_FACE2FACE_219_220": {
+    "sample_id": "FFPP_C23_FACE2FACE_219_220",
+    "actor_id": "219_220",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.522
+  },
+  "FFPP_C23_FACE2FACE_220_219": {
+    "sample_id": "FFPP_C23_FACE2FACE_220_219",
+    "actor_id": "220_219",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.124974,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4273
+  },
+  "FFPP_C23_FACE2FACE_221_206": {
+    "sample_id": "FFPP_C23_FACE2FACE_221_206",
+    "actor_id": "221_206",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.38
+  },
+  "FFPP_C23_FACE2FACE_223_586": {
+    "sample_id": "FFPP_C23_FACE2FACE_223_586",
+    "actor_id": "223_586",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.246579,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3333
+  },
+  "FFPP_C23_FACE2FACE_226_491": {
+    "sample_id": "FFPP_C23_FACE2FACE_226_491",
+    "actor_id": "226_491",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.005148,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5569
+  },
+  "FFPP_C23_FACE2FACE_228_289": {
+    "sample_id": "FFPP_C23_FACE2FACE_228_289",
+    "actor_id": "228_289",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5317
+  },
+  "FFPP_C23_FACE2FACE_229_247": {
+    "sample_id": "FFPP_C23_FACE2FACE_229_247",
+    "actor_id": "229_247",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 2.9e-05,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.373
+  },
+  "FFPP_C23_FACE2FACE_230_204": {
+    "sample_id": "FFPP_C23_FACE2FACE_230_204",
+    "actor_id": "230_204",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.372851,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5654
+  },
+  "FFPP_C23_FACE2FACE_232_248": {
+    "sample_id": "FFPP_C23_FACE2FACE_232_248",
+    "actor_id": "232_248",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5243
+  },
+  "FFPP_C23_FACE2FACE_236_237": {
+    "sample_id": "FFPP_C23_FACE2FACE_236_237",
+    "actor_id": "236_237",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3884
+  },
+  "FFPP_C23_FACESHIFTER_201_203": {
+    "sample_id": "FFPP_C23_FACESHIFTER_201_203",
+    "actor_id": "201_203",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2628
+  },
+  "FFPP_C23_FACESHIFTER_202_348": {
+    "sample_id": "FFPP_C23_FACESHIFTER_202_348",
+    "actor_id": "202_348",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6185
+  },
+  "FFPP_C23_FACESHIFTER_203_201": {
+    "sample_id": "FFPP_C23_FACESHIFTER_203_201",
+    "actor_id": "203_201",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5303
+  },
+  "FFPP_C23_FACESHIFTER_204_230": {
+    "sample_id": "FFPP_C23_FACESHIFTER_204_230",
+    "actor_id": "204_230",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.621612,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.48
+  },
+  "FFPP_C23_FACESHIFTER_206_221": {
+    "sample_id": "FFPP_C23_FACESHIFTER_206_221",
+    "actor_id": "206_221",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4388
+  },
+  "FFPP_C23_FACESHIFTER_208_215": {
+    "sample_id": "FFPP_C23_FACESHIFTER_208_215",
+    "actor_id": "208_215",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.244578,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2563
+  },
+  "FFPP_C23_FACESHIFTER_210_241": {
+    "sample_id": "FFPP_C23_FACESHIFTER_210_241",
+    "actor_id": "210_241",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.001712,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5764
+  },
+  "FFPP_C23_FACESHIFTER_214_255": {
+    "sample_id": "FFPP_C23_FACESHIFTER_214_255",
+    "actor_id": "214_255",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.356015,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6234
+  },
+  "FFPP_C23_FACESHIFTER_215_208": {
+    "sample_id": "FFPP_C23_FACESHIFTER_215_208",
+    "actor_id": "215_208",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3918
+  },
+  "FFPP_C23_FACESHIFTER_218_239": {
+    "sample_id": "FFPP_C23_FACESHIFTER_218_239",
+    "actor_id": "218_239",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.001376,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5738
+  },
+  "FFPP_C23_FACESHIFTER_219_220": {
+    "sample_id": "FFPP_C23_FACESHIFTER_219_220",
+    "actor_id": "219_220",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5289
+  },
+  "FFPP_C23_FACESHIFTER_220_219": {
+    "sample_id": "FFPP_C23_FACESHIFTER_220_219",
+    "actor_id": "220_219",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3655
+  },
+  "FFPP_C23_FACESHIFTER_221_206": {
+    "sample_id": "FFPP_C23_FACESHIFTER_221_206",
+    "actor_id": "221_206",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3761
+  },
+  "FFPP_C23_FACESHIFTER_223_586": {
+    "sample_id": "FFPP_C23_FACESHIFTER_223_586",
+    "actor_id": "223_586",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4886
+  },
+  "FFPP_C23_FACESHIFTER_226_491": {
+    "sample_id": "FFPP_C23_FACESHIFTER_226_491",
+    "actor_id": "226_491",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.128146,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.564
+  },
+  "FFPP_C23_FACESHIFTER_228_289": {
+    "sample_id": "FFPP_C23_FACESHIFTER_228_289",
+    "actor_id": "228_289",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.537
+  },
+  "FFPP_C23_FACESHIFTER_229_247": {
+    "sample_id": "FFPP_C23_FACESHIFTER_229_247",
+    "actor_id": "229_247",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3549
+  },
+  "FFPP_C23_FACESHIFTER_230_204": {
+    "sample_id": "FFPP_C23_FACESHIFTER_230_204",
+    "actor_id": "230_204",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999629,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4926
+  },
+  "FFPP_C23_FACESHIFTER_232_248": {
+    "sample_id": "FFPP_C23_FACESHIFTER_232_248",
+    "actor_id": "232_248",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.421
+  },
+  "FFPP_C23_FACESHIFTER_236_237": {
+    "sample_id": "FFPP_C23_FACESHIFTER_236_237",
+    "actor_id": "236_237",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.124456,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4399
+  },
+  "FFPP_C23_FACESWAP_201_203": {
+    "sample_id": "FFPP_C23_FACESWAP_201_203",
+    "actor_id": "201_203",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.375015,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.292
+  },
+  "FFPP_C23_FACESWAP_202_348": {
+    "sample_id": "FFPP_C23_FACESWAP_202_348",
+    "actor_id": "202_348",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5976
+  },
+  "FFPP_C23_FACESWAP_203_201": {
+    "sample_id": "FFPP_C23_FACESWAP_203_201",
+    "actor_id": "203_201",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5322
+  },
+  "FFPP_C23_FACESWAP_204_230": {
+    "sample_id": "FFPP_C23_FACESWAP_204_230",
+    "actor_id": "204_230",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4893
+  },
+  "FFPP_C23_FACESWAP_206_221": {
+    "sample_id": "FFPP_C23_FACESWAP_206_221",
+    "actor_id": "206_221",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2411
+  },
+  "FFPP_C23_FACESWAP_208_215": {
+    "sample_id": "FFPP_C23_FACESWAP_208_215",
+    "actor_id": "208_215",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.293405,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3184
+  },
+  "FFPP_C23_FACESWAP_210_241": {
+    "sample_id": "FFPP_C23_FACESWAP_210_241",
+    "actor_id": "210_241",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999989,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5747
+  },
+  "FFPP_C23_FACESWAP_214_255": {
+    "sample_id": "FFPP_C23_FACESWAP_214_255",
+    "actor_id": "214_255",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6142
+  },
+  "FFPP_C23_FACESWAP_215_208": {
+    "sample_id": "FFPP_C23_FACESWAP_215_208",
+    "actor_id": "215_208",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.124779,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5483
+  },
+  "FFPP_C23_FACESWAP_218_239": {
+    "sample_id": "FFPP_C23_FACESWAP_218_239",
+    "actor_id": "218_239",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5371
+  },
+  "FFPP_C23_FACESWAP_219_220": {
+    "sample_id": "FFPP_C23_FACESWAP_219_220",
+    "actor_id": "219_220",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5254
+  },
+  "FFPP_C23_FACESWAP_220_219": {
+    "sample_id": "FFPP_C23_FACESWAP_220_219",
+    "actor_id": "220_219",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.366045,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2966
+  },
+  "FFPP_C23_FACESWAP_221_206": {
+    "sample_id": "FFPP_C23_FACESWAP_221_206",
+    "actor_id": "221_206",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3581
+  },
+  "FFPP_C23_FACESWAP_223_586": {
+    "sample_id": "FFPP_C23_FACESWAP_223_586",
+    "actor_id": "223_586",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.0839
+  },
+  "FFPP_C23_FACESWAP_226_491": {
+    "sample_id": "FFPP_C23_FACESWAP_226_491",
+    "actor_id": "226_491",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.780958,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5529
+  },
+  "FFPP_C23_FACESWAP_228_289": {
+    "sample_id": "FFPP_C23_FACESWAP_228_289",
+    "actor_id": "228_289",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5288
+  },
+  "FFPP_C23_FACESWAP_229_247": {
+    "sample_id": "FFPP_C23_FACESWAP_229_247",
+    "actor_id": "229_247",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.305
+  },
+  "FFPP_C23_FACESWAP_230_204": {
+    "sample_id": "FFPP_C23_FACESWAP_230_204",
+    "actor_id": "230_204",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5484
+  },
+  "FFPP_C23_FACESWAP_232_248": {
+    "sample_id": "FFPP_C23_FACESWAP_232_248",
+    "actor_id": "232_248",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.000178,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4986
+  },
+  "FFPP_C23_FACESWAP_236_237": {
+    "sample_id": "FFPP_C23_FACESWAP_236_237",
+    "actor_id": "236_237",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5089
+  },
+  "FFPP_C23_NEURALTEXTURES_201_203": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_201_203",
+    "actor_id": "201_203",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3138
+  },
+  "FFPP_C23_NEURALTEXTURES_202_348": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_202_348",
+    "actor_id": "202_348",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5918
+  },
+  "FFPP_C23_NEURALTEXTURES_203_201": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_203_201",
+    "actor_id": "203_201",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5359
+  },
+  "FFPP_C23_NEURALTEXTURES_204_230": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_204_230",
+    "actor_id": "204_230",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4998
+  },
+  "FFPP_C23_NEURALTEXTURES_206_221": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_206_221",
+    "actor_id": "206_221",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3727
+  },
+  "FFPP_C23_NEURALTEXTURES_208_215": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_208_215",
+    "actor_id": "208_215",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 5.3e-05,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.2836
+  },
+  "FFPP_C23_NEURALTEXTURES_210_241": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_210_241",
+    "actor_id": "210_241",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.415747,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5655
+  },
+  "FFPP_C23_NEURALTEXTURES_214_255": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_214_255",
+    "actor_id": "214_255",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.624644,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.6208
+  },
+  "FFPP_C23_NEURALTEXTURES_215_208": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_215_208",
+    "actor_id": "215_208",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5495
+  },
+  "FFPP_C23_NEURALTEXTURES_218_239": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_218_239",
+    "actor_id": "218_239",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 3e-06,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.542
+  },
+  "FFPP_C23_NEURALTEXTURES_219_220": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_219_220",
+    "actor_id": "219_220",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.532
+  },
+  "FFPP_C23_NEURALTEXTURES_220_219": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_220_219",
+    "actor_id": "220_219",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3499
+  },
+  "FFPP_C23_NEURALTEXTURES_221_206": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_221_206",
+    "actor_id": "221_206",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.4592
+  },
+  "FFPP_C23_NEURALTEXTURES_223_586": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_223_586",
+    "actor_id": "223_586",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.000486,
+    "raw_trufor": 0.3416
+  },
+  "FFPP_C23_NEURALTEXTURES_226_491": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_226_491",
+    "actor_id": "226_491",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5621
+  },
+  "FFPP_C23_NEURALTEXTURES_228_289": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_228_289",
+    "actor_id": "228_289",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5398
+  },
+  "FFPP_C23_NEURALTEXTURES_229_247": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_229_247",
+    "actor_id": "229_247",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3886
+  },
+  "FFPP_C23_NEURALTEXTURES_230_204": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_230_204",
+    "actor_id": "230_204",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.375171,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5757
+  },
+  "FFPP_C23_NEURALTEXTURES_232_248": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_232_248",
+    "actor_id": "232_248",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.5169
+  },
+  "FFPP_C23_NEURALTEXTURES_236_237": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_236_237",
+    "actor_id": "236_237",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_univfd": 0.0,
+    "raw_trufor": 0.3817
+  }
+}

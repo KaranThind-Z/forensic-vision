@@ -1,0 +1,11 @@
+{
+  "yolo_upgraded_to": "yolo26m",
+  "confidence_threshold": 0.15,
+  "open_vocab_detector_enabled": false,
+  "gender_ensemble_deployed": true,
+  "gender_abstention_threshold": 0.7,
+  "avg_detections_before": 1.76,
+  "avg_detections_after": 2.03,
+  "gender_accuracy_before": 0.68,
+  "gender_accuracy_after": 0.94
+}

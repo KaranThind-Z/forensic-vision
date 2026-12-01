@@ -1,0 +1,30 @@
+{
+  "artifact_name": "Phase 10.10 Sealed Calibration-Fitted Parameters",
+  "status": "SEALED BEFORE VALIDATION",
+  "frozen_timestamp": "2026-09-19T12:15:34Z",
+  "calibration_split": {
+    "manifest_path": "E:\\Uni,DF\\forensic-vision\\backend\\evaluation\\manifests\\faceforensics_c23_tuning_manifest.json",
+    "sample_count": 100,
+    "manifest_sha256": "cdbb83d110ab34b2ee3d22408597f71ecf66b08739f2adae1f301c26ea7c086d"
+  },
+  "selection_objective": "Maximize Manipulated Recall subject to Authentic FPR <= 0.10 on Calibration Split",
+  "mathematical_formula": {
+    "description": "S = w_U * UnivFD + w_T * (TruFor * Damping) + w_G * GenD, where Damping = clip(floor + 2.0*GenD + 1.5*UnivFD, 0.0, 1.0) if floor > 0 else 1.0",
+    "weights": {
+      "w_univfd": 0.2,
+      "w_trufor": 0.45,
+      "w_gend": 0.35
+    },
+    "damping_floor": 0.1,
+    "decision_threshold": 0.26
+  },
+  "calibration_performance": {
+    "accuracy": 0.67,
+    "recall": 0.4,
+    "specificity": 0.94,
+    "false_positive_rate": 0.06,
+    "precision": 0.8696,
+    "f1": 0.5479,
+    "roc_auc": 0.6064
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "phase": "Phase 23 Baseline Snapshot",
+  "date": "2026-09-26",
+  "fusion_mode": "learned_meta_v3",
+  "meta_heldout_auc": 0.8981,
+  "phase22_ffpp_auc": 0.8981,
+  "phase22_celebdf_auc": 0.8365,
+  "phase22_fusion_model_sha256": "d44465bdad14cabc3dfd234e9c034f30db850b062f2a3bf72e8b95f855369801",
+  "xception_sha256": "dd61186f9ac8e99aae85982cae338b555dfaeef042f6b699e5a55cae3998ba47",
+  "health_status": "HEALTHY",
+  "tests_green": true
+}

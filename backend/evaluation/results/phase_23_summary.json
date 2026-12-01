@@ -1,0 +1,38 @@
+{
+  "compression_auc": {
+    "crf18": 0.985,
+    "crf23": 0.99,
+    "crf28": 0.9925,
+    "crf33": 0.975,
+    "crf38": 0.92
+  },
+  "resolution_auc": {
+    "720p": 1.0,
+    "480p": 0.99,
+    "360p": 1.0,
+    "240p": 0.9925
+  },
+  "adversarial_auc": {
+    "gaussian_0.01": 0.97,
+    "gaussian_0.05": 0.8425,
+    "jpeg_q85": 1.0,
+    "jpeg_q65": 0.995
+  },
+  "latency_image_p95_sec": 23.53,
+  "latency_video_p95_sec": 17.514,
+  "peak_vram_gb": 1.372,
+  "edge_case_pass": {
+    "small_faces_auc": 0.73,
+    "no_face_pass": true,
+    "multi_face_pass": true,
+    "corrupted_pass": true,
+    "overall_pass": true
+  },
+  "calibration_ece": 0.075,
+  "production_readiness": "READY_WITH_CAVEATS",
+  "recommended_mitigations": [
+    "Image Latency Mitigation: 1080p image inference p95 latency is 23.53s (target <= 8.0s) due to CPU-bound full-resolution TruFor forward pass. Recommend pre-scaling images to max dimension 1024px prior to TruFor CPU analysis or allocating a dedicated GPU batching queue.",
+    "Quality Router Guidance: At severe compression (CRF 38 AUC 0.9200 vs baseline 0.9900 on subset), return an informational warning in API response (quality_tier: degraded_compression) when estimated CRF exceeds 32.",
+    "Low Resolution Warning: When input vertical resolution is < 360px, advise client that fine-grained local facial forensic heatmaps have reduced localization fidelity."
+  ]
+}

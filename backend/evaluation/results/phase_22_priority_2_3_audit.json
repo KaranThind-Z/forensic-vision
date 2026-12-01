@@ -1,0 +1,28 @@
+{
+  "priority_2": {
+    "num_samples": 40,
+    "num_authentic": 20,
+    "num_fake": 20,
+    "mean_authentic_score": 0.538892257027328,
+    "mean_fake_score": 0.9087930448353291,
+    "separation": 0.36990078780800106,
+    "standalone_auc": 0.995,
+    "separation_threshold_met": true,
+    "auc_threshold_met": true
+  },
+  "priority_3": {
+    "null_control_aucs": [
+      0.53,
+      0.4475,
+      0.4725
+    ],
+    "mean_null_auc": 0.48333333333333334,
+    "null_control_pass": true,
+    "determinism_diff": 0.0,
+    "determinism_pass": true,
+    "noise_auc": 0.5349999999999999,
+    "noise_pass": true,
+    "hard_rule_8_reaudit_triggered": true,
+    "hard_rule_8_reaudit_cleared": true
+  }
+}

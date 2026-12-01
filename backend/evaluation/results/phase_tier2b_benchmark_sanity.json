@@ -1,0 +1,16 @@
+{
+  "n_samples": 300,
+  "accuracy": 0.4533,
+  "overall_fpr": 0.0,
+  "recall": 0.0061,
+  "baseline_accuracy": 0.7667,
+  "regression": 0.3134,
+  "ffpp_accuracy": 0.6,
+  "ffpp_fpr": 0.0,
+  "ffpp_samples": 150,
+  "gate_acc_pass": false,
+  "gate_fpr_pass": true,
+  "gate_ffpp_acc_pass": false,
+  "gate_ffpp_fpr_pass": true,
+  "passed_sanity_check": false
+}

@@ -1,0 +1,52 @@
+{
+  "manifest_name": "Phase 9 Template Benchmark Manifest",
+  "manifest_version": "1.0.0",
+  "description": "Template specification and format example for external forensic benchmark datasets.",
+  "entries": [
+    {
+      "sample_id": "EXAMPLE_AUTHENTIC_001",
+      "file_path": "tests/fixtures/smoke_test/01_normal_photo.jpg",
+      "media_type": "image",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Canon_EOS_5D",
+      "resolution": "640x480",
+      "compression_quality": "jpeg_q95",
+      "dataset_source": "Example_Pristine_Set",
+      "split": "test",
+      "metadata": {
+        "notes": "Pristine camera capture with natural PRNU sensor noise"
+      }
+    },
+    {
+      "sample_id": "EXAMPLE_AI_GEN_002",
+      "file_path": "tests/fixtures/smoke_test/02_ai_generated.png",
+      "media_type": "image",
+      "ground_truth": "AI_GENERATED",
+      "manipulation_type": "full_synthetic",
+      "generator_family": "Midjourney_v6",
+      "resolution": "512x512",
+      "compression_quality": "png_lossless",
+      "dataset_source": "Example_GenImage_Set",
+      "split": "test",
+      "metadata": {
+        "prompt": "Cybernetic landscape portrait"
+      }
+    },
+    {
+      "sample_id": "EXAMPLE_MANIPULATED_003",
+      "file_path": "tests/fixtures/smoke_test/03_spliced_manipulation.png",
+      "media_type": "image",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "splicing",
+      "generator_family": "Adobe_Photoshop",
+      "resolution": "640x480",
+      "compression_quality": "png_lossless",
+      "dataset_source": "Example_CASIA_Set",
+      "split": "test",
+      "metadata": {
+        "donor_image": "donor_042.png"
+      }
+    }
+  ]
+}

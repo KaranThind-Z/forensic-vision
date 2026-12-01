@@ -1,0 +1,13 @@
+{
+  "real_world_samples": 77,
+  "baseline_real_accuracy": 0.4286,
+  "baseline_fake_recall": 0.3571,
+  "baseline_overall_accuracy": 0.3896,
+  "new_threshold": 0.05,
+  "new_real_accuracy": 0.4286,
+  "new_fake_recall": 0.5294,
+  "new_overall_accuracy": 0.4839,
+  "improvement_points": 0.0,
+  "benchmark_regression": 0.0,
+  "shipped": false
+}

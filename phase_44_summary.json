@@ -1,0 +1,12 @@
+{
+  "localization_override_restored": true,
+  "gend_suppression_relaxed": true,
+  "ai_image_verdict": "LIKELY_MANIPULATED",
+  "accuracy_after": 0.8133,
+  "auc_after": 0.8501,
+  "real_world_fpr_after": 0.1667,
+  "ffpp_accuracy_after": 0.7600,
+  "accuracy_delta_vs_phase43": -0.0067,
+  "shipped": false,
+  "reason_if_rejected": "HALTED AT PRIORITY 2: Real-World Photo FPR (16.67%) exceeded acceptance threshold (<= 12.0%) and Overall Accuracy (81.33%) fell below target (>= 82.0%). Relaxing GenD suppression thresholds from 0.85/0.10 to 0.70/0.05 un-suppressed GenD 1.0000 logit spikes on angled webcam/mobile photos (UPLOAD_015, UPLOAD_017, UPLOAD_023), causing false alarms on authentic images."
+}

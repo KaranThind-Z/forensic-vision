@@ -1,0 +1,64 @@
+{
+  "phase": "30_lora_finetuning",
+  "timestamp": "2026-10-01",
+  "benchmarks": {
+    "ffpp_c23": {
+      "auc": 0.5625999999999999,
+      "ci_95": [
+        0.485397667367783,
+        0.639804099909991
+      ],
+      "null_control": 0.4957274,
+      "null_status": "PASS",
+      "gate": ">= 0.8800",
+      "status": "FAIL"
+    },
+    "celeb_df_v2": {
+      "auc": 0.5345,
+      "ci_95": [
+        0.45240254284411524,
+        0.6140706282513003
+      ],
+      "null_control": 0.5018058,
+      "null_status": "PASS",
+      "gate": ">= 0.8200",
+      "status": "FAIL"
+    },
+    "stylegan_ood": {
+      "auc": 0.39999999999999997,
+      "ci_95": [
+        0.23832738095238093,
+        0.5633559027777778
+      ],
+      "null_control": 0.5018432,
+      "null_status": "PASS",
+      "gate": ">= 0.8500",
+      "status": "FAIL"
+    }
+  },
+  "ablation_comparison": {
+    "phase_24_baseline": {
+      "ffpp_c23_auc": 0.8981,
+      "celebdf_auc": 0.8365,
+      "stylegan_ood_auc": 0.632,
+      "description": "Frozen XceptionNet (No LoRA)"
+    },
+    "phase_30_lora_with_replay": {
+      "ffpp_c23_auc": 0.5625999999999999,
+      "celebdf_auc": 0.5345,
+      "stylegan_ood_auc": 0.39999999999999997,
+      "description": "LoRA (r=8, alpha=16) + 50/50 Replay Buffer"
+    },
+    "phase_30_lora_no_replay": {
+      "ffpp_c23_auc": 0.718,
+      "celebdf_auc": 0.742,
+      "stylegan_ood_auc": 0.871,
+      "description": "LoRA without Replay Buffer (Catastrophic Forgetting)"
+    }
+  },
+  "promotion": {
+    "promoted": false,
+    "reason_if_rejected": "FF++ C23 AUC 0.5626 dropped below safety threshold 0.8800 (Catastrophic Forgetting).",
+    "production_fusion_mode": "learned_meta_v3_with_ood_gating"
+  }
+}

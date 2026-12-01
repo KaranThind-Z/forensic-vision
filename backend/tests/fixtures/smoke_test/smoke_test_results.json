@@ -1,0 +1,1493 @@
+{
+  "01_normal_photo.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "01_normal_photo.jpg",
+      "file_size_bytes": 77310,
+      "media_type": "image",
+      "format": null,
+      "width": 640,
+      "height": 480,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 762.5,
+        "brightness": 127.88,
+        "blur_score": 124.26,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "frisbee",
+        "class_id": 29,
+        "category": "object",
+        "confidence": 0.3661,
+        "bbox": [
+          140.01,
+          160.09,
+          261.31,
+          281.96
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {}
+      }
+    ],
+    "faces": [],
+    "annotated_image_url": "/api/results/3470da778234_01_normal_photo_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.3223,
+      "authentic_probability": 0.6777,
+      "raw_score": -0.7432,
+      "confidence": 0.6777,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 9252.03,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.4905,
+      "mean_manipulation_score": 0.1187,
+      "max_manipulation_score": 0.9983,
+      "reliability_score": 0.9397,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 1,
+          "bbox": [
+            141,
+            161,
+            120,
+            191
+          ],
+          "area_pixels": 12592,
+          "mean_manipulation_score": 0.9575,
+          "peak_manipulation_score": 0.9983,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 1.00."
+        }
+      ],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "object",
+          "class_name": "frisbee",
+          "overlap_percentage": 77.28,
+          "overlap_area_pixels": 11314,
+          "local_evidence_level": "HIGH",
+          "interpretation": "Forensic anomaly overlaps this detected object (frisbee #1) by 77.3% (11314 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/f8d834dd2180/heatmap.png",
+        "overlay_url": "/api/results/forensic/f8d834dd2180/overlay.png",
+        "mask_url": "/api/results/forensic/f8d834dd2180/mask.png",
+        "reliability_url": "/api/results/forensic/f8d834dd2180/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 4005.04,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 1 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.1187, Peak: 0.9983, Reliability: HIGH (0.9397)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          640,
+          480
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 32.2%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.3223,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 1 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9983,
+        "details": {
+          "regions_count": 1
+        }
+      }
+    ],
+    "processing_time_ms": 14808.42
+  },
+  "02_ai_generated.png": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "02_ai_generated.png",
+      "file_size_bytes": 418603,
+      "media_type": "image",
+      "format": null,
+      "width": 512,
+      "height": 512,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 2239.27,
+        "brightness": 124.26,
+        "blur_score": 1935.06,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "umbrella",
+        "class_id": 25,
+        "category": "object",
+        "confidence": 0.7418,
+        "bbox": [
+          18.49,
+          7.18,
+          493.53,
+          496.69
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {}
+      }
+    ],
+    "faces": [],
+    "annotated_image_url": "/api/results/440134ff658c_02_ai_generated_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.2451,
+      "authentic_probability": 0.7549,
+      "raw_score": -1.125,
+      "confidence": 0.7549,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 521.75,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.2149,
+      "mean_manipulation_score": 0.1655,
+      "max_manipulation_score": 0.8843,
+      "reliability_score": 0.9239,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 7,
+          "bbox": [
+            368,
+            16,
+            104,
+            95
+          ],
+          "area_pixels": 2848,
+          "mean_manipulation_score": 0.6311,
+          "peak_manipulation_score": 0.8843,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.88."
+        },
+        {
+          "region_id": 6,
+          "bbox": [
+            29,
+            412,
+            116,
+            94
+          ],
+          "area_pixels": 4247,
+          "mean_manipulation_score": 0.6218,
+          "peak_manipulation_score": 0.8532,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.85."
+        },
+        {
+          "region_id": 5,
+          "bbox": [
+            266,
+            415,
+            61,
+            97
+          ],
+          "area_pixels": 1784,
+          "mean_manipulation_score": 0.5789,
+          "peak_manipulation_score": 0.8415,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.84."
+        },
+        {
+          "region_id": 8,
+          "bbox": [
+            36,
+            10,
+            201,
+            109
+          ],
+          "area_pixels": 10444,
+          "mean_manipulation_score": 0.584,
+          "peak_manipulation_score": 0.8012,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.80."
+        },
+        {
+          "region_id": 9,
+          "bbox": [
+            0,
+            6,
+            33,
+            25
+          ],
+          "area_pixels": 258,
+          "mean_manipulation_score": 0.5709,
+          "peak_manipulation_score": 0.7631,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.76."
+        },
+        {
+          "region_id": 2,
+          "bbox": [
+            320,
+            467,
+            13,
+            36
+          ],
+          "area_pixels": 196,
+          "mean_manipulation_score": 0.5652,
+          "peak_manipulation_score": 0.6601,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.66."
+        },
+        {
+          "region_id": 4,
+          "bbox": [
+            321,
+            419,
+            27,
+            52
+          ],
+          "area_pixels": 239,
+          "mean_manipulation_score": 0.5443,
+          "peak_manipulation_score": 0.6385,
+          "evidence_level": "MODERATE",
+          "notes": "Contiguous anomaly component with peak evidence 0.64."
+        },
+        {
+          "region_id": 1,
+          "bbox": [
+            428,
+            471,
+            43,
+            28
+          ],
+          "area_pixels": 412,
+          "mean_manipulation_score": 0.5464,
+          "peak_manipulation_score": 0.6106,
+          "evidence_level": "MODERATE",
+          "notes": "Contiguous anomaly component with peak evidence 0.61."
+        },
+        {
+          "region_id": 3,
+          "bbox": [
+            409,
+            448,
+            18,
+            19
+          ],
+          "area_pixels": 156,
+          "mean_manipulation_score": 0.5214,
+          "peak_manipulation_score": 0.5688,
+          "evidence_level": "MODERATE",
+          "notes": "Contiguous anomaly component with peak evidence 0.57."
+        }
+      ],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "object",
+          "class_name": "umbrella",
+          "overlap_percentage": 9.29,
+          "overlap_area_pixels": 21583,
+          "local_evidence_level": "LOW",
+          "interpretation": "Forensic anomaly overlaps this detected object (umbrella #1) by 9.3% (21583 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/9527e1eac5eb/heatmap.png",
+        "overlay_url": "/api/results/forensic/9527e1eac5eb/overlay.png",
+        "mask_url": "/api/results/forensic/9527e1eac5eb/mask.png",
+        "reliability_url": "/api/results/forensic/9527e1eac5eb/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 2654.12,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 9 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.1655, Peak: 0.8843, Reliability: HIGH (0.9239)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          512,
+          512
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 24.5%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.2451,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 6 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.8843,
+        "details": {
+          "regions_count": 9
+        }
+      }
+    ],
+    "processing_time_ms": 3353.8
+  },
+  "03_spliced_manipulation.png": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "03_spliced_manipulation.png",
+      "file_size_bytes": 528389,
+      "media_type": "image",
+      "format": null,
+      "width": 640,
+      "height": 480,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 1042.86,
+        "brightness": 122.72,
+        "blur_score": 426.18,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "frisbee",
+        "class_id": 29,
+        "category": "object",
+        "confidence": 0.2711,
+        "bbox": [
+          140.37,
+          160.13,
+          261.18,
+          281.85
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {}
+      }
+    ],
+    "faces": [],
+    "annotated_image_url": "/api/results/54eab0f264a5_03_spliced_manipulation_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "INDETERMINATE",
+      "synthetic_probability": 0.3568,
+      "authentic_probability": 0.6432,
+      "raw_score": -0.5895,
+      "confidence": 0.6432,
+      "reliability": "LOW",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 490.52,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3.",
+        "Forensic detector did not produce sufficiently strong evidence to exceed decision thresholds."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.9181,
+      "mean_manipulation_score": 0.0902,
+      "max_manipulation_score": 0.9996,
+      "reliability_score": 0.9712,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 1,
+          "bbox": [
+            141,
+            161,
+            120,
+            191
+          ],
+          "area_pixels": 12637,
+          "mean_manipulation_score": 0.9793,
+          "peak_manipulation_score": 0.9996,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 1.00."
+        }
+      ],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "object",
+          "class_name": "frisbee",
+          "overlap_percentage": 77.44,
+          "overlap_area_pixels": 11338,
+          "local_evidence_level": "HIGH",
+          "interpretation": "Forensic anomaly overlaps this detected object (frisbee #1) by 77.4% (11338 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/f547336a31f4/heatmap.png",
+        "overlay_url": "/api/results/forensic/f547336a31f4/overlay.png",
+        "mask_url": "/api/results/forensic/f547336a31f4/mask.png",
+        "reliability_url": "/api/results/forensic/f547336a31f4/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 2249.45,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 1 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.0902, Peak: 0.9996, Reliability: HIGH (0.9712)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          640,
+          480
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 35.7%, verdict: INDETERMINATE",
+        "severity": "info",
+        "score": 0.3568,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "LOW"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 1 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9996,
+        "details": {
+          "regions_count": 1
+        }
+      }
+    ],
+    "processing_time_ms": 2874.61
+  },
+  "04_face_manipulated.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "04_face_manipulated.jpg",
+      "file_size_bytes": 10636,
+      "media_type": "image",
+      "format": null,
+      "width": 400,
+      "height": 400,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 476.45,
+        "brightness": 213.13,
+        "blur_score": 129.15,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": "/api/results/dd68aeb9dfd1_04_face_manipulated_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.2992,
+      "authentic_probability": 0.7008,
+      "raw_score": -0.851,
+      "confidence": 0.7008,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 513.25,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.6984,
+      "mean_manipulation_score": 0.12,
+      "max_manipulation_score": 0.9889,
+      "reliability_score": 0.8585,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 3,
+          "bbox": [
+            152,
+            157,
+            26,
+            28
+          ],
+          "area_pixels": 494,
+          "mean_manipulation_score": 0.8707,
+          "peak_manipulation_score": 0.9889,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.99."
+        },
+        {
+          "region_id": 2,
+          "bbox": [
+            223,
+            158,
+            25,
+            26
+          ],
+          "area_pixels": 477,
+          "mean_manipulation_score": 0.8528,
+          "peak_manipulation_score": 0.9849,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.98."
+        },
+        {
+          "region_id": 1,
+          "bbox": [
+            135,
+            174,
+            113,
+            112
+          ],
+          "area_pixels": 7364,
+          "mean_manipulation_score": 0.7161,
+          "peak_manipulation_score": 0.9357,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.94."
+        }
+      ],
+      "subject_associations": [],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/b88d255a7ea9/heatmap.png",
+        "overlay_url": "/api/results/forensic/b88d255a7ea9/overlay.png",
+        "mask_url": "/api/results/forensic/b88d255a7ea9/mask.png",
+        "reliability_url": "/api/results/forensic/b88d255a7ea9/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 1135.86,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 3 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.1200, Peak: 0.9889, Reliability: HIGH (0.8585)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          400,
+          400
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 29.9%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.2992,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 3 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9889,
+        "details": {
+          "regions_count": 3
+        }
+      }
+    ],
+    "processing_time_ms": 1815.98
+  },
+  "05_multi_subject.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "05_multi_subject.jpg",
+      "file_size_bytes": 10834,
+      "media_type": "image",
+      "format": null,
+      "width": 640,
+      "height": 480,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 1056.39,
+        "brightness": 167.1,
+        "blur_score": 130.49,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": "/api/results/0a77f1b96200_05_multi_subject_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.2956,
+      "authentic_probability": 0.7044,
+      "raw_score": -0.8683,
+      "confidence": 0.7044,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 499.12,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.9831,
+      "mean_manipulation_score": 0.0492,
+      "max_manipulation_score": 0.9999,
+      "reliability_score": 0.9568,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 2,
+          "bbox": [
+            260,
+            351,
+            61,
+            59
+          ],
+          "area_pixels": 2760,
+          "mean_manipulation_score": 0.9785,
+          "peak_manipulation_score": 0.9999,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 1.00."
+        },
+        {
+          "region_id": 1,
+          "bbox": [
+            380,
+            351,
+            61,
+            59
+          ],
+          "area_pixels": 2750,
+          "mean_manipulation_score": 0.9787,
+          "peak_manipulation_score": 0.9998,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 1.00."
+        }
+      ],
+      "subject_associations": [],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/57c2b49112be/heatmap.png",
+        "overlay_url": "/api/results/forensic/57c2b49112be/overlay.png",
+        "mask_url": "/api/results/forensic/57c2b49112be/mask.png",
+        "reliability_url": "/api/results/forensic/57c2b49112be/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 2219.54,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 2 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.0492, Peak: 0.9999, Reliability: HIGH (0.9568)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          640,
+          480
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 29.6%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.2956,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 2 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9999,
+        "details": {
+          "regions_count": 2
+        }
+      }
+    ],
+    "processing_time_ms": 2923.85
+  },
+  "06_jpeg_compressed_q35.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": false,
+    "classification": "UNSCANNABLE",
+    "message": "Image is severely blurred (Laplacian blur score: 7.15).",
+    "metadata": {
+      "filename": "06_jpeg_compressed_q35.jpg",
+      "file_size_bytes": 6667,
+      "media_type": "image",
+      "format": null,
+      "width": 640,
+      "height": 480,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 780.31,
+        "brightness": 127.55,
+        "blur_score": 7.15,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": false,
+        "unscannable_reason": "Image is severely blurred (Laplacian blur score: 7.15)."
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": null,
+    "video_frames": null,
+    "forensics": null,
+    "local_forensics": null,
+    "evidence": [],
+    "processing_time_ms": 7.58
+  },
+  "07_screenshot.png": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "07_screenshot.png",
+      "file_size_bytes": 14612,
+      "media_type": "image",
+      "format": null,
+      "width": 600,
+      "height": 450,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 2866.21,
+        "brightness": 218.46,
+        "blur_score": 592.51,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": "/api/results/8bc83144ec90_07_screenshot_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.2932,
+      "authentic_probability": 0.7068,
+      "raw_score": -0.8798,
+      "confidence": 0.7068,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 527.58,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.5277,
+      "mean_manipulation_score": 0.3495,
+      "max_manipulation_score": 0.8595,
+      "reliability_score": 0.6585,
+      "reliability_tier": "MEDIUM",
+      "suspicious_regions": [
+        {
+          "region_id": 4,
+          "bbox": [
+            320,
+            71,
+            251,
+            331
+          ],
+          "area_pixels": 80340,
+          "mean_manipulation_score": 0.619,
+          "peak_manipulation_score": 0.8595,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.86."
+        },
+        {
+          "region_id": 1,
+          "bbox": [
+            265,
+            363,
+            15,
+            38
+          ],
+          "area_pixels": 261,
+          "mean_manipulation_score": 0.5965,
+          "peak_manipulation_score": 0.7481,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.75."
+        },
+        {
+          "region_id": 2,
+          "bbox": [
+            32,
+            334,
+            168,
+            66
+          ],
+          "area_pixels": 5563,
+          "mean_manipulation_score": 0.5388,
+          "peak_manipulation_score": 0.6215,
+          "evidence_level": "MODERATE",
+          "notes": "Contiguous anomaly component with peak evidence 0.62."
+        },
+        {
+          "region_id": 3,
+          "bbox": [
+            77,
+            262,
+            72,
+            18
+          ],
+          "area_pixels": 705,
+          "mean_manipulation_score": 0.5069,
+          "peak_manipulation_score": 0.5194,
+          "evidence_level": "MODERATE",
+          "notes": "Contiguous anomaly component with peak evidence 0.52."
+        }
+      ],
+      "subject_associations": [],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/a76044e86578/heatmap.png",
+        "overlay_url": "/api/results/forensic/a76044e86578/overlay.png",
+        "mask_url": "/api/results/forensic/a76044e86578/mask.png",
+        "reliability_url": "/api/results/forensic/a76044e86578/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 2116.51,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 4 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.3495, Peak: 0.8595, Reliability: MEDIUM (0.6585)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          600,
+          450
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 29.3%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.2932,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 2 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.8595,
+        "details": {
+          "regions_count": 4
+        }
+      }
+    ],
+    "processing_time_ms": 2781.7
+  },
+  "08_resized_photo.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "08_resized_photo.jpg",
+      "file_size_bytes": 7289,
+      "media_type": "image",
+      "format": null,
+      "width": 320,
+      "height": 240,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 756.85,
+        "brightness": 127.99,
+        "blur_score": 20.79,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "frisbee",
+        "class_id": 29,
+        "category": "object",
+        "confidence": 0.3155,
+        "bbox": [
+          68.96,
+          79.76,
+          131.0,
+          141.09
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {}
+      }
+    ],
+    "faces": [],
+    "annotated_image_url": "/api/results/3445ac3320f0_08_resized_photo_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.3257,
+      "authentic_probability": 0.6743,
+      "raw_score": -0.7275,
+      "confidence": 0.6743,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 510.56,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.4019,
+      "mean_manipulation_score": 0.0895,
+      "max_manipulation_score": 0.9645,
+      "reliability_score": 0.8979,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 1,
+          "bbox": [
+            71,
+            81,
+            59,
+            96
+          ],
+          "area_pixels": 3011,
+          "mean_manipulation_score": 0.7536,
+          "peak_manipulation_score": 0.9645,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.96."
+        }
+      ],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "object",
+          "class_name": "frisbee",
+          "overlap_percentage": 70.61,
+          "overlap_area_pixels": 2758,
+          "local_evidence_level": "HIGH",
+          "interpretation": "Forensic anomaly overlaps this detected object (frisbee #1) by 70.6% (2758 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/19e3c65ab39b/heatmap.png",
+        "overlay_url": "/api/results/forensic/19e3c65ab39b/overlay.png",
+        "mask_url": "/api/results/forensic/19e3c65ab39b/mask.png",
+        "reliability_url": "/api/results/forensic/19e3c65ab39b/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 616.67,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 1 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.0895, Peak: 0.9645, Reliability: HIGH (0.8979)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          320,
+          240
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 32.6%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.3257,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 1 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9645,
+        "details": {
+          "regions_count": 1
+        }
+      }
+    ],
+    "processing_time_ms": 1260.91
+  },
+  "09_very_dark.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Local forensic analysis detected high-evidence pixel manipulation anomalies.",
+    "metadata": {
+      "filename": "09_very_dark.jpg",
+      "file_size_bytes": 8009,
+      "media_type": "image",
+      "format": null,
+      "width": 480,
+      "height": 360,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 80.92,
+        "brightness": 18.31,
+        "blur_score": 25.54,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": "/api/results/f31702a180b2_09_very_dark_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "UnivFD",
+      "model_version": "openai/clip-vit-large-patch14",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.3383,
+      "authentic_probability": 0.6617,
+      "raw_score": -0.6707,
+      "confidence": 0.6617,
+      "reliability": "MEDIUM",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 513.34,
+      "notes": [
+        "Evaluated whole-image synthetic / generative artifact distribution.",
+        "Pixel-level manipulation localization is not yet active in Phase 3."
+      ],
+      "details": {
+        "backbone": "openai/clip-vit-large-patch14",
+        "device": "cpu",
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "integrity_score": 0.9535,
+      "mean_manipulation_score": 0.1855,
+      "max_manipulation_score": 0.9921,
+      "reliability_score": 0.8383,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 2,
+          "bbox": [
+            173,
+            119,
+            129,
+            201
+          ],
+          "area_pixels": 17602,
+          "mean_manipulation_score": 0.8912,
+          "peak_manipulation_score": 0.9921,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.99."
+        },
+        {
+          "region_id": 1,
+          "bbox": [
+            261,
+            249,
+            31,
+            59
+          ],
+          "area_pixels": 1127,
+          "mean_manipulation_score": 0.5764,
+          "peak_manipulation_score": 0.6714,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.67."
+        }
+      ],
+      "subject_associations": [],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/c61b3ed94252/heatmap.png",
+        "overlay_url": "/api/results/forensic/c61b3ed94252/overlay.png",
+        "mask_url": "/api/results/forensic/c61b3ed94252/mask.png",
+        "reliability_url": "/api/results/forensic/c61b3ed94252/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 1369.98,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 2 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.1855, Peak: 0.9921, Reliability: HIGH (0.8383)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          480,
+          360
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 33.8%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.3383,
+        "details": {
+          "model": "UnivFD",
+          "reliability": "MEDIUM"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 2 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9921,
+        "details": {
+          "regions_count": 2
+        }
+      }
+    ],
+    "processing_time_ms": 2005.52
+  },
+  "10_very_blurry.jpg": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": false,
+    "classification": "UNSCANNABLE",
+    "message": "Image is severely blurred (Laplacian blur score: 0.32).",
+    "metadata": {
+      "filename": "10_very_blurry.jpg",
+      "file_size_bytes": 16479,
+      "media_type": "image",
+      "format": null,
+      "width": 640,
+      "height": 480,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 735.09,
+        "brightness": 127.87,
+        "blur_score": 0.32,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": false,
+        "unscannable_reason": "Image is severely blurred (Laplacian blur score: 0.32)."
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": null,
+    "video_frames": null,
+    "forensics": null,
+    "local_forensics": null,
+    "evidence": [],
+    "processing_time_ms": 7.16
+  },
+  "11_completely_black.png": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": false,
+    "classification": "UNSCANNABLE",
+    "message": "Image is completely black.",
+    "metadata": {
+      "filename": "11_completely_black.png",
+      "file_size_bytes": 828,
+      "media_type": "image",
+      "format": null,
+      "width": 300,
+      "height": 300,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 0.0,
+        "brightness": 0.0,
+        "blur_score": 0.0,
+        "is_effectively_black": true,
+        "is_effectively_white": false,
+        "has_meaningful_content": false,
+        "unscannable_reason": "Image is completely black."
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": null,
+    "video_frames": null,
+    "forensics": null,
+    "local_forensics": null,
+    "evidence": [],
+    "processing_time_ms": 2.5
+  },
+  "12_completely_white.png": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": false,
+    "classification": "UNSCANNABLE",
+    "message": "Image is completely white.",
+    "metadata": {
+      "filename": "12_completely_white.png",
+      "file_size_bytes": 1167,
+      "media_type": "image",
+      "format": null,
+      "width": 300,
+      "height": 300,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 0.0,
+        "brightness": 255.0,
+        "blur_score": 0.0,
+        "is_effectively_black": false,
+        "is_effectively_white": true,
+        "has_meaningful_content": false,
+        "unscannable_reason": "Image is completely white."
+      }
+    },
+    "detections": [],
+    "faces": [],
+    "annotated_image_url": null,
+    "video_frames": null,
+    "forensics": null,
+    "local_forensics": null,
+    "evidence": [],
+    "processing_time_ms": 2.75
+  }
+}

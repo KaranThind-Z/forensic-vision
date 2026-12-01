@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-09-13T10:16:59.008809",
+  "manifest_info": {
+    "name": "Phase 9 Template Benchmark Manifest",
+    "version": "1.0.0"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "total_entries": 3,
+    "errors": [],
+    "warnings": [],
+    "duplicate_sample_ids": [],
+    "duplicate_file_paths": [],
+    "missing_files": [],
+    "hash_collisions": [],
+    "dataset_breakdown": {
+      "Example_Pristine_Set": 1,
+      "Example_GenImage_Set": 1,
+      "Example_CASIA_Set": 1
+    },
+    "ground_truth_breakdown": {
+      "AUTHENTIC": 1,
+      "AI_GENERATED": 1,
+      "MANIPULATED": 1
+    },
+    "media_type_breakdown": {
+      "image": 3
+    }
+  },
+  "total_samples": 3,
+  "has_valid_data": false,
+  "status": "VALIDATED_ONLY"
+}

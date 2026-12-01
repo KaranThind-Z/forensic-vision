@@ -1,0 +1,60 @@
+{
+  "phase": 15,
+  "guardrails_active": true,
+  "clean_baseline": {
+    "ffpp_c23_heldout": {
+      "sample_count": 200,
+      "tp": 19,
+      "tn": 100,
+      "fp": 0,
+      "fn": 81,
+      "accuracy": 0.595,
+      "precision": 1.0,
+      "recall": 0.19,
+      "specificity": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.81,
+      "f1": 0.3193,
+      "roc_auc": 0.751,
+      "roc_auc_ci_95": [
+        0.6836,
+        0.8184
+      ],
+      "decision_threshold": 0.23,
+      "null_hypothesis_control_mean_auc": 0.5043,
+      "null_hypothesis_runs": [
+        0.5251,
+        0.5123,
+        0.4754
+      ],
+      "leakage_guardrails_passed": true
+    },
+    "celebdf_v2_cross_dataset": {
+      "sample_count": 200,
+      "tp": 74,
+      "tn": 70,
+      "fp": 30,
+      "fn": 26,
+      "accuracy": 0.72,
+      "precision": 0.7115,
+      "recall": 0.74,
+      "specificity": 0.7,
+      "false_positive_rate": 0.3,
+      "false_negative_rate": 0.26,
+      "f1": 0.7255,
+      "roc_auc": 0.7969,
+      "roc_auc_ci_95": [
+        0.735,
+        0.8588
+      ],
+      "decision_threshold": 0.45,
+      "null_hypothesis_control_mean_auc": 0.5055,
+      "null_hypothesis_runs": [
+        0.5509,
+        0.4888,
+        0.4768
+      ],
+      "leakage_guardrails_passed": true
+    }
+  }
+}

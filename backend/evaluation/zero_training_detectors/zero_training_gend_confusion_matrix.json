@@ -1,0 +1,26 @@
+{
+  "config_a_frozen_baseline": {
+    "tp": 96,
+    "tn": 2,
+    "fp": 98,
+    "fn": 4
+  },
+  "gend_standalone": {
+    "tp": 15,
+    "tn": 100,
+    "fp": 0,
+    "fn": 85
+  },
+  "config_b_independent_composite": {
+    "tp": 16,
+    "tn": 100,
+    "fp": 0,
+    "fn": 84
+  },
+  "config_c_gend_corroborated_gating": {
+    "tp": 48,
+    "tn": 58,
+    "fp": 42,
+    "fn": 52
+  }
+}

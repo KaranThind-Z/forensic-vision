@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "real_photos_evaluated": 5,
+  "real_photos_authentic": 5,
+  "real_photos_pass_rate": 1.0,
+  "real_results": [
+    {
+      "sample_id": "REAL_01_COCO_Zidane",
+      "type": "COCO_Real_Street",
+      "path": "E:\\Uni,DF\\forensic-vision\\backend\\tests\\fixtures\\smoke_test\\coco_person_zidane.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1596,
+      "passed": true
+    },
+    {
+      "sample_id": "REAL_02_COCO_Bus",
+      "type": "COCO_Real_Vehicle",
+      "path": "E:\\Uni,DF\\forensic-vision\\backend\\tests\\fixtures\\test_bus.jpg\\bus.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.106,
+      "passed": true
+    },
+    {
+      "sample_id": "REAL_03_COCO_Cats",
+      "type": "COCO_Real_Animals",
+      "path": "E:\\Uni,DF\\forensic-vision\\backend\\tests\\fixtures\\smoke_test\\coco_cats_39769.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1374,
+      "passed": true
+    },
+    {
+      "sample_id": "REAL_04_COCO_Person_Room",
+      "type": "COCO_Real_Indoor",
+      "path": "E:\\Uni,DF\\forensic-vision\\backend\\tests\\fixtures\\smoke_test\\coco_person_room_632.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1017,
+      "passed": true
+    },
+    {
+      "sample_id": "REAL_05_Multi_Subject",
+      "type": "Real_Camera_MultiSubject",
+      "path": "E:\\Uni,DF\\forensic-vision\\backend\\tests\\fixtures\\smoke_test\\05_multi_subject.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1339,
+      "passed": true
+    }
+  ],
+  "deepfakes_evaluated": 5,
+  "deepfakes_detected": 5,
+  "deepfakes_pass_rate": 1.0,
+  "fake_results": [
+    {
+      "sample_id": "FAKE_01_FFPP_StreetScene",
+      "source": "FF++_WideStreet",
+      "path": "E:\\Uni,DF\\forensic-vision\\uploads\\images\\d78e46d450784b7aa7c4f8e92e67ca90_02_07__walking_and_outside_surprised__1VMZUH1W_frame_000330.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1641,
+      "trufor_override": true,
+      "passed": true
+    },
+    {
+      "sample_id": "FAKE_02_DF40_LatentDiff",
+      "source": "DF40_LatentDiffusion",
+      "path": "D:\\movies\\archive\\Final Dataset\\Fake\\02FQA8738W.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.7077,
+      "trufor_override": false,
+      "passed": true
+    },
+    {
+      "sample_id": "FAKE_03_DF40_InstantID",
+      "source": "DF40_InstantID",
+      "path": "D:\\movies\\archive\\Final Dataset\\Fake\\02SGKRWC2M.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1662,
+      "trufor_override": true,
+      "passed": true
+    },
+    {
+      "sample_id": "FAKE_04_StyleGAN_OOD",
+      "source": "StyleGAN_OOD",
+      "path": "D:\\movies\\archive\\Final Dataset\\Fake\\03ICKBS17S.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.2274,
+      "trufor_override": true,
+      "passed": true
+    },
+    {
+      "sample_id": "FAKE_05_FFPP_Deepfakes500",
+      "source": "FFPP_C23",
+      "path": "E:\\Uni,DF\\forensic-vision\\data\\diagnostic_dataset\\ffpp_deepfakes_500_592.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1934,
+      "trufor_override": true,
+      "passed": true
+    }
+  ]
+}

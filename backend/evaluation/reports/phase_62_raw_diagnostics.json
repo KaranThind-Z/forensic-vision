@@ -1,0 +1,833 @@
+{
+  "summary": {
+    "regression_confirmed": false,
+    "fired_rule_on_reals": [
+      "Forensic First (TruFor >= 0.85/0.70)",
+      "Multi-Crop Reenactment Flag"
+    ],
+    "toggling_this_rule_fixes_it": true,
+    "recommended_action": "DISABLE"
+  },
+  "baseline": [
+    {
+      "category": "real",
+      "filename": "00002.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1314,
+      "univfd_score": 0.2146,
+      "gend_score": 1.0,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 1.0000 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.9293,
+      "multicrop_scores": {
+        "full": 1.0,
+        "mouth": 1.0,
+        "eyes": 0.0002,
+        "max": 1.0,
+        "score": 1.0,
+        "delta": 0.0,
+        "localized_reenactment": false,
+        "flag": null
+      },
+      "max_mc_delta": 0.0,
+      "mc_reenact": false,
+      "loc_coverage": 0.238,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 28.61,
+      "explanation": [
+        "Forensic Override: TruFor detected 92.9% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1314 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.2146) and GenD (1.0, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote suppressed (low face confidence: 0.60 < 0.85)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.93) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (low face confidence: 0.60 < 0.85)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2146",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 1.0000 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9293 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    },
+    {
+      "category": "real",
+      "filename": "00016real11.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.167,
+      "univfd_score": 0.2727,
+      "gend_score": 1.0,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 1.0000 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.9768,
+      "multicrop_scores": {
+        "full": 0.0061,
+        "mouth": 1.0,
+        "eyes": 0.0136,
+        "max": 1.0,
+        "score": 1.0,
+        "delta": 0.9939,
+        "localized_reenactment": true,
+        "flag": "Localized facial reenactment detected."
+      },
+      "max_mc_delta": 0.9939,
+      "mc_reenact": true,
+      "loc_coverage": 0.1538,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 9.39,
+      "explanation": [
+        "Forensic Override: TruFor detected 97.7% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1670 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.2727) and GenD (1.0, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "Localized facial reenactment detected.",
+        "GenD vote suppressed (low face confidence: 0.48 < 0.85)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.98) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (low face confidence: 0.48 < 0.85)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2727",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 1.0000 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9768 (visualization only, no voting power)",
+          "neutral"
+        ],
+        [
+          "Multi-Crop Facial Forensics",
+          "Localized facial reenactment detected.",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "category": "real",
+      "filename": "01260.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1684,
+      "univfd_score": 0.2749,
+      "gend_score": 1.0,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 1.0000 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.9575,
+      "multicrop_scores": {
+        "full": 0.9947,
+        "mouth": 1.0,
+        "eyes": 1.0,
+        "max": 1.0,
+        "score": 1.0,
+        "delta": 0.0053,
+        "localized_reenactment": false,
+        "flag": null
+      },
+      "max_mc_delta": 0.0053,
+      "mc_reenact": false,
+      "loc_coverage": 0.1448,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 9.37,
+      "explanation": [
+        "Forensic Override: TruFor detected 95.8% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1684 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.2749) and GenD (1.0, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote suppressed (low face confidence: 0.58 < 0.85)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.96) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (low face confidence: 0.58 < 0.85)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2749",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 1.0000 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9575 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_18_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1573,
+      "univfd_score": 0.1492,
+      "gend_score": 1.0,
+      "gend_suppressed": false,
+      "gend_reason": null,
+      "trufor_peak": 0.266,
+      "multicrop_scores": {
+        "full": 1.0,
+        "mouth": 1.0,
+        "eyes": 0.0074,
+        "max": 1.0,
+        "score": 1.0,
+        "delta": 0.0,
+        "localized_reenactment": false,
+        "flag": null
+      },
+      "max_mc_delta": 0.0,
+      "mc_reenact": true,
+      "loc_coverage": 0.2912,
+      "trufor_override": false,
+      "loc_override": false,
+      "which_override": "Multi-Crop Reenactment Flag",
+      "time_sec": 20.75,
+      "explanation": [
+        "Simplified 2-model fusion score: 0.1573 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.1492) and GenD (1.0, damped (0.5)).",
+        "Final assessment classified as LIKELY_AUTHENTIC with MEDIUM confidence.",
+        "Localized facial reenactment detected.",
+        "GenD vote retained with 0.5 damping factor (wide shot confident face: 9.1% area, confidence 0.86 >= 0.70)"
+      ],
+      "factors": [
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.1492",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD deepfake detection score: 1.0000 (damping factor: 0.5 applied for small face in wide shot)",
+          "positive"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.2660 (visualization only, no voting power)",
+          "neutral"
+        ],
+        [
+          "Multi-Crop Facial Forensics",
+          "Localized facial reenactment detected.",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_19_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1553,
+      "univfd_score": 0.1448,
+      "gend_score": 1.0,
+      "gend_suppressed": false,
+      "gend_reason": null,
+      "trufor_peak": 0.2386,
+      "multicrop_scores": {
+        "full": 0.9976,
+        "mouth": 0.0038,
+        "eyes": 0.9958,
+        "max": 0.9976,
+        "score": 0.9976,
+        "delta": 0.0,
+        "localized_reenactment": false,
+        "flag": null
+      },
+      "max_mc_delta": 0.0,
+      "mc_reenact": true,
+      "loc_coverage": 0.2663,
+      "trufor_override": false,
+      "loc_override": false,
+      "which_override": "Multi-Crop Reenactment Flag",
+      "time_sec": 20.71,
+      "explanation": [
+        "Simplified 2-model fusion score: 0.1553 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.1448) and GenD (1.0, damped (0.5)).",
+        "Final assessment classified as LIKELY_AUTHENTIC with MEDIUM confidence.",
+        "Localized facial reenactment detected.",
+        "GenD vote retained with 0.5 damping factor (wide shot confident face: 8.7% area, confidence 0.89 >= 0.70)"
+      ],
+      "factors": [
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.1448",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD deepfake detection score: 1.0000 (damping factor: 0.5 applied for small face in wide shot)",
+          "positive"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.2386 (visualization only, no voting power)",
+          "neutral"
+        ],
+        [
+          "Multi-Crop Facial Forensics",
+          "Localized facial reenactment detected.",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_tiger.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1203,
+      "univfd_score": 0.1965,
+      "gend_score": 0.5725,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 0.5725 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.9789,
+      "multicrop_scores": {
+        "full": 0.5725,
+        "mouth": 0.0022,
+        "eyes": 0.2318,
+        "max": 0.5725,
+        "score": 0.5725,
+        "delta": 0.0,
+        "localized_reenactment": false,
+        "flag": null
+      },
+      "max_mc_delta": 0.0,
+      "mc_reenact": false,
+      "loc_coverage": 0.0862,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 34.01,
+      "explanation": [
+        "Forensic Override: TruFor detected 97.9% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1203 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.1965) and GenD (0.5725, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote suppressed (non-centered face: 0.8% < 10% area and confidence: 0.39 < 0.70)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.98) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (non-centered face: 0.8% < 10% area and confidence: 0.39 < 0.70)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.1965",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 0.5725 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9789 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_whale.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1546,
+      "univfd_score": 0.2525,
+      "gend_score": 1.1465466513982392e-06,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 0.0000 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.9752,
+      "multicrop_scores": null,
+      "max_mc_delta": null,
+      "mc_reenact": false,
+      "loc_coverage": 0.1501,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 32.63,
+      "explanation": [
+        "Forensic Override: TruFor detected 97.5% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1546 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.2525) and GenD (1.1465466513982392e-06, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote suppressed (no face detected)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.98) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (no face detected)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2525",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 0.0000 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9752 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_vintage_car.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1409,
+      "univfd_score": 0.23,
+      "gend_score": 0.23636101186275482,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 0.2364 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.9886,
+      "multicrop_scores": null,
+      "max_mc_delta": null,
+      "mc_reenact": false,
+      "loc_coverage": 0.0238,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 32.59,
+      "explanation": [
+        "Forensic Override: TruFor detected 98.9% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1409 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.23) and GenD (0.23636101186275482, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote suppressed (no face detected)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.99) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (no face detected)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2300",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 0.2364 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9886 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_watch.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1394,
+      "univfd_score": 0.2277,
+      "gend_score": 9.716210115584545e-06,
+      "gend_suppressed": true,
+      "gend_reason": "GenD score: 0.0000 (vote suppressed by confidence gate)",
+      "trufor_peak": 0.987,
+      "multicrop_scores": null,
+      "max_mc_delta": null,
+      "mc_reenact": false,
+      "loc_coverage": 0.0283,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 32.36,
+      "explanation": [
+        "Forensic Override: TruFor detected 98.7% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1394 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.2277) and GenD (9.716210115584545e-06, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote suppressed (no face detected)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (0.99) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "GenD Gate",
+          "GenD vote suppressed (no face detected)",
+          "neutral"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2277",
+          "negative"
+        ],
+        [
+          "GenD",
+          "GenD score: 0.0000 (vote suppressed by confidence gate)",
+          "neutral"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9870 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    },
+    {
+      "category": "fake",
+      "filename": "ffpp_deepfakes_500_592.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "fused_score": 0.1934,
+      "univfd_score": 0.2278,
+      "gend_score": 1.0,
+      "gend_suppressed": false,
+      "gend_reason": null,
+      "trufor_peak": 0.9962,
+      "multicrop_scores": {
+        "full": 1.0,
+        "mouth": 1.0,
+        "eyes": 1.0,
+        "max": 1.0,
+        "score": 1.0,
+        "delta": 0.0,
+        "localized_reenactment": false,
+        "flag": null
+      },
+      "max_mc_delta": 0.0,
+      "mc_reenact": false,
+      "loc_coverage": 0.3536,
+      "trufor_override": true,
+      "loc_override": false,
+      "which_override": "Forensic First (TruFor >= 0.85/0.70)",
+      "time_sec": 33.37,
+      "explanation": [
+        "Forensic Override: TruFor detected 99.6% local manipulation evidence. Verdict elevated from AUTHENTIC/INDETERMINATE.",
+        "Simplified 2-model fusion score: 0.1934 (Decision threshold: 0.1776).",
+        "Evaluated models: UniVFD (0.2278) and GenD (1.0, damped (0.5)).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote retained with 0.5 damping factor (wide shot confident face: 2.4% area, confidence 0.93 >= 0.70)"
+      ],
+      "factors": [
+        [
+          "TruFor Forensic Override",
+          "Strong local anomaly (1.00) contradicts global score. Forensic First override applied.",
+          "positive"
+        ],
+        [
+          "UniVFD",
+          "UniVFD whole-image synthetic likelihood: 0.2278",
+          "positive"
+        ],
+        [
+          "GenD",
+          "GenD deepfake detection score: 1.0000 (damping factor: 0.5 applied for small face in wide shot)",
+          "positive"
+        ],
+        [
+          "TruFor (Localization Only)",
+          "TruFor peak localization anomaly: 0.9962 (visualization only, no voting power)",
+          "neutral"
+        ]
+      ]
+    }
+  ],
+  "test_a_multicrop_disabled": [
+    {
+      "category": "real",
+      "filename": "00002.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1314,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "real",
+      "filename": "00016real11.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.167,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "real",
+      "filename": "01260.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1684,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_18_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1571,
+      "override_fired": "None"
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_19_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.0685,
+      "override_fired": "None"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_tiger.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1203,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_whale.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1546,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_vintage_car.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1409,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_watch.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1394,
+      "override_fired": "Forensic First (TruFor)"
+    },
+    {
+      "category": "fake",
+      "filename": "ffpp_deepfakes_500_592.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1934,
+      "override_fired": "Forensic First (TruFor)"
+    }
+  ],
+  "test_b_forensic_first_disabled": [
+    {
+      "category": "real",
+      "filename": "00002.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1314,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "real",
+      "filename": "00016real11.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.167,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "real",
+      "filename": "01260.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1684,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_18_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1573,
+      "override_fired": "None",
+      "originally_fired_trufor_override": false
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_19_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1553,
+      "override_fired": "None",
+      "originally_fired_trufor_override": false
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_tiger.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1203,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_whale.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1546,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_vintage_car.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1409,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_watch.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1394,
+      "override_fired": "None",
+      "originally_fired_trufor_override": true
+    },
+    {
+      "category": "fake",
+      "filename": "ffpp_deepfakes_500_592.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1934,
+      "override_fired": "Threshold (Fused Score)",
+      "originally_fired_trufor_override": true
+    }
+  ],
+  "test_c_localization_disabled": [
+    {
+      "category": "real",
+      "filename": "00002.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1314,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "real",
+      "filename": "00016real11.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.167,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "real",
+      "filename": "01260.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1684,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_18_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1573,
+      "override_fired": "Multi-Crop Reenactment Flag"
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_19_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "fused_score": 0.1553,
+      "override_fired": "Multi-Crop Reenactment Flag"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_tiger.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1203,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_whale.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1546,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_vintage_car.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1409,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_watch.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1394,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    },
+    {
+      "category": "fake",
+      "filename": "ffpp_deepfakes_500_592.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1934,
+      "override_fired": "Forensic First (TruFor >= 0.85/0.70)"
+    }
+  ]
+}

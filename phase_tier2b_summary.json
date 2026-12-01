@@ -1,0 +1,8 @@
+{
+  "combined_dataset_size": 227,
+  "user_accuracy_after": 0.75,
+  "user_recall_after": 0.8889,
+  "benchmark_accuracy_after": 0.7533,
+  "benchmark_fpr_after": 0.0111,
+  "shipped": true
+}

@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-09-13T11:16:27.939370",
+  "manifest_info": {
+    "name": "FaceForensics++ C23 Real Forensic Benchmark Manifest",
+    "version": "1.0.0"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "total_entries": 7000,
+    "errors": [],
+    "warnings": [],
+    "duplicate_sample_ids": [],
+    "duplicate_file_paths": [],
+    "missing_files": [],
+    "hash_collisions": [],
+    "prohibited_fields_detected": [],
+    "empty_manifest_status": null,
+    "dataset_breakdown": {
+      "FaceForensics++": 7000
+    },
+    "ground_truth_breakdown": {
+      "AUTHENTIC": 1000,
+      "MANIPULATED": 6000
+    },
+    "media_type_breakdown": {
+      "video": 7000
+    }
+  },
+  "total_samples": 7000,
+  "has_valid_data": false,
+  "status": "VALIDATED_ONLY"
+}

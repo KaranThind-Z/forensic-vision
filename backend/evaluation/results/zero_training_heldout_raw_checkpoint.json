@@ -1,0 +1,5602 @@
+{
+  "FFPP_C23_ORIG_200": {
+    "sample_id": "FFPP_C23_ORIG_200",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/200.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.464808315841226e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 633.7855000001582,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5062.354000000596,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099936127662659,
+        "label": "MANIPULATED",
+        "time_ms": 1756.2200999991546,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_201": {
+    "sample_id": "FFPP_C23_ORIG_201",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/201.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.0922162710486154e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 480.7738999998037,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4932.1601000001465,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099860429763794,
+        "label": "MANIPULATED",
+        "time_ms": 1272.4118000005546,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_202": {
+    "sample_id": "FFPP_C23_ORIG_202",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/202.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.377948256536693e-16,
+        "label": "AUTHENTIC",
+        "time_ms": 430.2459999998973,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4880.0983000001,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099527835845947,
+        "label": "MANIPULATED",
+        "time_ms": 1316.7720000001282,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_203": {
+    "sample_id": "FFPP_C23_ORIG_203",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/203.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.76422328079244e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 464.71130000009,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4938.945800000511,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099896788597107,
+        "label": "MANIPULATED",
+        "time_ms": 1285.5404000001727,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_204": {
+    "sample_id": "FFPP_C23_ORIG_204",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/204.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.480927223744067e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 661.7735999998331,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5116.205799999989,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099437832832336,
+        "label": "MANIPULATED",
+        "time_ms": 2104.280999999901,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_205": {
+    "sample_id": "FFPP_C23_ORIG_205",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/205.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.813647812933728e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 505.0445999995645,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5002.573599999778,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099700689315796,
+        "label": "MANIPULATED",
+        "time_ms": 1524.5421999998143,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_206": {
+    "sample_id": "FFPP_C23_ORIG_206",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/206.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.050067924351787e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 394.6155000003273,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4882.550000000265,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099868774414062,
+        "label": "MANIPULATED",
+        "time_ms": 1137.525299999652,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_207": {
+    "sample_id": "FFPP_C23_ORIG_207",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/207.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.598688316255542e-11,
+        "label": "AUTHENTIC",
+        "time_ms": 1267.5855999996202,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0255223833708062e-32,
+        "label": "AUTHENTIC",
+        "time_ms": 5756.0677999999825,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099183320999146,
+        "label": "MANIPULATED",
+        "time_ms": 4340.899300000274,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_208": {
+    "sample_id": "FFPP_C23_ORIG_208",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/208.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.970119496295376e-16,
+        "label": "AUTHENTIC",
+        "time_ms": 467.7478000003248,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4939.2305999999735,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099788308143616,
+        "label": "MANIPULATED",
+        "time_ms": 1293.3904000001348,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_209": {
+    "sample_id": "FFPP_C23_ORIG_209",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/209.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.2406281185826255e-11,
+        "label": "AUTHENTIC",
+        "time_ms": 561.4527999996426,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 6.56858655152258e-44,
+        "label": "AUTHENTIC",
+        "time_ms": 5098.196099999768,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099871158599854,
+        "label": "MANIPULATED",
+        "time_ms": 1621.0777999995116,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_210": {
+    "sample_id": "FFPP_C23_ORIG_210",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/210.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.8020035147662048e-15,
+        "label": "AUTHENTIC",
+        "time_ms": 466.0729999995965,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.0200349030685113e-33,
+        "label": "AUTHENTIC",
+        "time_ms": 4963.09680000013,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099902749061584,
+        "label": "MANIPULATED",
+        "time_ms": 1359.560099999726,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_211": {
+    "sample_id": "FFPP_C23_ORIG_211",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/211.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.193524887299777e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 810.4561999998623,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.7516230804060213e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 5342.553299999963,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099940299987793,
+        "label": "MANIPULATED",
+        "time_ms": 2831.466000000546,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_212": {
+    "sample_id": "FFPP_C23_ORIG_212",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/212.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.211431651126988e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 448.18470000063826,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.298285510966139e-41,
+        "label": "AUTHENTIC",
+        "time_ms": 4919.184500000483,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509968101978302,
+        "label": "MANIPULATED",
+        "time_ms": 1325.7268000006661,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_213": {
+    "sample_id": "FFPP_C23_ORIG_213",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/213.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 6.046885722535638e-32,
+        "label": "AUTHENTIC",
+        "time_ms": 693.3787999996639,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5249.810200000866,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098929405212402,
+        "label": "MANIPULATED",
+        "time_ms": 2504.98079999943,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_214": {
+    "sample_id": "FFPP_C23_ORIG_214",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/214.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.805889719135899e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 511.0267999998541,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5058.789300000171,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098949074745178,
+        "label": "MANIPULATED",
+        "time_ms": 1496.1451999997735,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_215": {
+    "sample_id": "FFPP_C23_ORIG_215",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/215.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.987041838866008e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 459.3631000007008,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4855.012699999861,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099889636039734,
+        "label": "MANIPULATED",
+        "time_ms": 1254.3845999998666,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_216": {
+    "sample_id": "FFPP_C23_ORIG_216",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/216.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.2065303440290603e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 462.10189999965223,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.9725043674490182e-43,
+        "label": "AUTHENTIC",
+        "time_ms": 4906.8849000004775,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099359154701233,
+        "label": "MANIPULATED",
+        "time_ms": 1328.7358000006861,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_217": {
+    "sample_id": "FFPP_C23_ORIG_217",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/217.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.3982995306008715e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 1465.2585000003455,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 4.143401688594165e-39,
+        "label": "AUTHENTIC",
+        "time_ms": 5985.16010000003,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509929358959198,
+        "label": "MANIPULATED",
+        "time_ms": 4977.91959999995,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_218": {
+    "sample_id": "FFPP_C23_ORIG_218",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/218.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.914925089694982e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 414.9705999998332,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.6670377273401387e-39,
+        "label": "AUTHENTIC",
+        "time_ms": 4921.736799999962,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509971022605896,
+        "label": "MANIPULATED",
+        "time_ms": 1097.3185000002559,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_219": {
+    "sample_id": "FFPP_C23_ORIG_219",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/219.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.226230587889139e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 751.1661999997159,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 7.222838791531194e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5307.138199999827,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099585652351379,
+        "label": "MANIPULATED",
+        "time_ms": 2472.5310000003446,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_220": {
+    "sample_id": "FFPP_C23_ORIG_220",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/220.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.512609689940304e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 440.90680000044813,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4995.940800000426,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.510014533996582,
+        "label": "MANIPULATED",
+        "time_ms": 1299.406099999942,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_221": {
+    "sample_id": "FFPP_C23_ORIG_221",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/221.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 6.998300657105198e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 854.7842999996647,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5385.05830000031,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.510017991065979,
+        "label": "MANIPULATED",
+        "time_ms": 2749.4909000006373,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_222": {
+    "sample_id": "FFPP_C23_ORIG_222",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/222.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.0401611159757137e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 419.2924999997558,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4974.000999999589,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099577903747559,
+        "label": "MANIPULATED",
+        "time_ms": 1232.495999999628,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_223": {
+    "sample_id": "FFPP_C23_ORIG_223",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/223.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 9.102616783611304e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 1336.9480999999723,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5858.890900000006,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099413394927979,
+        "label": "MANIPULATED",
+        "time_ms": 5285.071500000413,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_224": {
+    "sample_id": "FFPP_C23_ORIG_224",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/224.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.1138104847098155e-15,
+        "label": "AUTHENTIC",
+        "time_ms": 476.1324000000968,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5207.74369999981,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099655389785767,
+        "label": "MANIPULATED",
+        "time_ms": 1597.361699999965,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_225": {
+    "sample_id": "FFPP_C23_ORIG_225",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/225.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.5583043680993408e-17,
+        "label": "AUTHENTIC",
+        "time_ms": 792.5515999995696,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5506.639399999585,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099900364875793,
+        "label": "MANIPULATED",
+        "time_ms": 2607.318899999882,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_226": {
+    "sample_id": "FFPP_C23_ORIG_226",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/226.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 713.2638000002771,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0017622908344492316,
+        "label": "AUTHENTIC",
+        "time_ms": 5471.945500000402,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100303292274475,
+        "label": "MANIPULATED",
+        "time_ms": 2553.6832999996477,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_227": {
+    "sample_id": "FFPP_C23_ORIG_227",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/227.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.550406083690323e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 865.780299999642,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5689.407400000164,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100262761116028,
+        "label": "MANIPULATED",
+        "time_ms": 2912.9652000001443,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_228": {
+    "sample_id": "FFPP_C23_ORIG_228",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/228.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.7141237923870892e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 488.5292000008121,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5261.225899999772,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509952962398529,
+        "label": "MANIPULATED",
+        "time_ms": 1394.8706000001039,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_229": {
+    "sample_id": "FFPP_C23_ORIG_229",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/229.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.691099514535886e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 449.76239999959944,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5288.841000000502,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099639296531677,
+        "label": "MANIPULATED",
+        "time_ms": 1445.4733000002307,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_230": {
+    "sample_id": "FFPP_C23_ORIG_230",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/230.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.2640469232096679e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 813.7251999996806,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5499.1423000001305,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099959969520569,
+        "label": "MANIPULATED",
+        "time_ms": 2516.545899999983,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_231": {
+    "sample_id": "FFPP_C23_ORIG_231",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/231.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.392785590491019e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 453.7889000002906,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5147.833300000457,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509991466999054,
+        "label": "MANIPULATED",
+        "time_ms": 1252.4811000002956,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_232": {
+    "sample_id": "FFPP_C23_ORIG_232",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/232.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.210441467044847e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 486.81930000020657,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5232.358399999612,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099480748176575,
+        "label": "MANIPULATED",
+        "time_ms": 1436.8819999999687,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_233": {
+    "sample_id": "FFPP_C23_ORIG_233",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/233.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.2315292817177334e-30,
+        "label": "AUTHENTIC",
+        "time_ms": 841.8025000000853,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.942215123795789e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 5506.107399999564,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099587440490723,
+        "label": "MANIPULATED",
+        "time_ms": 2932.5675000000047,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_234": {
+    "sample_id": "FFPP_C23_ORIG_234",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/234.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 8.215318246942516e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 677.4221999994552,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.2644263040135053e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 5357.924799999637,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098757147789001,
+        "label": "MANIPULATED",
+        "time_ms": 2503.4993999997823,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_235": {
+    "sample_id": "FFPP_C23_ORIG_235",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/235.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 8.938587017189887e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 493.1018999996013,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5235.43410000002,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509964108467102,
+        "label": "MANIPULATED",
+        "time_ms": 1770.491299999776,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_236": {
+    "sample_id": "FFPP_C23_ORIG_236",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/236.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.8520838668505995e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 422.35530000016297,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5169.289200000094,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099955201148987,
+        "label": "MANIPULATED",
+        "time_ms": 1380.1005999994231,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_237": {
+    "sample_id": "FFPP_C23_ORIG_237",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/237.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 0.00017301691915345242,
+        "label": "AUTHENTIC",
+        "time_ms": 876.2893000002805,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5552.785599999879,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099512338638306,
+        "label": "MANIPULATED",
+        "time_ms": 3112.053000000742,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_238": {
+    "sample_id": "FFPP_C23_ORIG_238",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/238.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 384.1264000002411,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5063.282500000241,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099633932113647,
+        "label": "MANIPULATED",
+        "time_ms": 1244.3456000000879,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_239": {
+    "sample_id": "FFPP_C23_ORIG_239",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/239.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.1404371424159622e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 479.94829999970534,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5131.698700000015,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100257992744446,
+        "label": "MANIPULATED",
+        "time_ms": 1519.2303999992873,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_240": {
+    "sample_id": "FFPP_C23_ORIG_240",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/240.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.105834746740723e-11,
+        "label": "AUTHENTIC",
+        "time_ms": 464.8557999998957,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.853570776893247e-45,
+        "label": "AUTHENTIC",
+        "time_ms": 5111.159500000213,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099841356277466,
+        "label": "MANIPULATED",
+        "time_ms": 1448.4066999993956,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_241": {
+    "sample_id": "FFPP_C23_ORIG_241",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/241.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.923163020016928e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 469.79860000010376,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5195.832200000041,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099730491638184,
+        "label": "MANIPULATED",
+        "time_ms": 1489.0146999996432,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_242": {
+    "sample_id": "FFPP_C23_ORIG_242",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/242.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.946302245344902e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 404.4999999996435,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5155.4557999998,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.510028600692749,
+        "label": "MANIPULATED",
+        "time_ms": 1137.8366999997525,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_243": {
+    "sample_id": "FFPP_C23_ORIG_243",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/243.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.5032509797063928e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 750.9319000000687,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.4934514510994096e-36,
+        "label": "AUTHENTIC",
+        "time_ms": 5488.744999999653,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099848508834839,
+        "label": "MANIPULATED",
+        "time_ms": 2829.970200000389,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_244": {
+    "sample_id": "FFPP_C23_ORIG_244",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/244.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.8905038304870166e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 1503.0689000004713,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 8.758115402030107e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 6218.797200000154,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099299550056458,
+        "label": "MANIPULATED",
+        "time_ms": 5541.772600000513,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_245": {
+    "sample_id": "FFPP_C23_ORIG_245",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/245.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.8967535501108734e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 438.3247999994637,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.7516230804060213e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 5169.8827000000165,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509991466999054,
+        "label": "MANIPULATED",
+        "time_ms": 1386.9180000001506,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_246": {
+    "sample_id": "FFPP_C23_ORIG_246",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/246.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.0723185626474394e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 834.0411999997741,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5526.942100000269,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100257992744446,
+        "label": "MANIPULATED",
+        "time_ms": 2800.702800000181,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_247": {
+    "sample_id": "FFPP_C23_ORIG_247",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/247.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.004930191024208e-31,
+        "label": "AUTHENTIC",
+        "time_ms": 436.51169999975536,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5166.407199999412,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509955883026123,
+        "label": "MANIPULATED",
+        "time_ms": 1429.9635999996099,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_248": {
+    "sample_id": "FFPP_C23_ORIG_248",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/248.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.779461993602438e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 929.0393000001131,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5657.164100000045,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099599361419678,
+        "label": "MANIPULATED",
+        "time_ms": 3060.1235000003726,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_249": {
+    "sample_id": "FFPP_C23_ORIG_249",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/249.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.833568112177658e-11,
+        "label": "AUTHENTIC",
+        "time_ms": 500.9505000007266,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5173.759499999505,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099009871482849,
+        "label": "MANIPULATED",
+        "time_ms": 1546.9932000005429,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_250": {
+    "sample_id": "FFPP_C23_ORIG_250",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/250.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.7314378631350197e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 910.2099000001544,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 7.164327917788143e-18,
+        "label": "AUTHENTIC",
+        "time_ms": 5566.69359999978,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100228786468506,
+        "label": "MANIPULATED",
+        "time_ms": 2990.288199999668,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_251": {
+    "sample_id": "FFPP_C23_ORIG_251",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/251.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 0.00014120441333722146,
+        "label": "AUTHENTIC",
+        "time_ms": 1582.3978999997053,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.2771100045278277e-45,
+        "label": "AUTHENTIC",
+        "time_ms": 6333.466899999621,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100133419036865,
+        "label": "MANIPULATED",
+        "time_ms": 6046.869499999957,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_252": {
+    "sample_id": "FFPP_C23_ORIG_252",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/252.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.913211871428732e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 562.6149000008809,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5534.397699999317,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099376440048218,
+        "label": "MANIPULATED",
+        "time_ms": 1787.1138000000428,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_253": {
+    "sample_id": "FFPP_C23_ORIG_253",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/253.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.1750226435582697e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 731.98020000018,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.8919288974282847e-33,
+        "label": "AUTHENTIC",
+        "time_ms": 5541.168600000674,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098515748977661,
+        "label": "MANIPULATED",
+        "time_ms": 2147.137500000099,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_254": {
+    "sample_id": "FFPP_C23_ORIG_254",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/254.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.0045400910122474e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 713.8881999999285,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5379.712799999652,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099746584892273,
+        "label": "MANIPULATED",
+        "time_ms": 2475.041300000157,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_255": {
+    "sample_id": "FFPP_C23_ORIG_255",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/255.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.439315179367984e-34,
+        "label": "AUTHENTIC",
+        "time_ms": 787.3367999991387,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5442.663299999367,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098854303359985,
+        "label": "MANIPULATED",
+        "time_ms": 2657.2900000001027,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_256": {
+    "sample_id": "FFPP_C23_ORIG_256",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/256.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 6.4754973933072015e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 730.1749000007476,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.117974602598198e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 5509.718799999973,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098530054092407,
+        "label": "MANIPULATED",
+        "time_ms": 2607.643100000132,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_257": {
+    "sample_id": "FFPP_C23_ORIG_257",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/257.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 9.755286725402479e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 448.94159999967087,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 4.3930706856583015e-43,
+        "label": "AUTHENTIC",
+        "time_ms": 5146.990500000356,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099802017211914,
+        "label": "MANIPULATED",
+        "time_ms": 1387.5658999995721,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_258": {
+    "sample_id": "FFPP_C23_ORIG_258",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/258.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.437585342462865e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 847.6757999997062,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.2453333672098484e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 5487.513099999887,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509996235370636,
+        "label": "MANIPULATED",
+        "time_ms": 2950.881599999775,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_259": {
+    "sample_id": "FFPP_C23_ORIG_259",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/259.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.413031707289417e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 441.338600000563,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5119.235599999229,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099851489067078,
+        "label": "MANIPULATED",
+        "time_ms": 1280.6431999997585,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_260": {
+    "sample_id": "FFPP_C23_ORIG_260",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/260.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.1880107200505088e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 415.20650000074966,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.4292987177432224e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 5117.832599999929,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099660754203796,
+        "label": "MANIPULATED",
+        "time_ms": 1165.6759999996211,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_261": {
+    "sample_id": "FFPP_C23_ORIG_261",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/261.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.840679240523041e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 389.98460000038904,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.607606247338836e-41,
+        "label": "AUTHENTIC",
+        "time_ms": 5118.267300000298,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100231766700745,
+        "label": "MANIPULATED",
+        "time_ms": 1057.9969000000347,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_262": {
+    "sample_id": "FFPP_C23_ORIG_262",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/262.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.5500880720743516e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 407.83899999951245,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5084.177400000044,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099642276763916,
+        "label": "MANIPULATED",
+        "time_ms": 1209.7483999996257,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_263": {
+    "sample_id": "FFPP_C23_ORIG_263",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/263.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 795.6707000003007,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5415.8048999997845,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098925232887268,
+        "label": "MANIPULATED",
+        "time_ms": 2675.9248999997,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_264": {
+    "sample_id": "FFPP_C23_ORIG_264",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/264.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 8.259964441912974e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 465.9438999997292,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.068356415616431e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5178.162999999586,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099867582321167,
+        "label": "MANIPULATED",
+        "time_ms": 1378.5858999999618,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_265": {
+    "sample_id": "FFPP_C23_ORIG_265",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/265.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.0267780512173777e-30,
+        "label": "AUTHENTIC",
+        "time_ms": 1413.329299999532,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 6108.478400000422,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098705291748047,
+        "label": "MANIPULATED",
+        "time_ms": 5440.818099999888,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_266": {
+    "sample_id": "FFPP_C23_ORIG_266",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/266.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 8.052017951773569e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 512.5170999999682,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5098.684999999932,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099833011627197,
+        "label": "MANIPULATED",
+        "time_ms": 1471.6354000001957,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_267": {
+    "sample_id": "FFPP_C23_ORIG_267",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/267.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.8946665168266544e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 846.513600000435,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.2704181397126588e-32,
+        "label": "AUTHENTIC",
+        "time_ms": 5576.758700000028,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509976327419281,
+        "label": "MANIPULATED",
+        "time_ms": 2856.7116000003807,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_268": {
+    "sample_id": "FFPP_C23_ORIG_268",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/268.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.651124526672221e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 470.6480000004376,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5155.445299999883,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100184082984924,
+        "label": "MANIPULATED",
+        "time_ms": 1422.3031999999876,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_269": {
+    "sample_id": "FFPP_C23_ORIG_269",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/269.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.3212907337337902e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 419.70820000005915,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 7.006492321624085e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 5163.668199999847,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100119113922119,
+        "label": "MANIPULATED",
+        "time_ms": 1239.2218000004505,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_270": {
+    "sample_id": "FFPP_C23_ORIG_270",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/270.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.4077358543076172e-39,
+        "label": "AUTHENTIC",
+        "time_ms": 451.2715000000753,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5211.9560000001,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099514126777649,
+        "label": "MANIPULATED",
+        "time_ms": 1343.0164000001241,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_271": {
+    "sample_id": "FFPP_C23_ORIG_271",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/271.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.150597832263747e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 454.6325999999681,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 4983.447599999636,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099514126777649,
+        "label": "MANIPULATED",
+        "time_ms": 1475.50130000036,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_272": {
+    "sample_id": "FFPP_C23_ORIG_272",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/272.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.2850117917608063e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 757.366799999545,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5434.400099999948,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099399089813232,
+        "label": "MANIPULATED",
+        "time_ms": 2580.2911999999196,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_273": {
+    "sample_id": "FFPP_C23_ORIG_273",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/273.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.3739896673310006e-37,
+        "label": "AUTHENTIC",
+        "time_ms": 655.6455999998434,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.583938181257107e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5356.946300000345,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100070834159851,
+        "label": "MANIPULATED",
+        "time_ms": 2325.4099000005226,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_274": {
+    "sample_id": "FFPP_C23_ORIG_274",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/274.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.848696649122261e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 796.7941999995674,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 6.489900619888962e-34,
+        "label": "AUTHENTIC",
+        "time_ms": 5500.097600000117,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099948048591614,
+        "label": "MANIPULATED",
+        "time_ms": 2879.0508000001864,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_275": {
+    "sample_id": "FFPP_C23_ORIG_275",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/275.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.192753409732467e-33,
+        "label": "AUTHENTIC",
+        "time_ms": 431.8934000002628,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.254869241218064e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 5205.122600000323,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099758505821228,
+        "label": "MANIPULATED",
+        "time_ms": 1251.3264999997773,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_276": {
+    "sample_id": "FFPP_C23_ORIG_276",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/276.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.3409625489432227e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 413.54799999953684,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5138.158300000214,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509989321231842,
+        "label": "MANIPULATED",
+        "time_ms": 1250.5220000002737,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_277": {
+    "sample_id": "FFPP_C23_ORIG_277",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/277.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.122381021358911e-30,
+        "label": "AUTHENTIC",
+        "time_ms": 732.8424999996059,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.3551532294839796e-36,
+        "label": "AUTHENTIC",
+        "time_ms": 5459.082500000477,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099731087684631,
+        "label": "MANIPULATED",
+        "time_ms": 2847.5273000003654,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_278": {
+    "sample_id": "FFPP_C23_ORIG_278",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/278.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.120252200701653e-15,
+        "label": "AUTHENTIC",
+        "time_ms": 456.3884999997754,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5157.285199999933,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100136399269104,
+        "label": "MANIPULATED",
+        "time_ms": 1227.3752999999488,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_279": {
+    "sample_id": "FFPP_C23_ORIG_279",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/279.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 9.713637764442616e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 455.8887000002869,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5104.68149999997,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100725889205933,
+        "label": "MANIPULATED",
+        "time_ms": 1545.7810999996582,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_280": {
+    "sample_id": "FFPP_C23_ORIG_280",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/280.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.918946335084675e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 465.34169999995356,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5179.154900000867,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509983479976654,
+        "label": "MANIPULATED",
+        "time_ms": 1396.4334000002054,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_281": {
+    "sample_id": "FFPP_C23_ORIG_281",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/281.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.9014402869130826e-05,
+        "label": "AUTHENTIC",
+        "time_ms": 762.3118000001341,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 4.028733084933849e-45,
+        "label": "AUTHENTIC",
+        "time_ms": 5493.238900000506,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100500583648682,
+        "label": "MANIPULATED",
+        "time_ms": 2384.6529999991617,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_282": {
+    "sample_id": "FFPP_C23_ORIG_282",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/282.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.8655749720405394e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 512.1414000004734,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5248.141899999609,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099872946739197,
+        "label": "MANIPULATED",
+        "time_ms": 1493.7493000006725,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_283": {
+    "sample_id": "FFPP_C23_ORIG_283",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/283.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.770987561216929e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 394.012599999769,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5119.045899999946,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099531412124634,
+        "label": "MANIPULATED",
+        "time_ms": 1206.6819000001487,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_284": {
+    "sample_id": "FFPP_C23_ORIG_284",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/284.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.122315605047523e-18,
+        "label": "AUTHENTIC",
+        "time_ms": 1527.1932000005108,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 6285.162600000149,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099956393241882,
+        "label": "MANIPULATED",
+        "time_ms": 5671.752899999774,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_285": {
+    "sample_id": "FFPP_C23_ORIG_285",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/285.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 7.191082413454641e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 751.9486000001052,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5460.682999999335,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509993314743042,
+        "label": "MANIPULATED",
+        "time_ms": 2654.9841999994896,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_286": {
+    "sample_id": "FFPP_C23_ORIG_286",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/286.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.8482127913809817e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 856.7677999999432,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.136980158095346e-44,
+        "label": "AUTHENTIC",
+        "time_ms": 5559.7415000002,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099902749061584,
+        "label": "MANIPULATED",
+        "time_ms": 2889.246599999751,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_287": {
+    "sample_id": "FFPP_C23_ORIG_287",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/287.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.13534647489164e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 721.0344000004625,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.205471112954559e-39,
+        "label": "AUTHENTIC",
+        "time_ms": 5415.919899999608,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509878396987915,
+        "label": "MANIPULATED",
+        "time_ms": 2934.9010000005364,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_288": {
+    "sample_id": "FFPP_C23_ORIG_288",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/288.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 1.5418823668582593e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 403.62980000008974,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5178.664099999878,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099533200263977,
+        "label": "MANIPULATED",
+        "time_ms": 1267.908300000272,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_289": {
+    "sample_id": "FFPP_C23_ORIG_289",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/289.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.061123922867741e-36,
+        "label": "AUTHENTIC",
+        "time_ms": 495.638900000813,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5367.0240999999805,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099465847015381,
+        "label": "MANIPULATED",
+        "time_ms": 1383.3064000000377,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_290": {
+    "sample_id": "FFPP_C23_ORIG_290",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/290.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.896837487396814e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 423.3360999996876,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5254.331500000262,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099804401397705,
+        "label": "MANIPULATED",
+        "time_ms": 1348.0815000002622,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_291": {
+    "sample_id": "FFPP_C23_ORIG_291",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/291.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.945139661667436e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 1318.6531999999715,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.7516230804060213e-45,
+        "label": "AUTHENTIC",
+        "time_ms": 5948.928800000431,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099233984947205,
+        "label": "MANIPULATED",
+        "time_ms": 4818.431700000474,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_292": {
+    "sample_id": "FFPP_C23_ORIG_292",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/292.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.370852799859526e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 876.2682999995377,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5575.976000000082,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.510023295879364,
+        "label": "MANIPULATED",
+        "time_ms": 2825.406699999803,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_293": {
+    "sample_id": "FFPP_C23_ORIG_293",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/293.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 3.626717990662036e-18,
+        "label": "AUTHENTIC",
+        "time_ms": 483.52429999977176,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5211.175200000071,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100061297416687,
+        "label": "MANIPULATED",
+        "time_ms": 1550.8440000003247,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_294": {
+    "sample_id": "FFPP_C23_ORIG_294",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/294.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.1637387201566465e-34,
+        "label": "AUTHENTIC",
+        "time_ms": 825.856900000872,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5560.257199999796,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099725723266602,
+        "label": "MANIPULATED",
+        "time_ms": 2898.8182999992205,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_295": {
+    "sample_id": "FFPP_C23_ORIG_295",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/295.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 8.990226594517101e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 1503.4034999998767,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.04135294351546e-35,
+        "label": "AUTHENTIC",
+        "time_ms": 6148.167500000454,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098617672920227,
+        "label": "MANIPULATED",
+        "time_ms": 5273.110999999517,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_296": {
+    "sample_id": "FFPP_C23_ORIG_296",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/296.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 2.3494847371689483e-33,
+        "label": "AUTHENTIC",
+        "time_ms": 416.8841999999131,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5238.276799999767,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100307464599609,
+        "label": "MANIPULATED",
+        "time_ms": 1264.3865000000005,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_297": {
+    "sample_id": "FFPP_C23_ORIG_297",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/297.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 6.787303917949657e-31,
+        "label": "AUTHENTIC",
+        "time_ms": 412.5200999997105,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5178.731800000605,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099250078201294,
+        "label": "MANIPULATED",
+        "time_ms": 1199.2502000002787,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_298": {
+    "sample_id": "FFPP_C23_ORIG_298",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/298.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 4.5706134131541925e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 454.8506000000998,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5220.4568000006475,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099532008171082,
+        "label": "MANIPULATED",
+        "time_ms": 1384.9606000003405,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_ORIG_299": {
+    "sample_id": "FFPP_C23_ORIG_299",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/299.mp4",
+    "ground_truth": "AUTHENTIC",
+    "gt_binary": 0,
+    "manipulation_type": "none",
+    "generator_family": "Camera_Original",
+    "predictions": {
+      "NPR": {
+        "score": 5.433934738540775e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 431.82440000055067,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5136.216899999454,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099927186965942,
+        "label": "MANIPULATED",
+        "time_ms": 1376.2864000000263,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_201_203": {
+    "sample_id": "FFPP_C23_DEEPFAKES_201_203",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/201_203.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 2.316253517647461e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 503.42730000011215,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 4.638380821255942e-09,
+        "label": "AUTHENTIC",
+        "time_ms": 5165.028000000348,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099875330924988,
+        "label": "MANIPULATED",
+        "time_ms": 1392.3273999998855,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_202_348": {
+    "sample_id": "FFPP_C23_DEEPFAKES_202_348",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/202_348.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 7.808598557833073e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 448.3049000000392,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.254869241218064e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 5142.169599999761,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099533796310425,
+        "label": "MANIPULATED",
+        "time_ms": 1459.98789999976,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_203_201": {
+    "sample_id": "FFPP_C23_DEEPFAKES_203_201",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/203_201.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 5.7332473346719186e-30,
+        "label": "AUTHENTIC",
+        "time_ms": 502.1968000000925,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5150.339400000121,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099886655807495,
+        "label": "MANIPULATED",
+        "time_ms": 1416.971200000262,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_204_230": {
+    "sample_id": "FFPP_C23_DEEPFAKES_204_230",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/204_230.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 1.5640148827201705e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 682.5126000003365,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0,
+        "label": "MANIPULATED",
+        "time_ms": 5383.6897000001045,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099369287490845,
+        "label": "MANIPULATED",
+        "time_ms": 2333.4795999999187,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_206_221": {
+    "sample_id": "FFPP_C23_DEEPFAKES_206_221",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/206_221.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 3.611183052606832e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 454.25820000036765,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.5250675845274306e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 5077.15349999944,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099866390228271,
+        "label": "MANIPULATED",
+        "time_ms": 1182.1584999997867,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_208_215": {
+    "sample_id": "FFPP_C23_DEEPFAKES_208_215",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/208_215.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 7.120097129331335e-18,
+        "label": "AUTHENTIC",
+        "time_ms": 487.1368000003713,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 7.818352707564905e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 5192.9698000003555,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099813938140869,
+        "label": "MANIPULATED",
+        "time_ms": 1387.458200000765,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_210_241": {
+    "sample_id": "FFPP_C23_DEEPFAKES_210_241",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/210_241.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 2.9243060338697564e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 485.31699999966804,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.6699626149072959,
+        "label": "MANIPULATED",
+        "time_ms": 5196.88540000061,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099868774414062,
+        "label": "MANIPULATED",
+        "time_ms": 1423.0123999996067,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_214_255": {
+    "sample_id": "FFPP_C23_DEEPFAKES_214_255",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/214_255.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 3.0188476301549646e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 533.9307999993252,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0,
+        "label": "MANIPULATED",
+        "time_ms": 5255.7920999997805,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098915696144104,
+        "label": "MANIPULATED",
+        "time_ms": 1569.0268999996988,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_215_208": {
+    "sample_id": "FFPP_C23_DEEPFAKES_215_208",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/215_208.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 4.469179862479524e-31,
+        "label": "AUTHENTIC",
+        "time_ms": 472.0033000003241,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 8.758115402030107e-46,
+        "label": "AUTHENTIC",
+        "time_ms": 5273.449999999684,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099876523017883,
+        "label": "MANIPULATED",
+        "time_ms": 1387.6230999994732,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_218_239": {
+    "sample_id": "FFPP_C23_DEEPFAKES_218_239",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/218_239.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 1.3491642177050842e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 373.743199999808,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.6251898378822744,
+        "label": "MANIPULATED",
+        "time_ms": 5082.222300000467,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099717974662781,
+        "label": "MANIPULATED",
+        "time_ms": 1204.312700000628,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_219_220": {
+    "sample_id": "FFPP_C23_DEEPFAKES_219_220",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/219_220.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 8.250236003305111e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 791.96999999931,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.4635073755416677e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 5518.436800000018,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099587440490723,
+        "label": "MANIPULATED",
+        "time_ms": 2724.776699999893,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_220_219": {
+    "sample_id": "FFPP_C23_DEEPFAKES_220_219",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/220_219.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 1.9609239531978116e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 483.70280000017374,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.2884607115311793e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 5099.942699999701,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100126266479492,
+        "label": "MANIPULATED",
+        "time_ms": 1379.6383999997488,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_221_206": {
+    "sample_id": "FFPP_C23_DEEPFAKES_221_206",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/221_206.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 8.310043103968425e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 877.6920000000246,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 6.80533066638937e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 5511.562200000299,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100181698799133,
+        "label": "MANIPULATED",
+        "time_ms": 2934.6744000004037,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_223_586": {
+    "sample_id": "FFPP_C23_DEEPFAKES_223_586",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/223_586.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 7.43773555877182e-06,
+        "label": "AUTHENTIC",
+        "time_ms": 1443.3400000007168,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0,
+        "label": "MANIPULATED",
+        "time_ms": 6181.82220000017,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099422335624695,
+        "label": "MANIPULATED",
+        "time_ms": 5341.30499999992,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_226_491": {
+    "sample_id": "FFPP_C23_DEEPFAKES_226_491",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/226_491.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 693.4731999999713,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.875,
+        "label": "MANIPULATED",
+        "time_ms": 5420.045400000163,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100316405296326,
+        "label": "MANIPULATED",
+        "time_ms": 2472.134300000107,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_228_289": {
+    "sample_id": "FFPP_C23_DEEPFAKES_228_289",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/228_289.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 3.014793954851009e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 479.7592999993867,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.001797585200265295,
+        "label": "AUTHENTIC",
+        "time_ms": 5206.877499999791,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099537372589111,
+        "label": "MANIPULATED",
+        "time_ms": 1424.2982999994638,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_229_247": {
+    "sample_id": "FFPP_C23_DEEPFAKES_229_247",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/229_247.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 1.3288103374333577e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 462.60850000089704,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.7272771361921752e-42,
+        "label": "AUTHENTIC",
+        "time_ms": 5176.244999999653,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099648833274841,
+        "label": "MANIPULATED",
+        "time_ms": 1443.8774999998714,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_230_204": {
+    "sample_id": "FFPP_C23_DEEPFAKES_230_204",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/230_204.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 7.648886197267473e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 778.0357999999978,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.9999944567680359,
+        "label": "MANIPULATED",
+        "time_ms": 5593.268399999943,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100017786026001,
+        "label": "MANIPULATED",
+        "time_ms": 2563.3889000000636,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_232_248": {
+    "sample_id": "FFPP_C23_DEEPFAKES_232_248",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/232_248.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 2.9805835519689357e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 493.1947000004584,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.33241719752550125,
+        "label": "AUTHENTIC",
+        "time_ms": 5280.318600000101,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099506974220276,
+        "label": "MANIPULATED",
+        "time_ms": 1475.1940999994986,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_DEEPFAKES_236_237": {
+    "sample_id": "FFPP_C23_DEEPFAKES_236_237",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/236_237.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "Deepfakes_Autoencoder",
+    "predictions": {
+      "NPR": {
+        "score": 4.574102180294115e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 429.28829999982554,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.7325320054333933e-44,
+        "label": "AUTHENTIC",
+        "time_ms": 5145.614099999875,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099968314170837,
+        "label": "MANIPULATED",
+        "time_ms": 1368.782999999894,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_201_203": {
+    "sample_id": "FFPP_C23_FACE2FACE_201_203",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/201_203.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 8.688720135883183e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 463.72080000037386,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5197.587999999996,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099824666976929,
+        "label": "MANIPULATED",
+        "time_ms": 1379.1278999997303,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_202_348": {
+    "sample_id": "FFPP_C23_FACE2FACE_202_348",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/202_348.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 9.359942747658128e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 455.62150000023394,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5212.300499999401,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099606513977051,
+        "label": "MANIPULATED",
+        "time_ms": 1372.3856999995405,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_203_201": {
+    "sample_id": "FFPP_C23_FACE2FACE_203_201",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/203_201.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 1.5428308108156776e-17,
+        "label": "AUTHENTIC",
+        "time_ms": 551.1446000000433,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0912611790929513e-43,
+        "label": "AUTHENTIC",
+        "time_ms": 5240.6232000003,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099886655807495,
+        "label": "MANIPULATED",
+        "time_ms": 1452.5583999993614,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_204_230": {
+    "sample_id": "FFPP_C23_FACE2FACE_204_230",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/204_230.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 1.564229458723561e-18,
+        "label": "AUTHENTIC",
+        "time_ms": 654.4735999996192,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.12557310942793265,
+        "label": "AUTHENTIC",
+        "time_ms": 5367.5594999995155,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099490284919739,
+        "label": "MANIPULATED",
+        "time_ms": 2076.028999999835,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_206_221": {
+    "sample_id": "FFPP_C23_FACE2FACE_206_221",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/206_221.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 3.262194952632919e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 413.4111000003031,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5144.488399999318,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099873542785645,
+        "label": "MANIPULATED",
+        "time_ms": 1184.1174000001047,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_208_215": {
+    "sample_id": "FFPP_C23_FACE2FACE_208_215",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/208_215.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 4.536466286485157e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 470.70309999980964,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 7.88601091057776e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 5236.370600000555,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099804997444153,
+        "label": "MANIPULATED",
+        "time_ms": 1457.8238999993118,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_210_241": {
+    "sample_id": "FFPP_C23_FACE2FACE_210_241",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/210_241.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 2.427107373290995e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 444.0041999996538,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 9.015052396430465e-08,
+        "label": "AUTHENTIC",
+        "time_ms": 5168.735600000218,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099848508834839,
+        "label": "MANIPULATED",
+        "time_ms": 1348.041899999771,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_214_255": {
+    "sample_id": "FFPP_C23_FACE2FACE_214_255",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/214_255.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 8.241184249743742e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 545.711200000369,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.7799572963295114,
+        "label": "MANIPULATED",
+        "time_ms": 5236.908699999731,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098943710327148,
+        "label": "MANIPULATED",
+        "time_ms": 1621.2009999999282,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_215_208": {
+    "sample_id": "FFPP_C23_FACE2FACE_215_208",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/215_208.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 1.1090903694707885e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 464.09330000005866,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5185.438100000283,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099887847900391,
+        "label": "MANIPULATED",
+        "time_ms": 1306.805400000485,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_218_239": {
+    "sample_id": "FFPP_C23_FACE2FACE_218_239",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/218_239.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 3.191230530492883e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 428.6290000000008,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.12500108704477725,
+        "label": "AUTHENTIC",
+        "time_ms": 5414.026600000398,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099702477455139,
+        "label": "MANIPULATED",
+        "time_ms": 1365.6553999999232,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_219_220": {
+    "sample_id": "FFPP_C23_FACE2FACE_219_220",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/219_220.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 6.596614360409148e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 862.0418999998947,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.1170175703541656e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 5552.776099999392,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509965181350708,
+        "label": "MANIPULATED",
+        "time_ms": 2799.475799999527,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_220_219": {
+    "sample_id": "FFPP_C23_FACE2FACE_220_219",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/220_219.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 4.1815324865041106e-18,
+        "label": "AUTHENTIC",
+        "time_ms": 521.4522999995097,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.6049990073037654e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 5186.106199999813,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100139379501343,
+        "label": "MANIPULATED",
+        "time_ms": 1345.9333000000697,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_221_206": {
+    "sample_id": "FFPP_C23_FACE2FACE_221_206",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/221_206.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 1.7055650564590258e-15,
+        "label": "AUTHENTIC",
+        "time_ms": 931.3009999996211,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.6889149741274858e-41,
+        "label": "AUTHENTIC",
+        "time_ms": 5594.1523999999845,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.510017991065979,
+        "label": "MANIPULATED",
+        "time_ms": 2877.9952000004414,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_223_586": {
+    "sample_id": "FFPP_C23_FACE2FACE_223_586",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/223_586.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 7.015733230270694e-08,
+        "label": "AUTHENTIC",
+        "time_ms": 1378.6163000004308,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.12500000000000003,
+        "label": "AUTHENTIC",
+        "time_ms": 6045.901299999969,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099411010742188,
+        "label": "MANIPULATED",
+        "time_ms": 5327.989400000661,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_226_491": {
+    "sample_id": "FFPP_C23_FACE2FACE_226_491",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/226_491.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 777.7808999999252,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.8352465508142518e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 5500.33330000042,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100287795066833,
+        "label": "MANIPULATED",
+        "time_ms": 2631.262400000196,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_228_289": {
+    "sample_id": "FFPP_C23_FACE2FACE_228_289",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/228_289.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 2.483771049152e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 521.7648000007102,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5246.62249999983,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099536180496216,
+        "label": "MANIPULATED",
+        "time_ms": 1336.029299999609,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_229_247": {
+    "sample_id": "FFPP_C23_FACE2FACE_229_247",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/229_247.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 3.910125951739907e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 441.80019999930664,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0523164136894515e-31,
+        "label": "AUTHENTIC",
+        "time_ms": 5138.21420000022,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099608302116394,
+        "label": "MANIPULATED",
+        "time_ms": 1325.3898000002664,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_230_204": {
+    "sample_id": "FFPP_C23_FACE2FACE_230_204",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/230_204.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 1.123837897705047e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 875.1950999994733,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.124998629093587,
+        "label": "AUTHENTIC",
+        "time_ms": 5550.843299999542,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099970698356628,
+        "label": "MANIPULATED",
+        "time_ms": 3044.4311000001107,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_232_248": {
+    "sample_id": "FFPP_C23_FACE2FACE_232_248",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/232_248.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 2.413843556863479e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 472.5700999997571,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 4.290634016293077e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5199.877699999888,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509947657585144,
+        "label": "MANIPULATED",
+        "time_ms": 1496.92480000067,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACE2FACE_236_237": {
+    "sample_id": "FFPP_C23_FACE2FACE_236_237",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/236_237.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "Face2Face",
+    "predictions": {
+      "NPR": {
+        "score": 1.861238650464625e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 461.85030000015104,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5245.649899999989,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099872350692749,
+        "label": "MANIPULATED",
+        "time_ms": 1417.3663000001397,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_201_203": {
+    "sample_id": "FFPP_C23_FACESHIFTER_201_203",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/201_203.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 3.6839268172907443e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 505.4586999995081,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5178.595500000483,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099855661392212,
+        "label": "MANIPULATED",
+        "time_ms": 1395.0448999994478,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_202_348": {
+    "sample_id": "FFPP_C23_FACESHIFTER_202_348",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/202_348.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 3.705503792684053e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 451.41380000040954,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5129.050399999869,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099529027938843,
+        "label": "MANIPULATED",
+        "time_ms": 1427.8559000003952,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_203_201": {
+    "sample_id": "FFPP_C23_FACESHIFTER_203_201",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/203_201.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 2.631076011194575e-31,
+        "label": "AUTHENTIC",
+        "time_ms": 470.48759999961476,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5176.72390000007,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099892616271973,
+        "label": "MANIPULATED",
+        "time_ms": 1423.1862999995428,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_204_230": {
+    "sample_id": "FFPP_C23_FACESHIFTER_204_230",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/204_230.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 1.33431034346369e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 706.7261000001963,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.3749988824129726,
+        "label": "AUTHENTIC",
+        "time_ms": 5369.957799999611,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509943962097168,
+        "label": "MANIPULATED",
+        "time_ms": 2399.387200000092,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_206_221": {
+    "sample_id": "FFPP_C23_FACESHIFTER_206_221",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/206_221.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 4.886341497809402e-16,
+        "label": "AUTHENTIC",
+        "time_ms": 431.99319999985164,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5148.608600000443,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099877119064331,
+        "label": "MANIPULATED",
+        "time_ms": 1191.8872999995074,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_208_215": {
+    "sample_id": "FFPP_C23_FACESHIFTER_208_215",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/208_215.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 7.853677778981035e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 496.78990000029444,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.704186597687177e-16,
+        "label": "AUTHENTIC",
+        "time_ms": 5204.897399999936,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099793672561646,
+        "label": "MANIPULATED",
+        "time_ms": 1461.007800000516,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_210_241": {
+    "sample_id": "FFPP_C23_FACESHIFTER_210_241",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/210_241.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 1.7545359154265736e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 489.40680000032444,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.027001588666679e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 5194.752399999743,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099906325340271,
+        "label": "MANIPULATED",
+        "time_ms": 1431.5886999993381,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_214_255": {
+    "sample_id": "FFPP_C23_FACESHIFTER_214_255",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/214_255.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 2.5568848123288078e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 534.0151999998852,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.12500000000000022,
+        "label": "AUTHENTIC",
+        "time_ms": 5216.917800000374,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098919868469238,
+        "label": "MANIPULATED",
+        "time_ms": 1563.962199999878,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_215_208": {
+    "sample_id": "FFPP_C23_FACESHIFTER_215_208",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/215_208.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 6.273864557775467e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 467.79140000035113,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.022804816605036e-38,
+        "label": "AUTHENTIC",
+        "time_ms": 5238.9328999997815,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099881887435913,
+        "label": "MANIPULATED",
+        "time_ms": 1433.8244000000486,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_218_239": {
+    "sample_id": "FFPP_C23_FACESHIFTER_218_239",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/218_239.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 3.8945972826863975e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 416.5007000001424,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.495161650907165e-27,
+        "label": "AUTHENTIC",
+        "time_ms": 5146.842000000106,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099702477455139,
+        "label": "MANIPULATED",
+        "time_ms": 1189.798399999745,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_219_220": {
+    "sample_id": "FFPP_C23_FACESHIFTER_219_220",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/219_220.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 1.6415673984776663e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 836.1571000004915,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.5656935452901634e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5551.57059999965,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099585652351379,
+        "label": "MANIPULATED",
+        "time_ms": 2827.166000000034,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_220_219": {
+    "sample_id": "FFPP_C23_FACESHIFTER_220_219",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/220_219.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 4.881245099894091e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 488.7171999998827,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 7.729635897385068e-39,
+        "label": "AUTHENTIC",
+        "time_ms": 5214.315199999874,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100146532058716,
+        "label": "MANIPULATED",
+        "time_ms": 1483.0092000001969,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_221_206": {
+    "sample_id": "FFPP_C23_FACESHIFTER_221_206",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/221_206.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 2.2717423764186848e-17,
+        "label": "AUTHENTIC",
+        "time_ms": 910.3863999998794,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5664.834499999415,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100178718566895,
+        "label": "MANIPULATED",
+        "time_ms": 3126.020300000164,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_223_586": {
+    "sample_id": "FFPP_C23_FACESHIFTER_223_586",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/223_586.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 1.5098602667850946e-10,
+        "label": "AUTHENTIC",
+        "time_ms": 1541.2387000005765,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 4.454377493472512e-43,
+        "label": "AUTHENTIC",
+        "time_ms": 6199.210700000549,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099426507949829,
+        "label": "MANIPULATED",
+        "time_ms": 5948.585200000707,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_226_491": {
+    "sample_id": "FFPP_C23_FACESHIFTER_226_491",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/226_491.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 760.7375999996293,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.020986493676900864,
+        "label": "AUTHENTIC",
+        "time_ms": 5555.689300000267,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100293755531311,
+        "label": "MANIPULATED",
+        "time_ms": 2693.811000000096,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_228_289": {
+    "sample_id": "FFPP_C23_FACESHIFTER_228_289",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/228_289.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 4.644473677826428e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 510.68960000066,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5213.6945000002015,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099527835845947,
+        "label": "MANIPULATED",
+        "time_ms": 1481.6487000007328,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_229_247": {
+    "sample_id": "FFPP_C23_FACESHIFTER_229_247",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/229_247.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 2.681725985317971e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 458.0199000001812,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5263.782600000013,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099636316299438,
+        "label": "MANIPULATED",
+        "time_ms": 1464.8417999997037,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_230_204": {
+    "sample_id": "FFPP_C23_FACESHIFTER_230_204",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/230_204.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 4.167821985846032e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 850.0991000000795,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.37437566297801794,
+        "label": "AUTHENTIC",
+        "time_ms": 5547.787299999982,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099945664405823,
+        "label": "MANIPULATED",
+        "time_ms": 2767.574500000592,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_232_248": {
+    "sample_id": "FFPP_C23_FACESHIFTER_232_248",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/232_248.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 5.45447117107202e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 494.79429999973945,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5248.850300000413,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099484920501709,
+        "label": "MANIPULATED",
+        "time_ms": 1501.1516999993546,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESHIFTER_236_237": {
+    "sample_id": "FFPP_C23_FACESHIFTER_236_237",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/236_237.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceShifter_AEI_Net",
+    "predictions": {
+      "NPR": {
+        "score": 1.064421205193855e-24,
+        "label": "AUTHENTIC",
+        "time_ms": 426.14159999993717,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.7109582725756932e-15,
+        "label": "AUTHENTIC",
+        "time_ms": 5258.033500000238,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099964737892151,
+        "label": "MANIPULATED",
+        "time_ms": 1389.1333999999915,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_201_203": {
+    "sample_id": "FFPP_C23_FACESWAP_201_203",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/201_203.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 3.7246718769142483e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 487.78149999998277,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.2024100273847842,
+        "label": "AUTHENTIC",
+        "time_ms": 5301.688800000193,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099828839302063,
+        "label": "MANIPULATED",
+        "time_ms": 1405.390000000807,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_202_348": {
+    "sample_id": "FFPP_C23_FACESWAP_202_348",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/202_348.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 5.116162254592241e-17,
+        "label": "AUTHENTIC",
+        "time_ms": 448.29479999953037,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5312.906799999837,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099530816078186,
+        "label": "MANIPULATED",
+        "time_ms": 1479.6650999996928,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_203_201": {
+    "sample_id": "FFPP_C23_FACESWAP_203_201",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/203_201.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 7.980884979365665e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 484.3861999997898,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.5764607723654192e-45,
+        "label": "AUTHENTIC",
+        "time_ms": 5248.271299999942,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509989321231842,
+        "label": "MANIPULATED",
+        "time_ms": 1477.9573999994682,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_204_230": {
+    "sample_id": "FFPP_C23_FACESWAP_204_230",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/204_230.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 5.164143127503348e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 714.1414999996414,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0,
+        "label": "MANIPULATED",
+        "time_ms": 5504.342300000644,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099502205848694,
+        "label": "MANIPULATED",
+        "time_ms": 2214.0814000003957,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_206_221": {
+    "sample_id": "FFPP_C23_FACESWAP_206_221",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/206_221.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 1.9318766501280883e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 432.7242999997907,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5248.304400000052,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099866986274719,
+        "label": "MANIPULATED",
+        "time_ms": 1260.1624999997512,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_208_215": {
+    "sample_id": "FFPP_C23_FACESWAP_208_215",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/208_215.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 6.238276575743421e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 482.4390999992829,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 9.3205108884214e-05,
+        "label": "AUTHENTIC",
+        "time_ms": 5315.413999999691,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099790096282959,
+        "label": "MANIPULATED",
+        "time_ms": 1464.203799999268,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_210_241": {
+    "sample_id": "FFPP_C23_FACESWAP_210_241",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/210_241.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 6.900850316456774e-30,
+        "label": "AUTHENTIC",
+        "time_ms": 527.8180000004795,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.8749866042662608,
+        "label": "MANIPULATED",
+        "time_ms": 5273.0318000003535,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099857449531555,
+        "label": "MANIPULATED",
+        "time_ms": 1436.9403000000602,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_214_255": {
+    "sample_id": "FFPP_C23_FACESWAP_214_255",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/214_255.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 2.1286955240570233e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 553.0502000001434,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.9990212470293045,
+        "label": "MANIPULATED",
+        "time_ms": 5356.4189999997325,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5098914504051208,
+        "label": "MANIPULATED",
+        "time_ms": 1634.9424999998519,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_215_208": {
+    "sample_id": "FFPP_C23_FACESWAP_215_208",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/215_208.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 1.2945823873868533e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 492.79010000009293,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.2112990923111734e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 5251.219499999934,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099889039993286,
+        "label": "MANIPULATED",
+        "time_ms": 1491.4548000006107,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_218_239": {
+    "sample_id": "FFPP_C23_FACESWAP_218_239",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/218_239.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 5.319484436284375e-12,
+        "label": "AUTHENTIC",
+        "time_ms": 463.568000000123,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0,
+        "label": "MANIPULATED",
+        "time_ms": 5336.47959999962,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099720358848572,
+        "label": "MANIPULATED",
+        "time_ms": 1224.3870000002062,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_219_220": {
+    "sample_id": "FFPP_C23_FACESWAP_219_220",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/219_220.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 1.5371401121604833e-22,
+        "label": "AUTHENTIC",
+        "time_ms": 856.2025999999605,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.253389119715121e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5566.7053999995915,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099585652351379,
+        "label": "MANIPULATED",
+        "time_ms": 2907.4619000002713,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_220_219": {
+    "sample_id": "FFPP_C23_FACESWAP_220_219",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/220_219.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 6.00464390175279e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 524.6219000000565,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0004170416395396504,
+        "label": "AUTHENTIC",
+        "time_ms": 5233.192199999394,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100136995315552,
+        "label": "MANIPULATED",
+        "time_ms": 1402.844099999129,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_221_206": {
+    "sample_id": "FFPP_C23_FACESWAP_221_206",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/221_206.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 9.46536975881026e-16,
+        "label": "AUTHENTIC",
+        "time_ms": 928.5635999995066,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5604.9338000002535,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100184082984924,
+        "label": "MANIPULATED",
+        "time_ms": 3065.5704000000696,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_223_586": {
+    "sample_id": "FFPP_C23_FACESWAP_223_586",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/223_586.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 2.776586972528313e-07,
+        "label": "AUTHENTIC",
+        "time_ms": 1502.7258000000074,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.9999969154596329,
+        "label": "MANIPULATED",
+        "time_ms": 6200.0998000003165,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099413394927979,
+        "label": "MANIPULATED",
+        "time_ms": 5577.934099999766,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_226_491": {
+    "sample_id": "FFPP_C23_FACESWAP_226_491",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/226_491.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 746.3105999995605,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.3750023642696799,
+        "label": "AUTHENTIC",
+        "time_ms": 5455.370100000437,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100308060646057,
+        "label": "MANIPULATED",
+        "time_ms": 2791.8660999994245,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_228_289": {
+    "sample_id": "FFPP_C23_FACESWAP_228_289",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/228_289.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 1.2852699212509587e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 500.78020000000834,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.178016605154565e-37,
+        "label": "AUTHENTIC",
+        "time_ms": 5224.281599999813,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099520087242126,
+        "label": "MANIPULATED",
+        "time_ms": 1518.7524000002668,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_229_247": {
+    "sample_id": "FFPP_C23_FACESWAP_229_247",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/229_247.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 7.541369251840999e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 446.7895000007047,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.005277908407151699,
+        "label": "AUTHENTIC",
+        "time_ms": 5231.595899999775,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099643468856812,
+        "label": "MANIPULATED",
+        "time_ms": 1549.5684999996229,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_230_204": {
+    "sample_id": "FFPP_C23_FACESWAP_230_204",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/230_204.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 1.49254307931009e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 861.416100000497,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 1.0,
+        "label": "MANIPULATED",
+        "time_ms": 5606.707399999323,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099965929985046,
+        "label": "MANIPULATED",
+        "time_ms": 2783.4898999999496,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_232_248": {
+    "sample_id": "FFPP_C23_FACESWAP_232_248",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/232_248.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 1.2709700414272596e-11,
+        "label": "AUTHENTIC",
+        "time_ms": 491.9810999999754,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 8.658505830624448e-30,
+        "label": "AUTHENTIC",
+        "time_ms": 5170.308299999306,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099490284919739,
+        "label": "MANIPULATED",
+        "time_ms": 1611.4725999996153,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_FACESWAP_236_237": {
+    "sample_id": "FFPP_C23_FACESWAP_236_237",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/236_237.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "face_swap",
+    "generator_family": "FaceSwap_Graphics",
+    "predictions": {
+      "NPR": {
+        "score": 7.715461302796073e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 451.499299999341,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 3.662643861128991e-43,
+        "label": "AUTHENTIC",
+        "time_ms": 5175.10349999975,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099954605102539,
+        "label": "MANIPULATED",
+        "time_ms": 1425.1647999999477,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_201_203": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_201_203",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/201_203.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 3.519716858467583e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 472.98530000080063,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5236.676200000147,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509982705116272,
+        "label": "MANIPULATED",
+        "time_ms": 1315.7995000001392,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_202_348": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_202_348",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/202_348.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.6375760530205344e-14,
+        "label": "AUTHENTIC",
+        "time_ms": 453.5272000002806,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5162.645200000043,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099528431892395,
+        "label": "MANIPULATED",
+        "time_ms": 1454.660700000204,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_203_201": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_203_201",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/203_201.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 8.070204264139202e-28,
+        "label": "AUTHENTIC",
+        "time_ms": 489.3786000002365,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5196.0619999999835,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099891424179077,
+        "label": "MANIPULATED",
+        "time_ms": 1437.5565999998798,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_204_230": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_204_230",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/204_230.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.5018892105265215e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 576.9397000003664,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.7367517237435095,
+        "label": "MANIPULATED",
+        "time_ms": 5300.302900000133,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099502801895142,
+        "label": "MANIPULATED",
+        "time_ms": 2307.4784000000363,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_206_221": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_206_221",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/206_221.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 4.342463951185094e-19,
+        "label": "AUTHENTIC",
+        "time_ms": 410.21249999994325,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5147.149399999762,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099870562553406,
+        "label": "MANIPULATED",
+        "time_ms": 1190.2196000000913,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_208_215": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_208_215",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/208_215.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.7244127653578258e-13,
+        "label": "AUTHENTIC",
+        "time_ms": 495.8241000003909,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.1553854131104872e-32,
+        "label": "AUTHENTIC",
+        "time_ms": 5296.463600000607,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099794864654541,
+        "label": "MANIPULATED",
+        "time_ms": 1471.5142000004562,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_210_241": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_210_241",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/210_241.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.0538426860633737e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 468.13190000011673,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 2.566306306127979e-10,
+        "label": "AUTHENTIC",
+        "time_ms": 5258.047100000113,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099841356277466,
+        "label": "MANIPULATED",
+        "time_ms": 1415.3274000000238,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_214_255": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_214_255",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/214_255.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 8.74140091884403e-32,
+        "label": "AUTHENTIC",
+        "time_ms": 543.8374000004842,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.12509911076888344,
+        "label": "AUTHENTIC",
+        "time_ms": 5261.014400000022,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509893536567688,
+        "label": "MANIPULATED",
+        "time_ms": 1613.2512000003771,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_215_208": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_215_208",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/215_208.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.257126958299016e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 482.52250000041386,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5284.01600000052,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509989321231842,
+        "label": "MANIPULATED",
+        "time_ms": 1335.1668999994217,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_218_239": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_218_239",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/218_239.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.9792551116964876e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 414.42730000017036,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 5.7475240328908366e-33,
+        "label": "AUTHENTIC",
+        "time_ms": 5263.601000000563,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099735856056213,
+        "label": "MANIPULATED",
+        "time_ms": 1243.6910999995234,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_219_220": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_219_220",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/219_220.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 6.916630111066144e-23,
+        "label": "AUTHENTIC",
+        "time_ms": 867.7452000001722,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 9.033255100631043e-40,
+        "label": "AUTHENTIC",
+        "time_ms": 5550.861200000327,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099585652351379,
+        "label": "MANIPULATED",
+        "time_ms": 2818.7974000002214,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_220_219": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_220_219",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/220_219.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 6.615048133217031e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 455.8884999996735,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5167.352200000096,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100143551826477,
+        "label": "MANIPULATED",
+        "time_ms": 1356.3793000002988,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_221_206": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_221_206",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/221_206.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 9.068305930753012e-20,
+        "label": "AUTHENTIC",
+        "time_ms": 911.0090000003765,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5652.026799999476,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100181102752686,
+        "label": "MANIPULATED",
+        "time_ms": 3010.226700000203,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_223_586": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_223_586",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/223_586.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 0.00048519478088934417,
+        "label": "AUTHENTIC",
+        "time_ms": 1464.4964999997683,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 6150.995699999839,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.509941816329956,
+        "label": "MANIPULATED",
+        "time_ms": 5597.0272000004115,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_226_491": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_226_491",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/226_491.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 755.0078999993275,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.1249999850988388,
+        "label": "AUTHENTIC",
+        "time_ms": 5451.421199999459,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5100310444831848,
+        "label": "MANIPULATED",
+        "time_ms": 2728.257400000075,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_228_289": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_228_289",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/228_289.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 2.2513902485804708e-29,
+        "label": "AUTHENTIC",
+        "time_ms": 500.76739999985875,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5172.143499999947,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099533200263977,
+        "label": "MANIPULATED",
+        "time_ms": 1447.2807000001922,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_229_247": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_229_247",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/229_247.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 2.4654345433843825e-21,
+        "label": "AUTHENTIC",
+        "time_ms": 457.84420000018144,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5290.541999999732,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099647045135498,
+        "label": "MANIPULATED",
+        "time_ms": 1432.039799999984,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_230_204": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_230_204",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/230_204.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.334795631927587e-26,
+        "label": "AUTHENTIC",
+        "time_ms": 900.9540999995806,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.22157783806339149,
+        "label": "AUTHENTIC",
+        "time_ms": 5647.428799999943,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099955797195435,
+        "label": "MANIPULATED",
+        "time_ms": 2828.9458999997805,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_232_248": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_232_248",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/232_248.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 1.844833786919981e-08,
+        "label": "AUTHENTIC",
+        "time_ms": 475.16820000055304,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5495.308699999441,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099490284919739,
+        "label": "MANIPULATED",
+        "time_ms": 1599.9325999991925,
+        "error": null
+      }
+    }
+  },
+  "FFPP_C23_NEURALTEXTURES_236_237": {
+    "sample_id": "FFPP_C23_NEURALTEXTURES_236_237",
+    "file_path": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/236_237.mp4",
+    "ground_truth": "MANIPULATED",
+    "gt_binary": 1,
+    "manipulation_type": "expression_reenactment",
+    "generator_family": "NeuralTextures",
+    "predictions": {
+      "NPR": {
+        "score": 4.727401013393775e-25,
+        "label": "AUTHENTIC",
+        "time_ms": 428.7531999998464,
+        "error": null
+      },
+      "GenD_CLIP_L_14": {
+        "score": 0.0,
+        "label": "AUTHENTIC",
+        "time_ms": 5578.401199999462,
+        "error": null
+      },
+      "FTCN": {
+        "score": 0.5099953413009644,
+        "label": "MANIPULATED",
+        "time_ms": 1525.3325000003315,
+        "error": null
+      }
+    }
+  }
+}

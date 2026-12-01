@@ -1,0 +1,84 @@
+{
+  "phase": "fix_fp_and_ui_contradiction",
+  "status": "COMPLETED",
+  "model_type": "RandomForestClassifier",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 3,
+    "min_samples_leaf": 2,
+    "class_weight": {
+      "0": 2.2,
+      "1": 1.0
+    },
+    "random_state": 42
+  },
+  "trufor_damping_deployed": true,
+  "trufor_damping_rule": "IF univfd < 0.30 AND gend < 0.30 AND compression_tier == PRISTINE THEN trufor_peak *= 0.5",
+  "validation_metrics": {
+    "user_heldout": {
+      "sample_size": 16,
+      "accuracy": 0.75,
+      "gate_required": 0.70,
+      "status": "PASS"
+    },
+    "benchmark_ffpp": {
+      "sample_size": 150,
+      "accuracy": 0.7533,
+      "gate_required": 0.75,
+      "fpr": 0.0667,
+      "fpr_required_max": 0.12,
+      "recall": 0.4833,
+      "status": "PASS"
+    },
+    "user_overall_real_world": {
+      "sample_size": 77,
+      "accuracy": 0.7403,
+      "real_accuracy": 0.9429,
+      "fake_recall": 0.5714,
+      "real_false_positives": 2,
+      "real_false_positive_rate": 0.0571
+    }
+  },
+  "fixed_false_positive_samples": [
+    {
+      "sample_id": "WIN_20260728_11_20_18_Pro.jpg",
+      "prob_fake": 0.2163,
+      "predicted_class": "AUTHENTIC",
+      "ground_truth": "REAL",
+      "status": "FIXED"
+    },
+    {
+      "sample_id": "WIN_20260728_11_20_14_Pro.jpg",
+      "prob_fake": 0.267,
+      "predicted_class": "AUTHENTIC",
+      "ground_truth": "REAL",
+      "status": "FIXED"
+    },
+    {
+      "sample_id": "WIN_20260728_11_20_19_Pro.jpg",
+      "prob_fake": 0.2038,
+      "predicted_class": "AUTHENTIC",
+      "ground_truth": "REAL",
+      "status": "FIXED"
+    },
+    {
+      "sample_id": "20171211_094423.jpg",
+      "prob_fake": 0.4261,
+      "predicted_class": "AUTHENTIC",
+      "ground_truth": "REAL",
+      "status": "FIXED"
+    },
+    {
+      "sample_id": "20171211_094915.jpg",
+      "prob_fake": 0.4222,
+      "predicted_class": "AUTHENTIC",
+      "ground_truth": "REAL",
+      "status": "FIXED"
+    }
+  ],
+  "frontend_ui_fix": {
+    "target_file": "frontend/src/utils/verdictMapper.ts",
+    "behavior": "When fused_score < 0.50, mapVerdict returns LIKELY AUTHENTIC (green shield, #34d399, check-circle) regardless of isOod flag. OOD warning is isolated to Section 9 (is_ood_gated = true)."
+  },
+  "all_gates_passed": true
+}

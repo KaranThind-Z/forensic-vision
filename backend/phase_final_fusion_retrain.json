@@ -1,0 +1,79 @@
+{
+  "phase": "Phase Final: ML Fusion Head Retrain on 5-Feature Space",
+  "status": "COMPLETED",
+  "timestamp": "2026-10-22T20:25:57.397292",
+  "model": "RandomForestClassifier",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 5,
+    "min_samples_leaf": 2,
+    "class_weight": {
+      "0": 1.2,
+      "1": 1.0
+    },
+    "random_state": 42
+  },
+  "feature_space": [
+    "efficientnet_score",
+    "wavelet_high_freq_ratio",
+    "gend_score",
+    "trufor_peak",
+    "compression_tier"
+  ],
+  "dataset": {
+    "source": "combined_227_features_v2.csv",
+    "total_samples": 227,
+    "real_samples": 110,
+    "fake_samples": 117
+  },
+  "training_accuracy": 0.8987,
+  "training_roc_auc": 0.9648,
+  "training_f1": 0.9046,
+  "cross_validation": {
+    "k_folds": 5,
+    "mean_accuracy": 0.6651,
+    "std_accuracy": 0.0554,
+    "mean_roc_auc": 0.7541,
+    "mean_f1": 0.6757
+  },
+  "confusion_matrix": {
+    "true_negative": 95,
+    "false_positive": 15,
+    "false_negative": 8,
+    "true_positive": 109
+  },
+  "feature_importances": {
+    "efficientnet_score": 0.1986,
+    "wavelet_high_freq_ratio": 0.3498,
+    "gend_score": 0.1728,
+    "trufor_peak": 0.2193,
+    "compression_tier": 0.0595
+  },
+  "edge_case_verification": {
+    "real_webcam": {
+      "score": 0.2312,
+      "expected": "AUTHENTIC",
+      "passed": true
+    },
+    "real_studio": {
+      "score": 0.3568,
+      "expected": "AUTHENTIC",
+      "passed": true
+    },
+    "full_frame_ai": {
+      "score": 0.5905,
+      "expected": "MANIPULATED",
+      "passed": true
+    },
+    "facial_deepfake": {
+      "score": 0.8372,
+      "expected": "MANIPULATED",
+      "passed": true
+    }
+  },
+  "model_artifact": "models/forensic/fusion_head_v3.pkl",
+  "active_configuration": {
+    "USE_FINETUNED_HEAD": true,
+    "FUSION_HEAD_PATH": "models/forensic/fusion_head_v3.pkl"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "univfd_ood_threshold_before": 0.15,
+  "univfd_ood_threshold_after": 0.25,
+  "isp_guard_deployed": true,
+  "real_accuracy_before": 0.4286,
+  "real_accuracy_after": 0.7429,
+  "fake_recall_before": 0.7381,
+  "fake_recall_after": 0.2143,
+  "overall_accuracy_before": 0.5974,
+  "overall_accuracy_after": 0.4545,
+  "ood_real_before": 6,
+  "ood_real_after": 0,
+  "shipped": false
+}

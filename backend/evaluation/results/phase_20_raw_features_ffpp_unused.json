@@ -1,0 +1,4450 @@
+{
+  "FFPP_C23_UNUSED_ORIG_031": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_031",
+    "actor_id": "031",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4947
+  },
+  "FFPP_C23_UNUSED_ORIG_033": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_033",
+    "actor_id": "033",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4124
+  },
+  "FFPP_C23_UNUSED_ORIG_041": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_041",
+    "actor_id": "041",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2693
+  },
+  "FFPP_C23_UNUSED_ORIG_042": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_042",
+    "actor_id": "042",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4348
+  },
+  "FFPP_C23_UNUSED_ORIG_044": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_044",
+    "actor_id": "044",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4561
+  },
+  "FFPP_C23_UNUSED_ORIG_045": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_045",
+    "actor_id": "045",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 1e-06,
+    "raw_trufor": 0.5503
+  },
+  "FFPP_C23_UNUSED_ORIG_051": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_051",
+    "actor_id": "051",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5306
+  },
+  "FFPP_C23_UNUSED_ORIG_052": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_052",
+    "actor_id": "052",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5581
+  },
+  "FFPP_C23_UNUSED_ORIG_053": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_053",
+    "actor_id": "053",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3791
+  },
+  "FFPP_C23_UNUSED_ORIG_054": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_054",
+    "actor_id": "054",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3307
+  },
+  "FFPP_C23_UNUSED_ORIG_060": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_060",
+    "actor_id": "060",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2747
+  },
+  "FFPP_C23_UNUSED_ORIG_063": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_063",
+    "actor_id": "063",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5298
+  },
+  "FFPP_C23_UNUSED_ORIG_065": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_065",
+    "actor_id": "065",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5353
+  },
+  "FFPP_C23_UNUSED_ORIG_069": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_069",
+    "actor_id": "069",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5674
+  },
+  "FFPP_C23_UNUSED_ORIG_071": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_071",
+    "actor_id": "071",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5248
+  },
+  "FFPP_C23_UNUSED_ORIG_075": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_075",
+    "actor_id": "075",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3874
+  },
+  "FFPP_C23_UNUSED_ORIG_076": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_076",
+    "actor_id": "076",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3982
+  },
+  "FFPP_C23_UNUSED_ORIG_079": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_079",
+    "actor_id": "079",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5449
+  },
+  "FFPP_C23_UNUSED_ORIG_082": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_082",
+    "actor_id": "082",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1873
+  },
+  "FFPP_C23_UNUSED_ORIG_084": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_084",
+    "actor_id": "084",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.124998,
+    "raw_trufor": 0.5059
+  },
+  "FFPP_C23_UNUSED_ORIG_088": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_088",
+    "actor_id": "088",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5344
+  },
+  "FFPP_C23_UNUSED_ORIG_089": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_089",
+    "actor_id": "089",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3449
+  },
+  "FFPP_C23_UNUSED_ORIG_091": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_091",
+    "actor_id": "091",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.244
+  },
+  "FFPP_C23_UNUSED_ORIG_092": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_092",
+    "actor_id": "092",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5297
+  },
+  "FFPP_C23_UNUSED_ORIG_093": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_093",
+    "actor_id": "093",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5962
+  },
+  "FFPP_C23_UNUSED_ORIG_094": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_094",
+    "actor_id": "094",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.559
+  },
+  "FFPP_C23_UNUSED_ORIG_095": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_095",
+    "actor_id": "095",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1989
+  },
+  "FFPP_C23_UNUSED_ORIG_097": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_097",
+    "actor_id": "097",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1264
+  },
+  "FFPP_C23_UNUSED_ORIG_098": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_098",
+    "actor_id": "098",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2692
+  },
+  "FFPP_C23_UNUSED_ORIG_103": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_103",
+    "actor_id": "103",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.546
+  },
+  "FFPP_C23_UNUSED_ORIG_104": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_104",
+    "actor_id": "104",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.543
+  },
+  "FFPP_C23_UNUSED_ORIG_105": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_105",
+    "actor_id": "105",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6127
+  },
+  "FFPP_C23_UNUSED_ORIG_108": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_108",
+    "actor_id": "108",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5764
+  },
+  "FFPP_C23_UNUSED_ORIG_111": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_111",
+    "actor_id": "111",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3769
+  },
+  "FFPP_C23_UNUSED_ORIG_113": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_113",
+    "actor_id": "113",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4064
+  },
+  "FFPP_C23_UNUSED_ORIG_115": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_115",
+    "actor_id": "115",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5581
+  },
+  "FFPP_C23_UNUSED_ORIG_116": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_116",
+    "actor_id": "116",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2897
+  },
+  "FFPP_C23_UNUSED_ORIG_121": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_121",
+    "actor_id": "121",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6246
+  },
+  "FFPP_C23_UNUSED_ORIG_126": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_126",
+    "actor_id": "126",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3294
+  },
+  "FFPP_C23_UNUSED_ORIG_128": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_128",
+    "actor_id": "128",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1067
+  },
+  "FFPP_C23_UNUSED_ORIG_137": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_137",
+    "actor_id": "137",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5052
+  },
+  "FFPP_C23_UNUSED_ORIG_138": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_138",
+    "actor_id": "138",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5311
+  },
+  "FFPP_C23_UNUSED_ORIG_141": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_141",
+    "actor_id": "141",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3093
+  },
+  "FFPP_C23_UNUSED_ORIG_142": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_142",
+    "actor_id": "142",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5455
+  },
+  "FFPP_C23_UNUSED_ORIG_154": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_154",
+    "actor_id": "154",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5651
+  },
+  "FFPP_C23_UNUSED_ORIG_158": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_158",
+    "actor_id": "158",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6126
+  },
+  "FFPP_C23_UNUSED_ORIG_161": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_161",
+    "actor_id": "161",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2624
+  },
+  "FFPP_C23_UNUSED_ORIG_163": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_163",
+    "actor_id": "163",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5301
+  },
+  "FFPP_C23_UNUSED_ORIG_165": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_165",
+    "actor_id": "165",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5214
+  },
+  "FFPP_C23_UNUSED_ORIG_180": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_180",
+    "actor_id": "180",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2061
+  },
+  "FFPP_C23_UNUSED_ORIG_195": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_195",
+    "actor_id": "195",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5477
+  },
+  "FFPP_C23_UNUSED_ORIG_300": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_300",
+    "actor_id": "300",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5288
+  },
+  "FFPP_C23_UNUSED_ORIG_303": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_303",
+    "actor_id": "303",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5223
+  },
+  "FFPP_C23_UNUSED_ORIG_304": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_304",
+    "actor_id": "304",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3361
+  },
+  "FFPP_C23_UNUSED_ORIG_307": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_307",
+    "actor_id": "307",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3009
+  },
+  "FFPP_C23_UNUSED_ORIG_309": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_309",
+    "actor_id": "309",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.291
+  },
+  "FFPP_C23_UNUSED_ORIG_311": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_311",
+    "actor_id": "311",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.000843,
+    "raw_trufor": 0.585
+  },
+  "FFPP_C23_UNUSED_ORIG_318": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_318",
+    "actor_id": "318",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5126
+  },
+  "FFPP_C23_UNUSED_ORIG_319": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_319",
+    "actor_id": "319",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3299
+  },
+  "FFPP_C23_UNUSED_ORIG_332": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_332",
+    "actor_id": "332",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4947
+  },
+  "FFPP_C23_UNUSED_ORIG_333": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_333",
+    "actor_id": "333",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.192
+  },
+  "FFPP_C23_UNUSED_ORIG_334": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_334",
+    "actor_id": "334",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.591
+  },
+  "FFPP_C23_UNUSED_ORIG_336": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_336",
+    "actor_id": "336",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4689
+  },
+  "FFPP_C23_UNUSED_ORIG_337": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_337",
+    "actor_id": "337",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3359
+  },
+  "FFPP_C23_UNUSED_ORIG_338": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_338",
+    "actor_id": "338",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5295
+  },
+  "FFPP_C23_UNUSED_ORIG_339": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_339",
+    "actor_id": "339",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5788
+  },
+  "FFPP_C23_UNUSED_ORIG_342": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_342",
+    "actor_id": "342",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5648
+  },
+  "FFPP_C23_UNUSED_ORIG_352": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_352",
+    "actor_id": "352",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3131
+  },
+  "FFPP_C23_UNUSED_ORIG_357": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_357",
+    "actor_id": "357",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5288
+  },
+  "FFPP_C23_UNUSED_ORIG_360": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_360",
+    "actor_id": "360",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4881
+  },
+  "FFPP_C23_UNUSED_ORIG_365": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_365",
+    "actor_id": "365",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5613
+  },
+  "FFPP_C23_UNUSED_ORIG_376": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_376",
+    "actor_id": "376",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5388
+  },
+  "FFPP_C23_UNUSED_ORIG_377": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_377",
+    "actor_id": "377",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2599
+  },
+  "FFPP_C23_UNUSED_ORIG_379": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_379",
+    "actor_id": "379",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.357
+  },
+  "FFPP_C23_UNUSED_ORIG_381": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_381",
+    "actor_id": "381",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3873
+  },
+  "FFPP_C23_UNUSED_ORIG_386": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_386",
+    "actor_id": "386",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5479
+  },
+  "FFPP_C23_UNUSED_ORIG_387": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_387",
+    "actor_id": "387",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.009239,
+    "raw_trufor": 0.5818
+  },
+  "FFPP_C23_UNUSED_ORIG_390": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_390",
+    "actor_id": "390",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3673
+  },
+  "FFPP_C23_UNUSED_ORIG_392": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_392",
+    "actor_id": "392",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 2e-05,
+    "raw_trufor": 0.3055
+  },
+  "FFPP_C23_UNUSED_ORIG_398": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_398",
+    "actor_id": "398",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.668
+  },
+  "FFPP_C23_UNUSED_ORIG_400": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_400",
+    "actor_id": "400",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5387
+  },
+  "FFPP_C23_UNUSED_ORIG_403": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_403",
+    "actor_id": "403",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 6.2e-05,
+    "raw_trufor": 0.4369
+  },
+  "FFPP_C23_UNUSED_ORIG_415": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_415",
+    "actor_id": "415",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5315
+  },
+  "FFPP_C23_UNUSED_ORIG_416": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_416",
+    "actor_id": "416",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3507
+  },
+  "FFPP_C23_UNUSED_ORIG_418": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_418",
+    "actor_id": "418",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.249995,
+    "raw_trufor": 0.5137
+  },
+  "FFPP_C23_UNUSED_ORIG_421": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_421",
+    "actor_id": "421",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5677
+  },
+  "FFPP_C23_UNUSED_ORIG_423": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_423",
+    "actor_id": "423",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5842
+  },
+  "FFPP_C23_UNUSED_ORIG_431": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_431",
+    "actor_id": "431",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.364
+  },
+  "FFPP_C23_UNUSED_ORIG_432": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_432",
+    "actor_id": "432",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5772
+  },
+  "FFPP_C23_UNUSED_ORIG_433": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_433",
+    "actor_id": "433",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5372
+  },
+  "FFPP_C23_UNUSED_ORIG_434": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_434",
+    "actor_id": "434",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5493
+  },
+  "FFPP_C23_UNUSED_ORIG_436": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_436",
+    "actor_id": "436",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5238
+  },
+  "FFPP_C23_UNUSED_ORIG_437": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_437",
+    "actor_id": "437",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5389
+  },
+  "FFPP_C23_UNUSED_ORIG_438": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_438",
+    "actor_id": "438",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3393
+  },
+  "FFPP_C23_UNUSED_ORIG_442": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_442",
+    "actor_id": "442",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5475
+  },
+  "FFPP_C23_UNUSED_ORIG_446": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_446",
+    "actor_id": "446",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4178
+  },
+  "FFPP_C23_UNUSED_ORIG_447": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_447",
+    "actor_id": "447",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3766
+  },
+  "FFPP_C23_UNUSED_ORIG_450": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_450",
+    "actor_id": "450",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6136
+  },
+  "FFPP_C23_UNUSED_ORIG_452": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_452",
+    "actor_id": "452",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2958
+  },
+  "FFPP_C23_UNUSED_ORIG_457": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_457",
+    "actor_id": "457",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3271
+  },
+  "FFPP_C23_UNUSED_ORIG_468": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_468",
+    "actor_id": "468",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.247
+  },
+  "FFPP_C23_UNUSED_ORIG_470": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_470",
+    "actor_id": "470",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5523
+  },
+  "FFPP_C23_UNUSED_ORIG_472": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_472",
+    "actor_id": "472",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 4e-06,
+    "raw_trufor": 0.5873
+  },
+  "FFPP_C23_UNUSED_ORIG_476": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_476",
+    "actor_id": "476",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3618
+  },
+  "FFPP_C23_UNUSED_ORIG_477": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_477",
+    "actor_id": "477",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4139
+  },
+  "FFPP_C23_UNUSED_ORIG_484": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_484",
+    "actor_id": "484",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3313
+  },
+  "FFPP_C23_UNUSED_ORIG_487": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_487",
+    "actor_id": "487",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.000316,
+    "raw_trufor": 0.4999
+  },
+  "FFPP_C23_UNUSED_ORIG_497": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_497",
+    "actor_id": "497",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5485
+  },
+  "FFPP_C23_UNUSED_ORIG_498": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_498",
+    "actor_id": "498",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5356
+  },
+  "FFPP_C23_UNUSED_ORIG_503": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_503",
+    "actor_id": "503",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5396
+  },
+  "FFPP_C23_UNUSED_ORIG_507": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_507",
+    "actor_id": "507",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.999735,
+    "raw_trufor": 0.6848
+  },
+  "FFPP_C23_UNUSED_ORIG_509": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_509",
+    "actor_id": "509",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5383
+  },
+  "FFPP_C23_UNUSED_ORIG_511": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_511",
+    "actor_id": "511",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5908
+  },
+  "FFPP_C23_UNUSED_ORIG_515": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_515",
+    "actor_id": "515",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.413
+  },
+  "FFPP_C23_UNUSED_ORIG_516": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_516",
+    "actor_id": "516",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5679
+  },
+  "FFPP_C23_UNUSED_ORIG_517": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_517",
+    "actor_id": "517",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2849
+  },
+  "FFPP_C23_UNUSED_ORIG_519": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_519",
+    "actor_id": "519",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.283
+  },
+  "FFPP_C23_UNUSED_ORIG_521": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_521",
+    "actor_id": "521",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5433
+  },
+  "FFPP_C23_UNUSED_ORIG_522": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_522",
+    "actor_id": "522",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4001
+  },
+  "FFPP_C23_UNUSED_ORIG_524": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_524",
+    "actor_id": "524",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5352
+  },
+  "FFPP_C23_UNUSED_ORIG_525": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_525",
+    "actor_id": "525",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.291
+  },
+  "FFPP_C23_UNUSED_ORIG_526": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_526",
+    "actor_id": "526",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6761
+  },
+  "FFPP_C23_UNUSED_ORIG_533": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_533",
+    "actor_id": "533",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5547
+  },
+  "FFPP_C23_UNUSED_ORIG_550": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_550",
+    "actor_id": "550",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2493
+  },
+  "FFPP_C23_UNUSED_ORIG_551": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_551",
+    "actor_id": "551",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3086
+  },
+  "FFPP_C23_UNUSED_ORIG_555": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_555",
+    "actor_id": "555",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4986
+  },
+  "FFPP_C23_UNUSED_ORIG_556": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_556",
+    "actor_id": "556",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4751
+  },
+  "FFPP_C23_UNUSED_ORIG_561": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_561",
+    "actor_id": "561",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5129
+  },
+  "FFPP_C23_UNUSED_ORIG_564": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_564",
+    "actor_id": "564",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.438
+  },
+  "FFPP_C23_UNUSED_ORIG_567": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_567",
+    "actor_id": "567",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2837
+  },
+  "FFPP_C23_UNUSED_ORIG_573": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_573",
+    "actor_id": "573",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.000179,
+    "raw_trufor": 0.5545
+  },
+  "FFPP_C23_UNUSED_ORIG_577": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_577",
+    "actor_id": "577",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.042686,
+    "raw_trufor": 0.5426
+  },
+  "FFPP_C23_UNUSED_ORIG_580": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_580",
+    "actor_id": "580",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3215
+  },
+  "FFPP_C23_UNUSED_ORIG_581": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_581",
+    "actor_id": "581",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4354
+  },
+  "FFPP_C23_UNUSED_ORIG_584": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_584",
+    "actor_id": "584",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5236
+  },
+  "FFPP_C23_UNUSED_ORIG_585": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_585",
+    "actor_id": "585",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5653
+  },
+  "FFPP_C23_UNUSED_ORIG_588": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_588",
+    "actor_id": "588",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5322
+  },
+  "FFPP_C23_UNUSED_ORIG_593": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_593",
+    "actor_id": "593",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6076
+  },
+  "FFPP_C23_UNUSED_ORIG_599": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_599",
+    "actor_id": "599",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5345
+  },
+  "FFPP_C23_UNUSED_ORIG_601": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_601",
+    "actor_id": "601",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.276
+  },
+  "FFPP_C23_UNUSED_ORIG_606": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_606",
+    "actor_id": "606",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5615
+  },
+  "FFPP_C23_UNUSED_ORIG_608": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_608",
+    "actor_id": "608",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.24
+  },
+  "FFPP_C23_UNUSED_ORIG_610": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_610",
+    "actor_id": "610",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.053096,
+    "raw_trufor": 0.4151
+  },
+  "FFPP_C23_UNUSED_ORIG_612": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_612",
+    "actor_id": "612",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5198
+  },
+  "FFPP_C23_UNUSED_ORIG_614": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_614",
+    "actor_id": "614",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5515
+  },
+  "FFPP_C23_UNUSED_ORIG_616": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_616",
+    "actor_id": "616",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.265
+  },
+  "FFPP_C23_UNUSED_ORIG_619": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_619",
+    "actor_id": "619",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5219
+  },
+  "FFPP_C23_UNUSED_ORIG_620": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_620",
+    "actor_id": "620",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6017
+  },
+  "FFPP_C23_UNUSED_ORIG_631": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_631",
+    "actor_id": "631",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2842
+  },
+  "FFPP_C23_UNUSED_ORIG_634": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_634",
+    "actor_id": "634",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3646
+  },
+  "FFPP_C23_UNUSED_ORIG_639": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_639",
+    "actor_id": "639",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 2e-06,
+    "raw_trufor": 0.3444
+  },
+  "FFPP_C23_UNUSED_ORIG_641": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_641",
+    "actor_id": "641",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5529
+  },
+  "FFPP_C23_UNUSED_ORIG_644": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_644",
+    "actor_id": "644",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4139
+  },
+  "FFPP_C23_UNUSED_ORIG_645": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_645",
+    "actor_id": "645",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4439
+  },
+  "FFPP_C23_UNUSED_ORIG_651": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_651",
+    "actor_id": "651",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.483
+  },
+  "FFPP_C23_UNUSED_ORIG_653": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_653",
+    "actor_id": "653",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2476
+  },
+  "FFPP_C23_UNUSED_ORIG_657": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_657",
+    "actor_id": "657",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4992
+  },
+  "FFPP_C23_UNUSED_ORIG_659": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_659",
+    "actor_id": "659",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4313
+  },
+  "FFPP_C23_UNUSED_ORIG_660": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_660",
+    "actor_id": "660",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5084
+  },
+  "FFPP_C23_UNUSED_ORIG_661": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_661",
+    "actor_id": "661",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3263
+  },
+  "FFPP_C23_UNUSED_ORIG_662": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_662",
+    "actor_id": "662",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3361
+  },
+  "FFPP_C23_UNUSED_ORIG_664": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_664",
+    "actor_id": "664",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5965
+  },
+  "FFPP_C23_UNUSED_ORIG_667": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_667",
+    "actor_id": "667",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4558
+  },
+  "FFPP_C23_UNUSED_ORIG_668": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_668",
+    "actor_id": "668",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3008
+  },
+  "FFPP_C23_UNUSED_ORIG_670": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_670",
+    "actor_id": "670",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2469
+  },
+  "FFPP_C23_UNUSED_ORIG_673": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_673",
+    "actor_id": "673",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3747
+  },
+  "FFPP_C23_UNUSED_ORIG_675": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_675",
+    "actor_id": "675",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3663
+  },
+  "FFPP_C23_UNUSED_ORIG_686": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_686",
+    "actor_id": "686",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5292
+  },
+  "FFPP_C23_UNUSED_ORIG_688": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_688",
+    "actor_id": "688",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4172
+  },
+  "FFPP_C23_UNUSED_ORIG_692": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_692",
+    "actor_id": "692",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4167
+  },
+  "FFPP_C23_UNUSED_ORIG_694": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_694",
+    "actor_id": "694",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4963
+  },
+  "FFPP_C23_UNUSED_ORIG_696": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_696",
+    "actor_id": "696",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5845
+  },
+  "FFPP_C23_UNUSED_ORIG_697": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_697",
+    "actor_id": "697",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 9e-05,
+    "raw_trufor": 0.5738
+  },
+  "FFPP_C23_UNUSED_ORIG_700": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_700",
+    "actor_id": "700",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5164
+  },
+  "FFPP_C23_UNUSED_ORIG_702": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_702",
+    "actor_id": "702",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3885
+  },
+  "FFPP_C23_UNUSED_ORIG_705": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_705",
+    "actor_id": "705",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.532
+  },
+  "FFPP_C23_UNUSED_ORIG_707": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_707",
+    "actor_id": "707",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5554
+  },
+  "FFPP_C23_UNUSED_ORIG_709": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_709",
+    "actor_id": "709",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2699
+  },
+  "FFPP_C23_UNUSED_ORIG_710": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_710",
+    "actor_id": "710",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2493
+  },
+  "FFPP_C23_UNUSED_ORIG_712": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_712",
+    "actor_id": "712",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5297
+  },
+  "FFPP_C23_UNUSED_ORIG_716": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_716",
+    "actor_id": "716",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2082
+  },
+  "FFPP_C23_UNUSED_ORIG_718": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_718",
+    "actor_id": "718",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3915
+  },
+  "FFPP_C23_UNUSED_ORIG_724": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_724",
+    "actor_id": "724",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.502912,
+    "raw_trufor": 0.4452
+  },
+  "FFPP_C23_UNUSED_ORIG_725": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_725",
+    "actor_id": "725",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.250198,
+    "raw_trufor": 0.3787
+  },
+  "FFPP_C23_UNUSED_ORIG_727": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_727",
+    "actor_id": "727",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3275
+  },
+  "FFPP_C23_UNUSED_ORIG_728": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_728",
+    "actor_id": "728",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3337
+  },
+  "FFPP_C23_UNUSED_ORIG_729": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_729",
+    "actor_id": "729",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3136
+  },
+  "FFPP_C23_UNUSED_ORIG_730": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_730",
+    "actor_id": "730",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5648
+  },
+  "FFPP_C23_UNUSED_ORIG_735": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_735",
+    "actor_id": "735",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5419
+  },
+  "FFPP_C23_UNUSED_ORIG_738": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_738",
+    "actor_id": "738",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2949
+  },
+  "FFPP_C23_UNUSED_ORIG_739": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_739",
+    "actor_id": "739",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.629
+  },
+  "FFPP_C23_UNUSED_ORIG_743": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_743",
+    "actor_id": "743",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4295
+  },
+  "FFPP_C23_UNUSED_ORIG_749": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_749",
+    "actor_id": "749",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3084
+  },
+  "FFPP_C23_UNUSED_ORIG_750": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_750",
+    "actor_id": "750",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4876
+  },
+  "FFPP_C23_UNUSED_ORIG_756": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_756",
+    "actor_id": "756",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1815
+  },
+  "FFPP_C23_UNUSED_ORIG_757": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_757",
+    "actor_id": "757",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5833
+  },
+  "FFPP_C23_UNUSED_ORIG_762": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_762",
+    "actor_id": "762",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5032
+  },
+  "FFPP_C23_UNUSED_ORIG_764": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_764",
+    "actor_id": "764",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4847
+  },
+  "FFPP_C23_UNUSED_ORIG_765": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_765",
+    "actor_id": "765",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4061
+  },
+  "FFPP_C23_UNUSED_ORIG_767": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_767",
+    "actor_id": "767",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5758
+  },
+  "FFPP_C23_UNUSED_ORIG_774": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_774",
+    "actor_id": "774",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3004
+  },
+  "FFPP_C23_UNUSED_ORIG_779": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_779",
+    "actor_id": "779",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5565
+  },
+  "FFPP_C23_UNUSED_ORIG_781": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_781",
+    "actor_id": "781",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3002
+  },
+  "FFPP_C23_UNUSED_ORIG_786": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_786",
+    "actor_id": "786",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5122
+  },
+  "FFPP_C23_UNUSED_ORIG_788": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_788",
+    "actor_id": "788",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3619
+  },
+  "FFPP_C23_UNUSED_ORIG_794": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_794",
+    "actor_id": "794",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5209
+  },
+  "FFPP_C23_UNUSED_ORIG_795": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_795",
+    "actor_id": "795",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5326
+  },
+  "FFPP_C23_UNUSED_ORIG_801": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_801",
+    "actor_id": "801",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3406
+  },
+  "FFPP_C23_UNUSED_ORIG_804": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_804",
+    "actor_id": "804",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2322
+  },
+  "FFPP_C23_UNUSED_ORIG_806": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_806",
+    "actor_id": "806",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5317
+  },
+  "FFPP_C23_UNUSED_ORIG_812": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_812",
+    "actor_id": "812",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5399
+  },
+  "FFPP_C23_UNUSED_ORIG_813": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_813",
+    "actor_id": "813",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4341
+  },
+  "FFPP_C23_UNUSED_ORIG_815": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_815",
+    "actor_id": "815",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5961
+  },
+  "FFPP_C23_UNUSED_ORIG_819": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_819",
+    "actor_id": "819",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5432
+  },
+  "FFPP_C23_UNUSED_ORIG_821": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_821",
+    "actor_id": "821",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 5.7e-05,
+    "raw_trufor": 0.5492
+  },
+  "FFPP_C23_UNUSED_ORIG_823": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_823",
+    "actor_id": "823",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2832
+  },
+  "FFPP_C23_UNUSED_ORIG_826": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_826",
+    "actor_id": "826",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4539
+  },
+  "FFPP_C23_UNUSED_ORIG_832": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_832",
+    "actor_id": "832",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6151
+  },
+  "FFPP_C23_UNUSED_ORIG_833": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_833",
+    "actor_id": "833",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4251
+  },
+  "FFPP_C23_UNUSED_ORIG_834": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_834",
+    "actor_id": "834",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3395
+  },
+  "FFPP_C23_UNUSED_ORIG_835": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_835",
+    "actor_id": "835",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5587
+  },
+  "FFPP_C23_UNUSED_ORIG_841": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_841",
+    "actor_id": "841",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1888
+  },
+  "FFPP_C23_UNUSED_ORIG_845": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_845",
+    "actor_id": "845",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.000641,
+    "raw_trufor": 0.4002
+  },
+  "FFPP_C23_UNUSED_ORIG_846": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_846",
+    "actor_id": "846",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3312
+  },
+  "FFPP_C23_UNUSED_ORIG_850": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_850",
+    "actor_id": "850",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.125123,
+    "raw_trufor": 0.095
+  },
+  "FFPP_C23_UNUSED_ORIG_852": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_852",
+    "actor_id": "852",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.45
+  },
+  "FFPP_C23_UNUSED_ORIG_855": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_855",
+    "actor_id": "855",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5228
+  },
+  "FFPP_C23_UNUSED_ORIG_857": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_857",
+    "actor_id": "857",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2484
+  },
+  "FFPP_C23_UNUSED_ORIG_865": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_865",
+    "actor_id": "865",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 1.2e-05,
+    "raw_trufor": 0.4404
+  },
+  "FFPP_C23_UNUSED_ORIG_867": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_867",
+    "actor_id": "867",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3676
+  },
+  "FFPP_C23_UNUSED_ORIG_875": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_875",
+    "actor_id": "875",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5407
+  },
+  "FFPP_C23_UNUSED_ORIG_877": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_877",
+    "actor_id": "877",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5217
+  },
+  "FFPP_C23_UNUSED_ORIG_882": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_882",
+    "actor_id": "882",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5257
+  },
+  "FFPP_C23_UNUSED_ORIG_884": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_884",
+    "actor_id": "884",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5608
+  },
+  "FFPP_C23_UNUSED_ORIG_886": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_886",
+    "actor_id": "886",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2308
+  },
+  "FFPP_C23_UNUSED_ORIG_888": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_888",
+    "actor_id": "888",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3919
+  },
+  "FFPP_C23_UNUSED_ORIG_889": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_889",
+    "actor_id": "889",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6912
+  },
+  "FFPP_C23_UNUSED_ORIG_896": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_896",
+    "actor_id": "896",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5395
+  },
+  "FFPP_C23_UNUSED_ORIG_897": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_897",
+    "actor_id": "897",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2444
+  },
+  "FFPP_C23_UNUSED_ORIG_900": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_900",
+    "actor_id": "900",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3979
+  },
+  "FFPP_C23_UNUSED_ORIG_901": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_901",
+    "actor_id": "901",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.471
+  },
+  "FFPP_C23_UNUSED_ORIG_902": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_902",
+    "actor_id": "902",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5402
+  },
+  "FFPP_C23_UNUSED_ORIG_907": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_907",
+    "actor_id": "907",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 2.6e-05,
+    "raw_trufor": 0.3854
+  },
+  "FFPP_C23_UNUSED_ORIG_909": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_909",
+    "actor_id": "909",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2924
+  },
+  "FFPP_C23_UNUSED_ORIG_912": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_912",
+    "actor_id": "912",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5798
+  },
+  "FFPP_C23_UNUSED_ORIG_926": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_926",
+    "actor_id": "926",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.378
+  },
+  "FFPP_C23_UNUSED_ORIG_927": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_927",
+    "actor_id": "927",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3278
+  },
+  "FFPP_C23_UNUSED_ORIG_929": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_929",
+    "actor_id": "929",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2746
+  },
+  "FFPP_C23_UNUSED_ORIG_937": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_937",
+    "actor_id": "937",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5611
+  },
+  "FFPP_C23_UNUSED_ORIG_938": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_938",
+    "actor_id": "938",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4403
+  },
+  "FFPP_C23_UNUSED_ORIG_939": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_939",
+    "actor_id": "939",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5317
+  },
+  "FFPP_C23_UNUSED_ORIG_942": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_942",
+    "actor_id": "942",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5354
+  },
+  "FFPP_C23_UNUSED_ORIG_943": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_943",
+    "actor_id": "943",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5334
+  },
+  "FFPP_C23_UNUSED_ORIG_945": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_945",
+    "actor_id": "945",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4967
+  },
+  "FFPP_C23_UNUSED_ORIG_947": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_947",
+    "actor_id": "947",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3898
+  },
+  "FFPP_C23_UNUSED_ORIG_951": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_951",
+    "actor_id": "951",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.359
+  },
+  "FFPP_C23_UNUSED_ORIG_952": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_952",
+    "actor_id": "952",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3828
+  },
+  "FFPP_C23_UNUSED_ORIG_954": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_954",
+    "actor_id": "954",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5728
+  },
+  "FFPP_C23_UNUSED_ORIG_960": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_960",
+    "actor_id": "960",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5375
+  },
+  "FFPP_C23_UNUSED_ORIG_961": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_961",
+    "actor_id": "961",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5514
+  },
+  "FFPP_C23_UNUSED_ORIG_962": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_962",
+    "actor_id": "962",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2815
+  },
+  "FFPP_C23_UNUSED_ORIG_967": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_967",
+    "actor_id": "967",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5625
+  },
+  "FFPP_C23_UNUSED_ORIG_968": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_968",
+    "actor_id": "968",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2951
+  },
+  "FFPP_C23_UNUSED_ORIG_969": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_969",
+    "actor_id": "969",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2698
+  },
+  "FFPP_C23_UNUSED_ORIG_971": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_971",
+    "actor_id": "971",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5398
+  },
+  "FFPP_C23_UNUSED_ORIG_972": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_972",
+    "actor_id": "972",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6025
+  },
+  "FFPP_C23_UNUSED_ORIG_975": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_975",
+    "actor_id": "975",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3178
+  },
+  "FFPP_C23_UNUSED_ORIG_976": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_976",
+    "actor_id": "976",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6106
+  },
+  "FFPP_C23_UNUSED_ORIG_977": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_977",
+    "actor_id": "977",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4215
+  },
+  "FFPP_C23_UNUSED_ORIG_978": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_978",
+    "actor_id": "978",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5694
+  },
+  "FFPP_C23_UNUSED_ORIG_979": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_979",
+    "actor_id": "979",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5621
+  },
+  "FFPP_C23_UNUSED_ORIG_981": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_981",
+    "actor_id": "981",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.531
+  },
+  "FFPP_C23_UNUSED_ORIG_983": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_983",
+    "actor_id": "983",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.558
+  },
+  "FFPP_C23_UNUSED_ORIG_984": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_984",
+    "actor_id": "984",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5077
+  },
+  "FFPP_C23_UNUSED_ORIG_985": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_985",
+    "actor_id": "985",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3863
+  },
+  "FFPP_C23_UNUSED_ORIG_987": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_987",
+    "actor_id": "987",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6209
+  },
+  "FFPP_C23_UNUSED_ORIG_998": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_998",
+    "actor_id": "998",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4077
+  },
+  "FFPP_C23_UNUSED_ORIG_999": {
+    "sample_id": "FFPP_C23_UNUSED_ORIG_999",
+    "actor_id": "999",
+    "label": 0,
+    "is_authentic": 1,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3413
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_031_163": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_031_163",
+    "actor_id": "031",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5228
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_033_097": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_033_097",
+    "actor_id": "033",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3672
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_041_063": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_041_063",
+    "actor_id": "041",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3042
+  },
+  "FFPP_C23_UNUSED_FACESWAP_042_084": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_042_084",
+    "actor_id": "042",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5134
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_044_945": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_044_945",
+    "actor_id": "044",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.458
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_045_889": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_045_889",
+    "actor_id": "045",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.505
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_051_332": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_051_332",
+    "actor_id": "051",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5276
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_052_108": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_052_108",
+    "actor_id": "052",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.285184,
+    "raw_trufor": 0.5351
+  },
+  "FFPP_C23_UNUSED_FACESWAP_053_095": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_053_095",
+    "actor_id": "053",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2983
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_054_071": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_054_071",
+    "actor_id": "054",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3187
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_060_088": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_060_088",
+    "actor_id": "060",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2975
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_063_041": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_063_041",
+    "actor_id": "063",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.205268,
+    "raw_trufor": 0.5336
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_065_089": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_065_089",
+    "actor_id": "065",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.215312,
+    "raw_trufor": 0.532
+  },
+  "FFPP_C23_UNUSED_FACESWAP_069_961": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_069_961",
+    "actor_id": "069",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2265
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_071_054": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_071_054",
+    "actor_id": "071",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3391
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_075_977": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_075_977",
+    "actor_id": "075",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3672
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_076_079": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_076_079",
+    "actor_id": "076",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.541
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_079_076": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_079_076",
+    "actor_id": "079",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.623002,
+    "raw_trufor": 0.5219
+  },
+  "FFPP_C23_UNUSED_FACESWAP_082_103": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_082_103",
+    "actor_id": "082",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.25,
+    "raw_trufor": 0.1989
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_084_042": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_084_042",
+    "actor_id": "084",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.24962,
+    "raw_trufor": 0.49
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_088_060": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_088_060",
+    "actor_id": "088",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.123215,
+    "raw_trufor": 0.5291
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_089_065": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_089_065",
+    "actor_id": "089",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1e-06,
+    "raw_trufor": 0.53
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_091_116": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_091_116",
+    "actor_id": "091",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2486
+  },
+  "FFPP_C23_UNUSED_FACESWAP_092_098": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_092_098",
+    "actor_id": "092",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2519
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_093_121": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_093_121",
+    "actor_id": "093",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.624492,
+    "raw_trufor": 0.5956
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_094_111": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_094_111",
+    "actor_id": "094",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.996817,
+    "raw_trufor": 0.5598
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_095_053": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_095_053",
+    "actor_id": "095",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2671
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_097_033": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_097_033",
+    "actor_id": "097",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1267
+  },
+  "FFPP_C23_UNUSED_FACESWAP_098_092": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_098_092",
+    "actor_id": "098",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3791
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_103_082": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_103_082",
+    "actor_id": "103",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5273
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_104_126": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_104_126",
+    "actor_id": "104",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5159
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_105_180": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_105_180",
+    "actor_id": "105",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5692
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_108_052": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_108_052",
+    "actor_id": "108",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.124997,
+    "raw_trufor": 0.59
+  },
+  "FFPP_C23_UNUSED_FACESWAP_111_094": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_111_094",
+    "actor_id": "111",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.714832,
+    "raw_trufor": 0.4664
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_113_983": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_113_983",
+    "actor_id": "113",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3948
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_115_939": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_115_939",
+    "actor_id": "115",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5626
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_116_091": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_116_091",
+    "actor_id": "116",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4986
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_121_093": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_121_093",
+    "actor_id": "121",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.7e-05,
+    "raw_trufor": 0.5878
+  },
+  "FFPP_C23_UNUSED_FACESWAP_126_104": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_126_104",
+    "actor_id": "126",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.99991,
+    "raw_trufor": 0.3254
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_128_896": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_128_896",
+    "actor_id": "128",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1035
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_137_165": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_137_165",
+    "actor_id": "137",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1e-06,
+    "raw_trufor": 0.5377
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_138_142": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_138_142",
+    "actor_id": "138",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.574
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_141_161": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_141_161",
+    "actor_id": "141",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2903
+  },
+  "FFPP_C23_UNUSED_FACESWAP_142_138": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_142_138",
+    "actor_id": "142",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.000181,
+    "raw_trufor": 0.3418
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_154_386": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_154_386",
+    "actor_id": "154",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.40924,
+    "raw_trufor": 0.4606
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_158_379": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_158_379",
+    "actor_id": "158",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6064
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_161_141": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_161_141",
+    "actor_id": "161",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3831
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_163_031": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_163_031",
+    "actor_id": "163",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.714343,
+    "raw_trufor": 0.5403
+  },
+  "FFPP_C23_UNUSED_FACESWAP_165_137": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_165_137",
+    "actor_id": "165",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5068
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_180_105": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_180_105",
+    "actor_id": "180",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1602
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_195_442": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_195_442",
+    "actor_id": "195",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5484
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_300_304": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_300_304",
+    "actor_id": "300",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5273
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_303_309": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_303_309",
+    "actor_id": "303",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5372
+  },
+  "FFPP_C23_UNUSED_FACESWAP_304_300": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_304_300",
+    "actor_id": "304",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125,
+    "raw_trufor": 0.354
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_307_365": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_307_365",
+    "actor_id": "307",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2988
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_309_303": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_309_303",
+    "actor_id": "309",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999287,
+    "raw_trufor": 0.2331
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_311_387": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_311_387",
+    "actor_id": "311",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.070686,
+    "raw_trufor": 0.5819
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_318_334": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_318_334",
+    "actor_id": "318",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5356
+  },
+  "FFPP_C23_UNUSED_FACESWAP_319_352": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_319_352",
+    "actor_id": "319",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.249932,
+    "raw_trufor": 0.3363
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_332_051": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_332_051",
+    "actor_id": "332",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5515
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_333_377": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_333_377",
+    "actor_id": "333",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.14202,
+    "raw_trufor": 0.2512
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_334_318": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_334_318",
+    "actor_id": "334",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4717
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_336_338": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_336_338",
+    "actor_id": "336",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4074
+  },
+  "FFPP_C23_UNUSED_FACESWAP_337_522": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_337_522",
+    "actor_id": "337",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.000119,
+    "raw_trufor": 0.2044
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_338_336": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_338_336",
+    "actor_id": "338",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5384
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_339_392": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_339_392",
+    "actor_id": "339",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.99825,
+    "raw_trufor": 0.5929
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_342_416": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_342_416",
+    "actor_id": "342",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5505
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_352_319": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_352_319",
+    "actor_id": "352",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.046387,
+    "raw_trufor": 0.3433
+  },
+  "FFPP_C23_UNUSED_FACESWAP_357_432": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_357_432",
+    "actor_id": "357",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 4e-06,
+    "raw_trufor": 0.3959
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_360_437": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_360_437",
+    "actor_id": "360",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.365623,
+    "raw_trufor": 0.5242
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_365_307": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_365_307",
+    "actor_id": "365",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.996684,
+    "raw_trufor": 0.5798
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_376_381": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_376_381",
+    "actor_id": "376",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5347
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_377_333": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_377_333",
+    "actor_id": "377",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2439
+  },
+  "FFPP_C23_UNUSED_FACESWAP_379_158": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_379_158",
+    "actor_id": "379",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1e-06,
+    "raw_trufor": 0.329
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_381_376": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_381_376",
+    "actor_id": "381",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5396
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_386_154": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_386_154",
+    "actor_id": "386",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.484
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_387_311": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_387_311",
+    "actor_id": "387",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5506
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_390_709": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_390_709",
+    "actor_id": "390",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3855
+  },
+  "FFPP_C23_UNUSED_FACESWAP_392_339": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_392_339",
+    "actor_id": "392",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.915229,
+    "raw_trufor": 0.3723
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_398_457": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_398_457",
+    "actor_id": "398",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6883
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_400_476": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_400_476",
+    "actor_id": "400",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5471
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_403_497": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_403_497",
+    "actor_id": "403",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.874882,
+    "raw_trufor": 0.4208
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_415_484": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_415_484",
+    "actor_id": "415",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5375
+  },
+  "FFPP_C23_UNUSED_FACESWAP_416_342": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_416_342",
+    "actor_id": "416",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.697693,
+    "raw_trufor": 0.3568
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_418_507": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_418_507",
+    "actor_id": "418",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.543
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_421_423": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_421_423",
+    "actor_id": "421",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875,
+    "raw_trufor": 0.4599
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_423_421": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_423_421",
+    "actor_id": "423",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.365
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_431_447": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_431_447",
+    "actor_id": "431",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3262
+  },
+  "FFPP_C23_UNUSED_FACESWAP_432_357": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_432_357",
+    "actor_id": "432",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.749651,
+    "raw_trufor": 0.5628
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_433_498": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_433_498",
+    "actor_id": "433",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.548
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_434_438": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_434_438",
+    "actor_id": "434",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125043,
+    "raw_trufor": 0.5307
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_436_526": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_436_526",
+    "actor_id": "436",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5184
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_437_360": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_437_360",
+    "actor_id": "437",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.011582,
+    "raw_trufor": 0.5726
+  },
+  "FFPP_C23_UNUSED_FACESWAP_438_434": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_438_434",
+    "actor_id": "438",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5234
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_442_195": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_442_195",
+    "actor_id": "442",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.014874,
+    "raw_trufor": 0.5616
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_446_667": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_446_667",
+    "actor_id": "446",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4448
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_447_431": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_447_431",
+    "actor_id": "447",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.289849,
+    "raw_trufor": 0.4651
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_450_533": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_450_533",
+    "actor_id": "450",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.411012,
+    "raw_trufor": 0.6156
+  },
+  "FFPP_C23_UNUSED_FACESWAP_452_550": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_452_550",
+    "actor_id": "452",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5216
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_457_398": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_457_398",
+    "actor_id": "457",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3149
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_468_470": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_468_470",
+    "actor_id": "468",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2716
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_470_468": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_470_468",
+    "actor_id": "470",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5508
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_472_511": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_472_511",
+    "actor_id": "472",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 3.2e-05,
+    "raw_trufor": 0.5135
+  },
+  "FFPP_C23_UNUSED_FACESWAP_476_400": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_476_400",
+    "actor_id": "476",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999797,
+    "raw_trufor": 0.1955
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_477_487": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_477_487",
+    "actor_id": "477",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.705862,
+    "raw_trufor": 0.4854
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_484_415": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_484_415",
+    "actor_id": "484",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3398
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_487_477": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_487_477",
+    "actor_id": "487",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.6071
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_497_403": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_497_403",
+    "actor_id": "497",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 9e-06,
+    "raw_trufor": 0.5685
+  },
+  "FFPP_C23_UNUSED_FACESWAP_498_433": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_498_433",
+    "actor_id": "498",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.375481,
+    "raw_trufor": 0.5355
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_503_756": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_503_756",
+    "actor_id": "503",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3841
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_507_418": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_507_418",
+    "actor_id": "507",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.6717
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_509_525": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_509_525",
+    "actor_id": "509",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875,
+    "raw_trufor": 0.4984
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_511_472": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_511_472",
+    "actor_id": "511",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5894
+  },
+  "FFPP_C23_UNUSED_FACESWAP_515_519": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_515_519",
+    "actor_id": "515",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3191
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_516_555": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_516_555",
+    "actor_id": "516",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125629,
+    "raw_trufor": 0.5583
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_517_521": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_517_521",
+    "actor_id": "517",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2927
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_519_515": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_519_515",
+    "actor_id": "519",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1743
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_521_517": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_521_517",
+    "actor_id": "521",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5292
+  },
+  "FFPP_C23_UNUSED_FACESWAP_522_337": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_522_337",
+    "actor_id": "522",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4765
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_524_580": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_524_580",
+    "actor_id": "524",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5129
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_525_509": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_525_509",
+    "actor_id": "525",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.162724,
+    "raw_trufor": 0.1551
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_526_436": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_526_436",
+    "actor_id": "526",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.064753,
+    "raw_trufor": 0.6457
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_533_450": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_533_450",
+    "actor_id": "533",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.595365,
+    "raw_trufor": 0.5526
+  },
+  "FFPP_C23_UNUSED_FACESWAP_550_452": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_550_452",
+    "actor_id": "550",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1562
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_551_631": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_551_631",
+    "actor_id": "551",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.366
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_555_516": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_555_516",
+    "actor_id": "555",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5062
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_556_588": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_556_588",
+    "actor_id": "556",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5698
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_561_998": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_561_998",
+    "actor_id": "561",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4797
+  },
+  "FFPP_C23_UNUSED_FACESWAP_564_971": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_564_971",
+    "actor_id": "564",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.1167
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_567_606": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_567_606",
+    "actor_id": "567",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2849
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_573_757": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_573_757",
+    "actor_id": "573",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5555
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_577_593": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_577_593",
+    "actor_id": "577",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.37445,
+    "raw_trufor": 0.5597
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_580_524": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_580_524",
+    "actor_id": "580",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.282
+  },
+  "FFPP_C23_UNUSED_FACESWAP_581_697": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_581_697",
+    "actor_id": "581",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5041
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_584_823": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_584_823",
+    "actor_id": "584",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5266
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_585_599": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_585_599",
+    "actor_id": "585",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5443
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_588_556": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_588_556",
+    "actor_id": "588",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4597
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_593_577": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_593_577",
+    "actor_id": "593",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.252061,
+    "raw_trufor": 0.6112
+  },
+  "FFPP_C23_UNUSED_FACESWAP_599_585": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_599_585",
+    "actor_id": "599",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.453316,
+    "raw_trufor": 0.4293
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_601_653": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_601_653",
+    "actor_id": "601",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.337
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_606_567": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_606_567",
+    "actor_id": "606",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5481
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_608_675": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_608_675",
+    "actor_id": "608",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1987
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_610_692": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_610_692",
+    "actor_id": "610",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4483
+  },
+  "FFPP_C23_UNUSED_FACESWAP_612_702": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_612_702",
+    "actor_id": "612",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.612991,
+    "raw_trufor": 0.4213
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_614_616": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_614_616",
+    "actor_id": "614",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5575
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_616_614": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_616_614",
+    "actor_id": "616",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.743638,
+    "raw_trufor": 0.2735
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_619_620": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_619_620",
+    "actor_id": "619",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5156
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_620_619": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_620_619",
+    "actor_id": "620",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.599
+  },
+  "FFPP_C23_UNUSED_FACESWAP_631_551": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_631_551",
+    "actor_id": "631",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2945
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_634_660": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_634_660",
+    "actor_id": "634",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3677
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_639_841": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_639_841",
+    "actor_id": "639",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3634
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_641_662": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_641_662",
+    "actor_id": "641",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.913873,
+    "raw_trufor": 0.621
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_644_657": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_644_657",
+    "actor_id": "644",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2722
+  },
+  "FFPP_C23_UNUSED_FACESWAP_645_688": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_645_688",
+    "actor_id": "645",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.883624,
+    "raw_trufor": 0.4418
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_651_835": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_651_835",
+    "actor_id": "651",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4574
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_653_601": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_653_601",
+    "actor_id": "653",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2449
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_657_644": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_657_644",
+    "actor_id": "657",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4318
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_659_749": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_659_749",
+    "actor_id": "659",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.126681,
+    "raw_trufor": 0.3868
+  },
+  "FFPP_C23_UNUSED_FACESWAP_660_634": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_660_634",
+    "actor_id": "660",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4795
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_661_670": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_661_670",
+    "actor_id": "661",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2978
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_662_641": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_662_641",
+    "actor_id": "662",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4333
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_664_668": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_664_668",
+    "actor_id": "664",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1e-06,
+    "raw_trufor": 0.5871
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_667_446": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_667_446",
+    "actor_id": "667",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.545275,
+    "raw_trufor": 0.5069
+  },
+  "FFPP_C23_UNUSED_FACESWAP_668_664": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_668_664",
+    "actor_id": "668",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.285
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_670_661": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_670_661",
+    "actor_id": "670",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.004937,
+    "raw_trufor": 0.3571
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_673_728": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_673_728",
+    "actor_id": "673",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999999,
+    "raw_trufor": 0.3705
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_675_608": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_675_608",
+    "actor_id": "675",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.250393,
+    "raw_trufor": 0.3949
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_686_696": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_686_696",
+    "actor_id": "686",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5048
+  },
+  "FFPP_C23_UNUSED_FACESWAP_688_645": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_688_645",
+    "actor_id": "688",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.343
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_692_610": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_692_610",
+    "actor_id": "692",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4116
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_694_767": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_694_767",
+    "actor_id": "694",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3113
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_696_686": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_696_686",
+    "actor_id": "696",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5226
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_697_581": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_697_581",
+    "actor_id": "697",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999984,
+    "raw_trufor": 0.6167
+  },
+  "FFPP_C23_UNUSED_FACESWAP_700_813": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_700_813",
+    "actor_id": "700",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4849
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_702_612": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_702_612",
+    "actor_id": "702",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.175
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_705_707": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_705_707",
+    "actor_id": "705",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.128298,
+    "raw_trufor": 0.5362
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_707_705": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_707_705",
+    "actor_id": "707",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.184474,
+    "raw_trufor": 0.3793
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_709_390": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_709_390",
+    "actor_id": "709",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2258
+  },
+  "FFPP_C23_UNUSED_FACESWAP_710_788": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_710_788",
+    "actor_id": "710",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2868
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_712_716": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_712_716",
+    "actor_id": "712",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5303
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_716_712": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_716_712",
+    "actor_id": "716",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.138379,
+    "raw_trufor": 0.2284
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_718_972": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_718_972",
+    "actor_id": "718",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.000543,
+    "raw_trufor": 0.5772
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_724_725": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_724_725",
+    "actor_id": "724",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125071,
+    "raw_trufor": 0.4349
+  },
+  "FFPP_C23_UNUSED_FACESWAP_725_724": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_725_724",
+    "actor_id": "725",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4418
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_727_729": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_727_729",
+    "actor_id": "727",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.137609,
+    "raw_trufor": 0.3262
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_728_673": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_728_673",
+    "actor_id": "728",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875016,
+    "raw_trufor": 0.4196
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_729_727": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_729_727",
+    "actor_id": "729",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.327
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_730_815": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_730_815",
+    "actor_id": "730",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5755
+  },
+  "FFPP_C23_UNUSED_FACESWAP_735_774": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_735_774",
+    "actor_id": "735",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.004847,
+    "raw_trufor": 0.5562
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_738_804": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_738_804",
+    "actor_id": "738",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.249995,
+    "raw_trufor": 0.4294
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_739_865": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_739_865",
+    "actor_id": "739",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.6358
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_743_750": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_743_750",
+    "actor_id": "743",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5373
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_749_659": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_749_659",
+    "actor_id": "749",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3319
+  },
+  "FFPP_C23_UNUSED_FACESWAP_750_743": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_750_743",
+    "actor_id": "750",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3782
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_756_503": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_756_503",
+    "actor_id": "756",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1353
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_757_573": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_757_573",
+    "actor_id": "757",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.6204
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_762_832": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_762_832",
+    "actor_id": "762",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3022
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_764_850": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_764_850",
+    "actor_id": "764",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4381
+  },
+  "FFPP_C23_UNUSED_FACESWAP_765_867": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_765_867",
+    "actor_id": "765",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2635
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_767_694": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_767_694",
+    "actor_id": "767",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.000162,
+    "raw_trufor": 0.5846
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_774_735": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_774_735",
+    "actor_id": "774",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999991,
+    "raw_trufor": 0.3336
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_779_794": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_779_794",
+    "actor_id": "779",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 6.2e-05,
+    "raw_trufor": 0.5354
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_781_806": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_781_806",
+    "actor_id": "781",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4567
+  },
+  "FFPP_C23_UNUSED_FACESWAP_786_819": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_786_819",
+    "actor_id": "786",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5451
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_788_710": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_788_710",
+    "actor_id": "788",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2852
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_794_779": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_794_779",
+    "actor_id": "794",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5218
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_795_907": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_795_907",
+    "actor_id": "795",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.018313,
+    "raw_trufor": 0.532
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_801_855": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_801_855",
+    "actor_id": "801",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5164
+  },
+  "FFPP_C23_UNUSED_FACESWAP_804_738": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_804_738",
+    "actor_id": "804",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.75,
+    "raw_trufor": 0.1782
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_806_781": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_806_781",
+    "actor_id": "806",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5317
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_812_821": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_812_821",
+    "actor_id": "812",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875035,
+    "raw_trufor": 0.5448
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_813_700": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_813_700",
+    "actor_id": "813",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5571
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_815_730": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_815_730",
+    "actor_id": "815",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.077133,
+    "raw_trufor": 0.6042
+  },
+  "FFPP_C23_UNUSED_FACESWAP_819_786": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_819_786",
+    "actor_id": "819",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5285
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_821_812": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_821_812",
+    "actor_id": "821",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125,
+    "raw_trufor": 0.4748
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_823_584": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_823_584",
+    "actor_id": "823",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.239199,
+    "raw_trufor": 0.243
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_826_833": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_826_833",
+    "actor_id": "826",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.249999,
+    "raw_trufor": 0.5201
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_832_762": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_832_762",
+    "actor_id": "832",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6154
+  },
+  "FFPP_C23_UNUSED_FACESWAP_833_826": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_833_826",
+    "actor_id": "833",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.865408,
+    "raw_trufor": 0.4476
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_834_852": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_834_852",
+    "actor_id": "834",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3371
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_835_651": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_835_651",
+    "actor_id": "835",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875001,
+    "raw_trufor": 0.5704
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_841_639": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_841_639",
+    "actor_id": "841",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.002519,
+    "raw_trufor": 0.316
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_845_846": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_845_846",
+    "actor_id": "845",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.476777,
+    "raw_trufor": 0.4436
+  },
+  "FFPP_C23_UNUSED_FACESWAP_846_845": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_846_845",
+    "actor_id": "846",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.749351,
+    "raw_trufor": 0.4373
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_850_764": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_850_764",
+    "actor_id": "850",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2708
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_852_834": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_852_834",
+    "actor_id": "852",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.99966,
+    "raw_trufor": 0.4641
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_855_801": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_855_801",
+    "actor_id": "855",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5349
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_857_909": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_857_909",
+    "actor_id": "857",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2546
+  },
+  "FFPP_C23_UNUSED_FACESWAP_865_739": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_865_739",
+    "actor_id": "865",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.467
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_867_765": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_867_765",
+    "actor_id": "867",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3095
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_875_979": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_875_979",
+    "actor_id": "875",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.250016,
+    "raw_trufor": 0.5461
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_877_886": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_877_886",
+    "actor_id": "877",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5573
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_882_952": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_882_952",
+    "actor_id": "882",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5025
+  },
+  "FFPP_C23_UNUSED_FACESWAP_884_968": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_884_968",
+    "actor_id": "884",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.999999,
+    "raw_trufor": 0.4369
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_886_877": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_886_877",
+    "actor_id": "886",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2966
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_888_937": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_888_937",
+    "actor_id": "888",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3893
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_889_045": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_889_045",
+    "actor_id": "889",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.874972,
+    "raw_trufor": 0.6925
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_896_128": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_896_128",
+    "actor_id": "896",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5364
+  },
+  "FFPP_C23_UNUSED_FACESWAP_897_969": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_897_969",
+    "actor_id": "897",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1442
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_900_926": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_900_926",
+    "actor_id": "900",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 6.6e-05,
+    "raw_trufor": 0.44
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_901_902": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_901_902",
+    "actor_id": "901",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4549
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_902_901": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_902_901",
+    "actor_id": "902",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5611
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_907_795": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_907_795",
+    "actor_id": "907",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4019
+  },
+  "FFPP_C23_UNUSED_FACESWAP_909_857": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_909_857",
+    "actor_id": "909",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.764642,
+    "raw_trufor": 0.4783
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_912_927": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_912_927",
+    "actor_id": "912",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5911
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_926_900": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_926_900",
+    "actor_id": "926",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.862357,
+    "raw_trufor": 0.4924
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_927_912": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_927_912",
+    "actor_id": "927",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5346
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_929_962": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_929_962",
+    "actor_id": "929",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.2995
+  },
+  "FFPP_C23_UNUSED_FACESWAP_937_888": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_937_888",
+    "actor_id": "937",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.250075,
+    "raw_trufor": 0.5771
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_938_987": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_938_987",
+    "actor_id": "938",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3859
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_939_115": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_939_115",
+    "actor_id": "939",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5398
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_942_943": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_942_943",
+    "actor_id": "942",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5458
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_943_942": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_943_942",
+    "actor_id": "943",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5272
+  },
+  "FFPP_C23_UNUSED_FACESWAP_945_044": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_945_044",
+    "actor_id": "945",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.4826
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_947_951": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_947_951",
+    "actor_id": "947",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4813
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_951_947": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_951_947",
+    "actor_id": "951",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3717
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_952_882": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_952_882",
+    "actor_id": "952",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.875138,
+    "raw_trufor": 0.4066
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_954_976": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_954_976",
+    "actor_id": "954",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5623
+  },
+  "FFPP_C23_UNUSED_FACESWAP_960_999": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_960_999",
+    "actor_id": "960",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3868
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_961_069": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_961_069",
+    "actor_id": "961",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.351273,
+    "raw_trufor": 0.561
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_962_929": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_962_929",
+    "actor_id": "962",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.2742
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_967_984": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_967_984",
+    "actor_id": "967",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5257
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_968_884": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_968_884",
+    "actor_id": "968",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3832
+  },
+  "FFPP_C23_UNUSED_FACESWAP_969_897": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_969_897",
+    "actor_id": "969",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.1863
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_971_564": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_971_564",
+    "actor_id": "971",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125,
+    "raw_trufor": 0.5432
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_972_718": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_972_718",
+    "actor_id": "972",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.6075
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_975_978": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_975_978",
+    "actor_id": "975",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3578
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_976_954": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_976_954",
+    "actor_id": "976",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.6108
+  },
+  "FFPP_C23_UNUSED_FACESWAP_977_075": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_977_075",
+    "actor_id": "977",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.3339
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_978_975": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_978_975",
+    "actor_id": "978",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5713
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_979_875": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_979_875",
+    "actor_id": "979",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.502984,
+    "raw_trufor": 0.5683
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_981_985": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_981_985",
+    "actor_id": "981",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.5365
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_983_113": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_983_113",
+    "actor_id": "983",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.125145,
+    "raw_trufor": 0.5542
+  },
+  "FFPP_C23_UNUSED_FACESWAP_984_967": {
+    "sample_id": "FFPP_C23_UNUSED_FACESWAP_984_967",
+    "actor_id": "984",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.493888,
+    "raw_trufor": 0.367
+  },
+  "FFPP_C23_UNUSED_NEURALTEXTURES_985_981": {
+    "sample_id": "FFPP_C23_UNUSED_NEURALTEXTURES_985_981",
+    "actor_id": "985",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3844
+  },
+  "FFPP_C23_UNUSED_DEEPFAKES_987_938": {
+    "sample_id": "FFPP_C23_UNUSED_DEEPFAKES_987_938",
+    "actor_id": "987",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 1.0,
+    "raw_trufor": 0.5844
+  },
+  "FFPP_C23_UNUSED_FACE2FACE_998_561": {
+    "sample_id": "FFPP_C23_UNUSED_FACE2FACE_998_561",
+    "actor_id": "998",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.4337
+  },
+  "FFPP_C23_UNUSED_FACESHIFTER_999_960": {
+    "sample_id": "FFPP_C23_UNUSED_FACESHIFTER_999_960",
+    "actor_id": "999",
+    "label": 1,
+    "is_authentic": 0,
+    "raw_gend": 0.0,
+    "raw_trufor": 0.3402
+  }
+}

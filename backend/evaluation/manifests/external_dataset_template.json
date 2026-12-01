@@ -1,0 +1,41 @@
+{
+  "manifest_name": "External Labelled Dataset Benchmark Manifest Template",
+  "manifest_version": "1.0.0",
+  "description": "Clean template for externally supplied labelled forensic datasets (FaceForensics++, Celeb-DF, etc.). Populate entries with genuine dataset media on disk.",
+  "dataset_source": "NO_REAL_BENCHMARK_DATASET_LOADED",
+  "dataset_version": "v1.0",
+  "acquisition_date": "YYYY-MM-DD",
+  "entries": [
+    {
+      "sample_id": "EXTERNAL_SAMPLE_0001",
+      "file_path": "path/to/genuine/dataset/sample_0001.mp4",
+      "media_type": "video",
+      "ground_truth": "MANIPULATED",
+      "manipulation_type": "face_swap",
+      "generator_family": "DeepFaceLab",
+      "resolution": "1920x1080",
+      "compression_quality": "c23",
+      "dataset_source": "FaceForensics++",
+      "split": "test",
+      "metadata": {
+        "source_subject": "id_01",
+        "target_subject": "id_02"
+      }
+    },
+    {
+      "sample_id": "EXTERNAL_SAMPLE_0002",
+      "file_path": "path/to/genuine/dataset/sample_0002.jpg",
+      "media_type": "image",
+      "ground_truth": "AUTHENTIC",
+      "manipulation_type": "none",
+      "generator_family": "Camera_Hardware",
+      "resolution": "1024x1024",
+      "compression_quality": "raw",
+      "dataset_source": "FFHQ",
+      "split": "test",
+      "metadata": {
+        "notes": "Pristine original capture"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "audit_timestamp": "2026-09-18T17:02:58Z",
+  "celebdf_manifest": {
+    "path": "E:\\Uni,DF\\forensic-vision\\backend\\evaluation\\zero_training_detectors\\phase_10_11_celebdf_manifest.json",
+    "sample_count": 200,
+    "sha256": "b6a29862dbf55483952a45b06d66ca57470b9502586b6b577002f3a66630f688"
+  },
+  "c23_heldout_manifest": {
+    "path": "E:\\Uni,DF\\forensic-vision\\backend\\evaluation\\manifests\\faceforensics_c23_heldout_manifest.json",
+    "sample_count": 200
+  },
+  "overlap_sample_count": 0,
+  "intersection_empty": true,
+  "dataset_independence": "VERIFIED_DISJOINT_DISTRIBUTIONS"
+}

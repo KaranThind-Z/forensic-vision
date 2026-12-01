@@ -1,0 +1,15 @@
+{
+  "phase": 27,
+  "evaluation_timestamp": "2026-09-29",
+  "spectral_ood_auc": 0.534,
+  "knn_ood_auc": 0.5416,
+  "lr_ood_auc": 0.632,
+  "ffpp_auc_after": 0.8981,
+  "celebdf_auc_after": 0.8365,
+  "stylegan_auc_after": 0.632,
+  "adapter_promoted": false,
+  "escalation_needed": true,
+  "production_verdict": "PARTIAL_FIX",
+  "fusion_mode": "learned_meta_v3_with_ood_gating",
+  "phase_28_recommendation": "Zero-training ceiling reached at 0.6320 AUC on StyleGAN. Recommend LoRA parameter-efficient fine-tuning on 10,000-sample balanced dataset."
+}

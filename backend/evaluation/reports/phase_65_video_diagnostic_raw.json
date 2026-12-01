@@ -1,0 +1,497 @@
+[
+  {
+    "video": "000.mp4",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "fused_score": 0.1022,
+    "latency_sec": 49.61,
+    "global_mean_univfd": 0.2044,
+    "video_gend_score": 0.0,
+    "local_mean_forgery": 0.3185,
+    "local_max_peak": 0.9948,
+    "anomaly_behavior": "PERSISTENT",
+    "local_suspicious_pct": 100.0,
+    "localization_override_applied": true,
+    "max_obj_coverage": 1.0,
+    "trufor_safety_override_applied": false,
+    "ood_trigger": false,
+    "frames": [
+      {
+        "frame_index": 0,
+        "univfd": 0.2148,
+        "peak_local": 0.9891,
+        "forgery_score": 0.2623,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 56,
+        "univfd": 0.2081,
+        "peak_local": 0.9822,
+        "forgery_score": 0.3048,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 112,
+        "univfd": 0.2114,
+        "peak_local": 0.9948,
+        "forgery_score": 0.2715,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 169,
+        "univfd": 0.2066,
+        "peak_local": 0.9755,
+        "forgery_score": 0.3024,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 6,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 225,
+        "univfd": 0.1964,
+        "peak_local": 0.9921,
+        "forgery_score": 0.3883,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 4,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 282,
+        "univfd": 0.1957,
+        "peak_local": 0.9948,
+        "forgery_score": 0.337,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 338,
+        "univfd": 0.2085,
+        "peak_local": 0.9882,
+        "forgery_score": 0.3221,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 395,
+        "univfd": 0.1941,
+        "peak_local": 0.9917,
+        "forgery_score": 0.3596,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 1
+      }
+    ]
+  },
+  {
+    "video": "001.mp4",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "fused_score": 0.0925,
+    "latency_sec": 57.76,
+    "global_mean_univfd": 0.185,
+    "video_gend_score": 0.0,
+    "local_mean_forgery": 0.0654,
+    "local_max_peak": 0.9998,
+    "anomaly_behavior": "PERSISTENT",
+    "local_suspicious_pct": 100.0,
+    "localization_override_applied": true,
+    "max_obj_coverage": 0.9341,
+    "trufor_safety_override_applied": false,
+    "ood_trigger": false,
+    "frames": [
+      {
+        "frame_index": 0,
+        "univfd": 0.1989,
+        "peak_local": 0.9998,
+        "forgery_score": 0.055,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 4
+      },
+      {
+        "frame_index": 65,
+        "univfd": 0.1825,
+        "peak_local": 0.9998,
+        "forgery_score": 0.0627,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 3
+      },
+      {
+        "frame_index": 131,
+        "univfd": 0.1877,
+        "peak_local": 0.9995,
+        "forgery_score": 0.0367,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 3
+      },
+      {
+        "frame_index": 196,
+        "univfd": 0.1822,
+        "peak_local": 0.9998,
+        "forgery_score": 0.0525,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 5
+      },
+      {
+        "frame_index": 262,
+        "univfd": 0.167,
+        "peak_local": 0.9997,
+        "forgery_score": 0.0436,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 5
+      },
+      {
+        "frame_index": 327,
+        "univfd": 0.1983,
+        "peak_local": 0.9996,
+        "forgery_score": 0.0424,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 5
+      },
+      {
+        "frame_index": 393,
+        "univfd": 0.1843,
+        "peak_local": 0.9996,
+        "forgery_score": 0.0472,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 4
+      },
+      {
+        "frame_index": 459,
+        "univfd": 0.1789,
+        "peak_local": 0.9996,
+        "forgery_score": 0.1829,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 5
+      }
+    ]
+  },
+  {
+    "video": "002.mp4",
+    "verdict": "LIKELY_AUTHENTIC",
+    "confidence": "MEDIUM",
+    "fused_score": 0.0848,
+    "latency_sec": 54.94,
+    "global_mean_univfd": 0.1697,
+    "video_gend_score": 0.0,
+    "local_mean_forgery": 0.2929,
+    "local_max_peak": 0.994,
+    "anomaly_behavior": "PERSISTENT",
+    "local_suspicious_pct": 100.0,
+    "localization_override_applied": false,
+    "max_obj_coverage": 0.4748,
+    "trufor_safety_override_applied": false,
+    "ood_trigger": false,
+    "frames": [
+      {
+        "frame_index": 0,
+        "univfd": 0.1709,
+        "peak_local": 0.9812,
+        "forgery_score": 0.2492,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 98,
+        "univfd": 0.1599,
+        "peak_local": 0.9862,
+        "forgery_score": 0.2771,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 197,
+        "univfd": 0.1558,
+        "peak_local": 0.9914,
+        "forgery_score": 0.4865,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 296,
+        "univfd": 0.1655,
+        "peak_local": 0.9886,
+        "forgery_score": 0.2843,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 395,
+        "univfd": 0.1668,
+        "peak_local": 0.9877,
+        "forgery_score": 0.2844,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 494,
+        "univfd": 0.1849,
+        "peak_local": 0.9801,
+        "forgery_score": 0.2074,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 593,
+        "univfd": 0.1743,
+        "peak_local": 0.994,
+        "forgery_score": 0.2697,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 692,
+        "univfd": 0.1798,
+        "peak_local": 0.9881,
+        "forgery_score": 0.2844,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      }
+    ]
+  },
+  {
+    "video": "003.mp4",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "fused_score": 0.0964,
+    "latency_sec": 30.26,
+    "global_mean_univfd": 0.1929,
+    "video_gend_score": 0.0,
+    "local_mean_forgery": 0.5364,
+    "local_max_peak": 0.9956,
+    "anomaly_behavior": "PERSISTENT",
+    "local_suspicious_pct": 100.0,
+    "localization_override_applied": true,
+    "max_obj_coverage": 1.0,
+    "trufor_safety_override_applied": false,
+    "ood_trigger": false,
+    "frames": [
+      {
+        "frame_index": 0,
+        "univfd": 0.2084,
+        "peak_local": 0.9851,
+        "forgery_score": 0.5343,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 43,
+        "univfd": 0.1936,
+        "peak_local": 0.9945,
+        "forgery_score": 0.5406,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 86,
+        "univfd": 0.1672,
+        "peak_local": 0.9852,
+        "forgery_score": 0.4394,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 129,
+        "univfd": 0.1948,
+        "peak_local": 0.9956,
+        "forgery_score": 0.528,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 172,
+        "univfd": 0.1784,
+        "peak_local": 0.9955,
+        "forgery_score": 0.5443,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 215,
+        "univfd": 0.1806,
+        "peak_local": 0.9867,
+        "forgery_score": 0.5325,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 258,
+        "univfd": 0.1953,
+        "peak_local": 0.995,
+        "forgery_score": 0.6018,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 302,
+        "univfd": 0.225,
+        "peak_local": 0.9923,
+        "forgery_score": 0.57,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      }
+    ]
+  },
+  {
+    "video": "004.mp4",
+    "verdict": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "fused_score": 0.1034,
+    "latency_sec": 56.06,
+    "global_mean_univfd": 0.2068,
+    "video_gend_score": 0.0,
+    "local_mean_forgery": 0.3723,
+    "local_max_peak": 0.9933,
+    "anomaly_behavior": "PERSISTENT",
+    "local_suspicious_pct": 100.0,
+    "localization_override_applied": true,
+    "max_obj_coverage": 1.0,
+    "trufor_safety_override_applied": false,
+    "ood_trigger": false,
+    "frames": [
+      {
+        "frame_index": 0,
+        "univfd": 0.1849,
+        "peak_local": 0.9933,
+        "forgery_score": 0.346,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 44,
+        "univfd": 0.191,
+        "peak_local": 0.9832,
+        "forgery_score": 0.5124,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 2
+      },
+      {
+        "frame_index": 88,
+        "univfd": 0.1903,
+        "peak_local": 0.9846,
+        "forgery_score": 0.5248,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 3,
+        "faces_count": 2
+      },
+      {
+        "frame_index": 132,
+        "univfd": 0.2024,
+        "peak_local": 0.9814,
+        "forgery_score": 0.3155,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 4,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 176,
+        "univfd": 0.219,
+        "peak_local": 0.979,
+        "forgery_score": 0.3358,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 220,
+        "univfd": 0.2176,
+        "peak_local": 0.9799,
+        "forgery_score": 0.3368,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 1,
+        "faces_count": 1
+      },
+      {
+        "frame_index": 264,
+        "univfd": 0.2194,
+        "peak_local": 0.9906,
+        "forgery_score": 0.262,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 2
+      },
+      {
+        "frame_index": 308,
+        "univfd": 0.2295,
+        "peak_local": 0.9738,
+        "forgery_score": 0.3453,
+        "is_suspicious": true,
+        "local_status": "SUCCESS",
+        "region_count": 2,
+        "faces_count": 2
+      }
+    ]
+  }
+]

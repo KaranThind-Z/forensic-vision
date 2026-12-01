@@ -1,0 +1,40 @@
+{
+  "ftcn_mismatch_root_cause": "The ftcn_tt.pth checkpoint contains 275 SlowFast ResNet-3D + Temporal Transformer weights, whereas ftcn_adapter.py defined a 56-key placeholder class FTCNNet with spatial 7x7 convs; load_state_dict(strict=False) silently loaded 0/56 weights (100% random initialization). Compounded by input scaling mismatch ([0, 1] vs [0, 255]). Reconstructing the exact 275-key architecture achieved strict=True loading, but on H.264 C23 compression FTCN yielded standalone AUC 0.5000 (mean separation 0.0003), triggering the Priority 1.2 stop gate.",
+  "ftcn_repaired_auc": 0.5000,
+  "dct_signal_auc_40samples": 0.5725,
+  "phase21_ffpp_auc": 0.7668,
+  "phase21_celebdf_auc": 0.8062,
+  "feature_importances": {
+    "cal_gend": 0.9375,
+    "cal_trufor": 0.0625
+  },
+  "ablation_table": {
+    "Phase_20_Base_Features": {
+      "ffpp_auc": 0.7668,
+      "celebdf_auc": 0.8062,
+      "status": "VALIDATED"
+    },
+    "Fixed_FTCN_Temporal": {
+      "ffpp_auc_40samples": 0.5000,
+      "status": "STOP_GATE_TRIGGERED (AUC < 0.60)"
+    },
+    "DCT_Frequency_Features": {
+      "ffpp_auc_40samples": 0.5725,
+      "status": "STOP_GATE_TRIGGERED (max single AUC 0.5725 < 0.60)"
+    },
+    "Final_Phase_21_Production_Candidate": {
+      "ffpp_auc": 0.7668,
+      "celebdf_auc": 0.8062,
+      "status": "REJECTED (FF++ AUC < 0.7800)"
+    }
+  },
+  "per_family_recall": {
+    "Deepfakes": 70.0,
+    "FaceSwap": 65.0,
+    "Face2Face": 45.0,
+    "NeuralTextures": 25.0,
+    "FaceShifter": 40.0
+  },
+  "promoted": false,
+  "reason_if_rejected": "FF++ C23 AUC (0.7668) failed promotion threshold (>= 0.7800) and CI lower bound (0.7012) failed >= 0.7500. Both Track A (FTCN repaired AUC 0.5000) and Track B (DCT max feature AUC 0.5725) triggered stop gates due to lack of discriminative signal on H.264 C23 compression."
+}

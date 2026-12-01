@@ -1,0 +1,7 @@
+{
+  "backend_healthy": true,
+  "curl_image_endpoint_passed": true,
+  "cors_configured": true,
+  "frontend_base_url_correct": true,
+  "fetch_error_resolved": true
+}

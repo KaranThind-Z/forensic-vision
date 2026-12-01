@@ -1,0 +1,65 @@
+{
+  "phase": "Phase 54",
+  "title": "Forensic First Fusion Overhaul & v2.2.1 Release",
+  "version": "v2.2.1",
+  "git_tag": "v2.2.1-forensic-fusion",
+  "timestamp": "2026-10-10T12:16:40+05:30",
+  "status": "SHIPPED_AND_TAGGED",
+  "hierarchy_overview": {
+    "priority_0": "Forensic First Override: TruFor peak anomaly >= 0.85 -> LIKELY_MANIPULATED (MEDIUM confidence)",
+    "priority_1": "Relaxed GenD Area Gate: Area < 10% suppressed only if confidence < 0.70; confident wide shot faces damped by 0.5",
+    "priority_2": "Conflict Resolution Layer: Global Authentic + Local Tampering > 70% -> LIKELY_MANIPULATED",
+    "priority_3": "UI Notification: Amber warning banner in Section 8 when forensic override fires",
+    "priority_4": "Diagnostic Verification: Phase 41/45 benchmark shows zero regression (82% test acc, 10% FPR)",
+    "priority_5": "Generalization Validation: 5 real photos and 5 diverse deepfakes tested"
+  },
+  "diagnostic_regression_audit": {
+    "heldout_test_accuracy": 0.82,
+    "heldout_test_accuracy_target": ">= 0.81",
+    "real_world_fpr": 0.10,
+    "real_world_fpr_target": "<= 0.12",
+    "ffpp_heldout_accuracy": 0.76,
+    "roc_auc": 0.8596,
+    "regression_detected": false
+  },
+  "deepfake_street_scene_verification": {
+    "image_path": "uploads/images/d78e46d450784b7aa7c4f8e92e67ca90_02_07__walking_and_outside_surprised__1VMZUH1W_frame_000330.jpg",
+    "baseline_classification": "LIKELY_AUTHENTIC",
+    "v221_classification": "LIKELY_MANIPULATED",
+    "confidence": "MEDIUM",
+    "trufor_safety_override_applied": true,
+    "trufor_peak_anomaly": 0.9589,
+    "status": "PASS"
+  },
+  "generalization_benchmark": {
+    "real_photos": {
+      "evaluated": 5,
+      "authentic_count": 5,
+      "pass_rate": 1.0,
+      "threshold": ">= 4/5 (80%)",
+      "status": "PASS",
+      "samples": [
+        {"id": "REAL_01_COCO_Zidane", "verdict": "LIKELY_AUTHENTIC", "confidence": "MEDIUM", "fused_score": 0.1596},
+        {"id": "REAL_02_COCO_Bus", "verdict": "LIKELY_AUTHENTIC", "confidence": "MEDIUM", "fused_score": 0.1060},
+        {"id": "REAL_03_COCO_Cats", "verdict": "LIKELY_AUTHENTIC", "confidence": "MEDIUM", "fused_score": 0.1374},
+        {"id": "REAL_04_COCO_Person_Room", "verdict": "LIKELY_AUTHENTIC", "confidence": "MEDIUM", "fused_score": 0.1017},
+        {"id": "REAL_05_Multi_Subject", "verdict": "LIKELY_AUTHENTIC", "confidence": "MEDIUM", "fused_score": 0.1339}
+      ]
+    },
+    "deepfakes": {
+      "evaluated": 5,
+      "detected_count": 5,
+      "pass_rate": 1.0,
+      "threshold": ">= 4/5 (80%)",
+      "status": "PASS",
+      "samples": [
+        {"id": "FAKE_01_FFPP_StreetScene", "source": "FF++ Wide Street", "verdict": "LIKELY_MANIPULATED", "confidence": "MEDIUM", "fused_score": 0.1641, "override": true},
+        {"id": "FAKE_02_DF40_LatentDiff", "source": "DF40 Latent Diffusion", "verdict": "LIKELY_MANIPULATED", "confidence": "HIGH", "fused_score": 0.7077, "override": false},
+        {"id": "FAKE_03_DF40_InstantID", "source": "DF40 InstantID", "verdict": "LIKELY_MANIPULATED", "confidence": "MEDIUM", "fused_score": 0.1662, "override": true},
+        {"id": "FAKE_04_StyleGAN_OOD", "source": "StyleGAN OOD", "verdict": "LIKELY_MANIPULATED", "confidence": "MEDIUM", "fused_score": 0.2274, "override": true},
+        {"id": "FAKE_05_FFPP_Deepfakes500", "source": "FF++ Face Manipulation", "verdict": "LIKELY_MANIPULATED", "confidence": "MEDIUM", "fused_score": 0.1934, "override": true}
+      ]
+    }
+  },
+  "ship_verdict": "READY_FOR_PRODUCTION_TAG"
+}

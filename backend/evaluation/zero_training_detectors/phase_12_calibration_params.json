@@ -1,0 +1,52 @@
+{
+  "version": "12.0.0",
+  "sample_count": 100,
+  "calibrators": {
+    "gend": {
+      "a": 10.1318,
+      "b": -0.3563,
+      "enabled": true
+    },
+    "univfd": {
+      "a": 4.1428,
+      "b": -1.1484,
+      "enabled": true
+    },
+    "trufor": {
+      "a": 1.0,
+      "b": 0.0,
+      "enabled": true
+    },
+    "ftcn": {
+      "a": 1.0,
+      "b": 0.0,
+      "enabled": false,
+      "note": "FTCN already calibrated via min-max mapping in P3"
+    }
+  },
+  "diagnostics": {
+    "gend": {
+      "brier_before": 0.3683,
+      "brier_after": 0.2037,
+      "brier_improvement": 0.1646,
+      "auc_before": 0.68,
+      "auc_after": 0.68,
+      "status": "CALIBRATED"
+    },
+    "univfd": {
+      "brier_before": 0.2976,
+      "brier_after": 0.248,
+      "brier_improvement": 0.0497,
+      "auc_before": 0.5528,
+      "auc_after": 0.5528,
+      "status": "CALIBRATED"
+    },
+    "trufor": {
+      "brier_before": 0.3254911171,
+      "brier_after": 0.3254911171,
+      "auc_before": 0.3992,
+      "auc_after": 0.3992,
+      "status": "FALLBACK_IDENTITY"
+    }
+  }
+}

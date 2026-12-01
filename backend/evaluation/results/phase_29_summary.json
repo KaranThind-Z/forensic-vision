@@ -1,0 +1,21 @@
+{
+  "phase": "phase_29",
+  "timestamp": "2026-10-01T13:22:30Z",
+  "gradcam_enabled": true,
+  "gradcam_latency_overhead_ms": 336.64,
+  "detector_contributions_exposed": true,
+  "frontend_heatmap_toggle_deployed": true,
+  "tests_passed": 283,
+  "tests_skipped": 2,
+  "tests_failing": 0,
+  "frontend_build_clean": true,
+  "target_layer": "backbone.bn4",
+  "colormap": "COLORMAP_TURBO",
+  "blend_alpha": 0.55,
+  "blend_beta": 0.45,
+  "detector_contributions": {
+    "xception": 0.54,
+    "gend": 0.44,
+    "trufor": 0.02
+  }
+}

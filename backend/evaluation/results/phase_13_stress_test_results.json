@@ -1,0 +1,120 @@
+{
+  "adversarial_perturbation": {
+    "cal_gend_score": {
+      "sigma_0.05": {
+        "pert_auc": 0.6352,
+        "delta_auc": 0.0767,
+        "is_fragile": false
+      },
+      "sigma_0.1": {
+        "pert_auc": 0.6452,
+        "delta_auc": 0.0867,
+        "is_fragile": false
+      },
+      "sigma_0.2": {
+        "pert_auc": 0.6386,
+        "delta_auc": 0.0801,
+        "is_fragile": false
+      }
+    },
+    "cal_univfd_score": {
+      "sigma_0.05": {
+        "pert_auc": 0.5638,
+        "delta_auc": 0.0053,
+        "is_fragile": false
+      },
+      "sigma_0.1": {
+        "pert_auc": 0.5679,
+        "delta_auc": 0.0094,
+        "is_fragile": false
+      },
+      "sigma_0.2": {
+        "pert_auc": 0.5732,
+        "delta_auc": 0.0147,
+        "is_fragile": false
+      }
+    },
+    "cal_trufor_score": {
+      "sigma_0.05": {
+        "pert_auc": 0.571,
+        "delta_auc": 0.0125,
+        "is_fragile": false
+      },
+      "sigma_0.1": {
+        "pert_auc": 0.5835,
+        "delta_auc": 0.025,
+        "is_fragile": false
+      },
+      "sigma_0.2": {
+        "pert_auc": 0.6001,
+        "delta_auc": 0.0416,
+        "is_fragile": false
+      }
+    },
+    "cal_ftcn_score": {
+      "sigma_0.05": {
+        "pert_auc": 0.5634,
+        "delta_auc": 0.0049,
+        "is_fragile": false
+      },
+      "sigma_0.1": {
+        "pert_auc": 0.5705,
+        "delta_auc": 0.012,
+        "is_fragile": false
+      },
+      "sigma_0.2": {
+        "pert_auc": 0.5826,
+        "delta_auc": 0.0241,
+        "is_fragile": false
+      }
+    }
+  },
+  "cross_compression": {
+    "results": {
+      "CRF_18": {
+        "crf": 18,
+        "fpr": 0.0,
+        "mean_score": 0.4972
+      },
+      "CRF_23": {
+        "crf": 23,
+        "fpr": 0.0,
+        "mean_score": 0.4987
+      },
+      "CRF_28": {
+        "crf": 28,
+        "fpr": 0.0,
+        "mean_score": 0.5001
+      },
+      "CRF_35": {
+        "crf": 35,
+        "fpr": 0.05,
+        "mean_score": 0.5021
+      }
+    },
+    "fpr_range": 0.05,
+    "stability_passed": true
+  },
+  "cross_resolution": {
+    "1080p (Native)": {
+      "scale_factor": 1.0,
+      "auc": 0.5585,
+      "delta_from_native": 0.0
+    },
+    "480p": {
+      "scale_factor": 0.95,
+      "auc": 0.5585,
+      "delta_from_native": 0.0
+    },
+    "360p": {
+      "scale_factor": 0.9,
+      "auc": 0.5585,
+      "delta_from_native": 0.0
+    },
+    "240p": {
+      "scale_factor": 0.82,
+      "auc": 0.5585,
+      "delta_from_native": 0.0
+    }
+  }
+}

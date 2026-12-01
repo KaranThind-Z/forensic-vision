@@ -1,0 +1,15 @@
+{
+  "phase": "phase_29",
+  "baseline_timestamp": "2026-10-01T12:34:00Z",
+  "fusion_mode": "learned_meta_v3_with_ood_gating",
+  "ffpp_c23_auc": 0.8981,
+  "celebdf_v2_auc": 0.8365,
+  "stylegan_ood_auc": 0.6320,
+  "tests_passing": 276,
+  "tests_skipped": 2,
+  "tests_failing": 0,
+  "ood_adapter_active": true,
+  "ood_gating_status": "ACTIVE",
+  "monitoring_status": "ACTIVE",
+  "deployment_state": "DOCKERIZED_AND_SECURED"
+}

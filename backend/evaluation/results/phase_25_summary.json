@@ -1,0 +1,21 @@
+{
+  "logging_enabled": true,
+  "logging_latency_overhead_ms": 0.0005,
+  "rolling_metrics_computed": true,
+  "drift_detector_deployed": true,
+  "alerts_endpoint_active": true,
+  "monitoring_status": "HEALTHY",
+  "tests_passed": 256,
+  "warnings": [],
+  "performance": {
+    "mean_overhead_us": 0.74,
+    "p95_overhead_us": 0.5,
+    "max_overhead_us": 139.4
+  },
+  "statistical_drift_tests": {
+    "psi_stable_value": 0.0363,
+    "psi_shifted_value": 2.4332,
+    "ks_shifted_d_stat": 0.382,
+    "ks_shifted_p_val": 0.0
+  }
+}

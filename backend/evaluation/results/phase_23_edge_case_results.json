@@ -1,0 +1,28 @@
+{
+  "benchmark": "Phase 23 Edge Case Testing",
+  "timestamp": "2026-09-26 18:01:14",
+  "small_faces": {
+    "test_name": "Small_Faces_48px",
+    "n_samples": 20,
+    "auc": 0.73,
+    "ci_95": [
+      0.5046,
+      0.9554
+    ],
+    "mean_authentic": 0.3374,
+    "mean_fake": 0.6304,
+    "separation": 0.293,
+    "accuracy": 0.75,
+    "threshold": 0.52,
+    "null_control_mean_auc": 0.5267,
+    "null_control_runs": [
+      0.64,
+      0.39,
+      0.55
+    ]
+  },
+  "no_face_pass": true,
+  "multi_face_pass": true,
+  "corrupted_pass": true,
+  "overall_pass": true
+}

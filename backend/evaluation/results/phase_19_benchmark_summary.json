@@ -1,0 +1,85 @@
+{
+  "train_size": 1000,
+  "val_size": 200,
+  "test_size": 200,
+  "best_model": "GradientBoosting",
+  "cv_auc_mean": 0.7871,
+  "cv_auc_std": 0.0304,
+  "val_auc": 0.7716,
+  "test_auc_ffpp": 0.7697,
+  "test_auc_celebdf": 0.7799,
+  "null_control_auc": 0.49,
+  "determinism": "PASS",
+  "per_family_recall": {
+    "Deepfakes": 70.0,
+    "FaceSwap": 60.0,
+    "Face2Face": 45.0,
+    "NeuralTextures": 25.0,
+    "FaceShifter": 30.0
+  },
+  "per_family_diff_vs_baseline": {
+    "Deepfakes": 30.0,
+    "FaceSwap": 25.0,
+    "Face2Face": 40.0,
+    "NeuralTextures": 20.0,
+    "FaceShifter": 20.0
+  },
+  "promoted": false,
+  "reason_if_rejected": "FF++ C23 AUC (0.7697) failed promotion threshold (>= 0.7800).",
+  "ffpp_metrics": {
+    "sample_count": 200,
+    "tp": 46,
+    "tn": 94,
+    "fp": 6,
+    "fn": 54,
+    "accuracy": 0.7,
+    "precision": 0.8846,
+    "recall": 0.46,
+    "specificity": 0.94,
+    "false_positive_rate": 0.06,
+    "false_negative_rate": 0.54,
+    "f1": 0.6053,
+    "roc_auc": 0.7697,
+    "roc_auc_ci_95": [
+      0.7044,
+      0.835
+    ],
+    "decision_threshold": 0.555,
+    "null_control_mean_auc": 0.49,
+    "null_control_runs": [
+      0.4659,
+      0.5092,
+      0.4949
+    ],
+    "determinism": "PASS",
+    "guardrails_active": true
+  },
+  "celebdf_metrics": {
+    "sample_count": 200,
+    "tp": 87,
+    "tn": 65,
+    "fp": 35,
+    "fn": 13,
+    "accuracy": 0.76,
+    "precision": 0.7131,
+    "recall": 0.87,
+    "specificity": 0.65,
+    "false_positive_rate": 0.35,
+    "false_negative_rate": 0.13,
+    "f1": 0.7838,
+    "roc_auc": 0.7799,
+    "roc_auc_ci_95": [
+      0.7158,
+      0.844
+    ],
+    "decision_threshold": 0.555,
+    "null_control_mean_auc": 0.5387,
+    "null_control_runs": [
+      0.5311,
+      0.59,
+      0.4949
+    ],
+    "determinism": "PASS",
+    "guardrails_active": true
+  }
+}

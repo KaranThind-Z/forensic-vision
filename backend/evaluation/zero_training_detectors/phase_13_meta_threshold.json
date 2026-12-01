@@ -1,0 +1,20 @@
+{
+  "optimal_threshold": 0.5049,
+  "target_max_fpr": 0.1,
+  "calibration_metrics": {
+    "threshold": 0.5049,
+    "fpr": 0.0,
+    "recall": 0.32,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "accuracy": 0.66,
+    "f1": 0.4848
+  },
+  "phase_11_heuristic_tau": 0.23,
+  "feature_names": [
+    "cal_gend_score",
+    "cal_univfd_score",
+    "cal_trufor_score",
+    "cal_ftcn_score"
+  ]
+}

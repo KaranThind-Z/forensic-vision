@@ -1,0 +1,9 @@
+{
+  "shap_contributions_deployed": true,
+  "temperature_scaling_fitted": true,
+  "univfd_temperature": 0.6819,
+  "ece_before": 0.0354,
+  "ece_after": 0.0148,
+  "demographic_gating_deployed": true,
+  "tests_passing": true
+}

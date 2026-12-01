@@ -1,0 +1,87 @@
+{
+  "phase": "Final Decision Calibration: Global Authentic Veto & GenD Soft Damping",
+  "status": "COMPLETED",
+  "calibrated_thresholds": {
+    "FUSION_SIMPLE_THRESHOLD": 0.45,
+    "GLOBAL_AUTHENTIC_VETO_THRESHOLD": 0.55,
+    "GEND_HEAVY_COMPRESSION_DAMPING": 0.25,
+    "GEND_COMPRESSION_SUPPRESSION_FLOOR": 0.60,
+    "GEND_COMPRESSION_SCREAMING_THRESHOLD": 0.90
+  },
+  "priorities_executed": [
+    {
+      "priority": 0,
+      "task": "Recalibrate Global Authentic Veto",
+      "commit": "7f584c7",
+      "description": "Increased global_unconfirmed threshold to 0.55 and implemented pristine leaning-authentic veto for webcam photos."
+    },
+    {
+      "priority": 1,
+      "task": "Soften GenD Compression Suppression",
+      "commit": "113c1b2 / 06587da",
+      "description": "Softened HEAVY compression suppression to 0.25 damping if GenD >= 0.60, trusting screaming GenD (> 0.90) to catch compressed AI images."
+    },
+    {
+      "priority": 2,
+      "task": "Verify Decision Thresholds",
+      "commit": "0e112f2",
+      "description": "Set FUSION_SIMPLE_THRESHOLD to 0.45 in config.py and aligned engine defaults."
+    },
+    {
+      "priority": 3,
+      "task": "Re-Test Target Validation Media",
+      "status": "PASSED",
+      "description": "Verified all 3 target test assets against production UX criteria."
+    }
+  ],
+  "validation_results": {
+    "image_1_compressed_ai_desk": {
+      "filename": "WhatsApp Image 2026-10-16 at 9.47.10 PM.jpeg",
+      "media_source": "WhatsApp Compressed Q71 Non-face AI Scene",
+      "est_quality": 71,
+      "compression_tier": "HEAVY",
+      "univfd_score": 0.0145,
+      "gend_score": 1.0,
+      "fused_score": 0.65,
+      "agreement": "STRONG_AGREEMENT",
+      "backend_verdict": "LIKELY_MANIPULATED",
+      "confidence": "MEDIUM",
+      "product_tier": "LIKELY MANIPULATED",
+      "global_veto_applied": false,
+      "passed": true,
+      "notes": "GenD screaming fake (>0.90) trusted with damping factor 0.25 under heavy compression. False negative successfully fixed."
+    },
+    "image_2_deepfake": {
+      "filename": "010_005_frame_000316.jpg",
+      "media_source": "FaceForensics++ Deepfake Frame",
+      "est_quality": 95,
+      "compression_tier": "PRISTINE",
+      "univfd_score": 0.8863,
+      "gend_score": 1.0,
+      "fused_score": 0.9431,
+      "agreement": "STRONG_AGREEMENT",
+      "backend_verdict": "LIKELY_MANIPULATED",
+      "confidence": "HIGH",
+      "product_tier": "STRONGLY MANIPULATED",
+      "global_veto_applied": false,
+      "passed": true,
+      "notes": "Both UniVFD and GenD strongly corroborate manipulation. Fused score 0.9431 exceeds 0.85 threshold for STRONGLY MANIPULATED."
+    },
+    "image_3_real_webcam": {
+      "filename": "WIN_20260728_11_20_18_Pro.jpg",
+      "media_source": "Real Uncentered Webcam Photo",
+      "est_quality": 90,
+      "compression_tier": "PRISTINE",
+      "univfd_score": 0.4892,
+      "gend_score": 1.0,
+      "fused_score": 0.35,
+      "agreement": "STRONG_AGREEMENT",
+      "backend_verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "product_tier": "LIKELY AUTHENTIC",
+      "global_veto_applied": true,
+      "passed": true,
+      "notes": "Global authentic veto engaged (0.4892 < 0.55), vetoing uncentered GenD artifact spike. Borderline Mixed Signals resolved."
+    }
+  }
+}

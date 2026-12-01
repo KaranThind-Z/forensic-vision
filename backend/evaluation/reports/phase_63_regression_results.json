@@ -1,0 +1,126 @@
+{
+  "real_correct": 5,
+  "fake_correct": 1,
+  "samples": [
+    {
+      "category": "real",
+      "filename": "00002.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1314,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": true,
+      "latency_sec": 52.33
+    },
+    {
+      "category": "real",
+      "filename": "00016real11.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.167,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": true,
+      "latency_sec": 9.69
+    },
+    {
+      "category": "real",
+      "filename": "01260.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1684,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": true,
+      "latency_sec": 9.37
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_18_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1573,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": true,
+      "latency_sec": 20.83
+    },
+    {
+      "category": "real",
+      "filename": "WIN_20260728_11_20_19_Pro.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1551,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": true,
+      "latency_sec": 21.33
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_tiger.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1203,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": false,
+      "latency_sec": 33.46
+    },
+    {
+      "category": "fake",
+      "filename": "ai_animal_whale.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1546,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": false,
+      "latency_sec": 31.71
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_vintage_car.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1409,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": false,
+      "latency_sec": 31.84
+    },
+    {
+      "category": "fake",
+      "filename": "ai_object_watch.jpg",
+      "verdict": "LIKELY_AUTHENTIC",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1394,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": false,
+      "latency_sec": 32.13
+    },
+    {
+      "category": "fake",
+      "filename": "ffpp_deepfakes_500_592.jpg",
+      "verdict": "LIKELY_MANIPULATED",
+      "confidence": "MEDIUM",
+      "fused_score": 0.1934,
+      "trufor_override": false,
+      "localization_override": false,
+      "reenactment_flag": false,
+      "passed": true,
+      "latency_sec": 35.72
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "frontend_face_only_logic_fixed": true,
+  "backend_standalone_face_analysis_fixed": true,
+  "tests_passing": true
+}

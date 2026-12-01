@@ -1,0 +1,16 @@
+{
+  "ffpp_auc": 0.8588,
+  "df40_auc": 0.9144,
+  "df40_unseen_auc": 0.8964,
+  "meta_classifier_features_used": [
+    "cal_gend",
+    "cal_trufor",
+    "cal_xception_score",
+    "univfd_v2_score",
+    "efficientnet_score",
+    "wavelet_clip_score"
+  ],
+  "old_model_contribution_ffpp": 0.3251,
+  "new_model_contribution_df40": 0.5557,
+  "tests_passing": true
+}

@@ -1,0 +1,14 @@
+{
+  "benchmark_dataset": "Phase 41/42 Diagnostic Test Set (N=300)",
+  "baseline_threshold": 0.1776,
+  "candidate_threshold": 0.05,
+  "baseline_overall_accuracy": 0.7667,
+  "baseline_real_world_fpr": 0.1,
+  "baseline_compressed_accuracy": 0.7667,
+  "candidate_overall_accuracy": 0.7667,
+  "candidate_real_world_fpr": 0.1,
+  "candidate_compressed_accuracy": 0.7667,
+  "benchmark_regression_points": 0.0,
+  "regression_acceptable": false,
+  "verdict": "REJECTED_NO_IMPROVEMENT"
+}

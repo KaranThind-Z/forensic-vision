@@ -1,0 +1,123 @@
+{
+  "benchmark": "Phase 23 Resolution Robustness Sweep",
+  "timestamp": "2026-09-26 15:30:06",
+  "n_samples_per_resolution": 40,
+  "metrics_per_resolution": {
+    "720p": {
+      "test_name": "Resolution_720p",
+      "n_samples": 40,
+      "auc": 1.0,
+      "ci_95": [
+        1.0,
+        1.0
+      ],
+      "mean_authentic": 0.2558,
+      "mean_fake": 0.8726,
+      "separation": 0.6167,
+      "accuracy": 1.0,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.4492,
+      "null_control_runs": [
+        0.405,
+        0.45,
+        0.4925
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.7937,
+        "cal_trufor": 0.44,
+        "cal_xception_score": 0.995
+      },
+      "determinism_pass": true,
+      "re_audit_triggered": true
+    },
+    "480p": {
+      "test_name": "Resolution_480p",
+      "n_samples": 40,
+      "auc": 0.99,
+      "ci_95": [
+        0.9582,
+        1.0
+      ],
+      "mean_authentic": 0.2569,
+      "mean_fake": 0.8292,
+      "separation": 0.5723,
+      "accuracy": 0.9,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.5158,
+      "null_control_runs": [
+        0.6325,
+        0.35,
+        0.565
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.8,
+        "cal_trufor": 0.505,
+        "cal_xception_score": 0.98
+      },
+      "determinism_pass": true,
+      "re_audit_triggered": true
+    },
+    "360p": {
+      "test_name": "Resolution_360p",
+      "n_samples": 40,
+      "auc": 1.0,
+      "ci_95": [
+        1.0,
+        1.0
+      ],
+      "mean_authentic": 0.2685,
+      "mean_fake": 0.8347,
+      "separation": 0.5662,
+      "accuracy": 0.975,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.5267,
+      "null_control_runs": [
+        0.645,
+        0.36,
+        0.575
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.7812,
+        "cal_trufor": 0.545,
+        "cal_xception_score": 0.9925
+      },
+      "determinism_pass": true,
+      "re_audit_triggered": true
+    },
+    "240p": {
+      "test_name": "Resolution_240p",
+      "n_samples": 40,
+      "auc": 0.9925,
+      "ci_95": [
+        0.965,
+        1.0
+      ],
+      "mean_authentic": 0.319,
+      "mean_fake": 0.855,
+      "separation": 0.5361,
+      "accuracy": 0.95,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.4917,
+      "null_control_runs": [
+        0.6075,
+        0.3175,
+        0.55
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.8275,
+        "cal_trufor": 0.535,
+        "cal_xception_score": 0.9625
+      },
+      "determinism_pass": true,
+      "re_audit_triggered": true
+    }
+  },
+  "acceptance_criteria": {
+    "res720p_ge_85": true,
+    "res480p_ge_80": true,
+    "res360p_ge_75": true,
+    "res240p_ge_65": true,
+    "res360p_risk_floor_ge_70": true,
+    "overall_pass": true
+  }
+}

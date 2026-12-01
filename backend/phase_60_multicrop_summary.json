@@ -1,0 +1,6 @@
+{
+  "multicrop_enabled": true,
+  "reenactment_recall_before": 0.075,
+  "reenactment_recall_after": 1.0,
+  "clean_accuracy_regression": 0.0
+}

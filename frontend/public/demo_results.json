@@ -1,0 +1,2309 @@
+{
+  "ai_elephant": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Simplified 2-model fusion score: 0.6163 (Decision threshold: 0.5000).",
+    "metadata": {
+      "filename": "54ba73755c5b49e582dc23b3e4499b14_frame-25.png",
+      "file_size_bytes": 850660,
+      "media_type": "image",
+      "format": null,
+      "width": 848,
+      "height": 478,
+      "channels": 4,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 3888.88,
+        "brightness": 139.41,
+        "blur_score": 875.45,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null,
+        "unscannable_reason_code": null,
+        "compression_tier": "PRISTINE",
+        "estimated_jpeg_quality": 100
+      },
+      "preprocessed_resolution": "848x478"
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "elephant",
+        "class_id": 20,
+        "category": "animal",
+        "confidence": 0.9718,
+        "bbox": [
+          123.14,
+          105.44,
+          508.72,
+          430.5
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.9718
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 2,
+        "class_name": "elephant",
+        "class_id": 20,
+        "category": "animal",
+        "confidence": 0.9471,
+        "bbox": [
+          523.28,
+          162.76,
+          740.93,
+          312.84
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.9471
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 3,
+        "class_name": "laptop",
+        "class_id": 63,
+        "category": "object",
+        "confidence": 0.3337,
+        "bbox": [
+          787.37,
+          315.75,
+          847.61,
+          415.48
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.3337
+        },
+        "is_weak_detection": false
+      }
+    ],
+    "weak_detections": [
+      {
+        "id": 1,
+        "class_name": "elephant",
+        "class_id": 20,
+        "category": "animal",
+        "confidence": 0.1165,
+        "bbox": [
+          490.61,
+          170.41,
+          558.5,
+          267.47
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "tier": "weak",
+          "raw_confidence": 0.1165,
+          "multi_scale_1280": true
+        },
+        "is_weak_detection": true
+      }
+    ],
+    "faces": [],
+    "annotated_image_url": "/api/results/037da8771fdd_54ba73755c5b49e582dc23b3e4499b14_frame-25_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "EfficientNet-B2",
+      "model_version": "efficientnet_b2",
+      "classification": "LIKELY_AUTHENTIC",
+      "synthetic_probability": 0.0149,
+      "authentic_probability": 0.9851,
+      "raw_score": -4.136,
+      "confidence": 0.9851,
+      "reliability": "HIGH",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 480.31,
+      "notes": [
+        "Evaluated whole-image synthetic authenticity with efficientnet_b2.",
+        "Spatial-Frequency Fusion: 2D Haar Wavelet energy ratio=0.1958."
+      ],
+      "details": {
+        "backbone": "efficientnet_b2",
+        "device": "cpu",
+        "spatial_probability": 0.0157,
+        "wavelet_metrics": {
+          "hf_energy_l1": 0.011846,
+          "hf_energy_l2": 0.060492,
+          "energy_ratio": 0.1958,
+          "hf_std": 0.06017,
+          "frequency_anomaly_score": 0.0
+        },
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "forgery_detection_score": 0.5192,
+      "integrity_score": 0.5192,
+      "mean_manipulation_score": 0.078,
+      "max_manipulation_score": 0.9993,
+      "peak_local_evidence": null,
+      "reliability_score": 0.9442,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 2,
+          "bbox": [
+            121,
+            108,
+            353,
+            146
+          ],
+          "area_pixels": 27672,
+          "mean_manipulation_score": 0.9181,
+          "peak_manipulation_score": 0.9993,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 1.00."
+        },
+        {
+          "region_id": 1,
+          "bbox": [
+            709,
+            234,
+            26,
+            45
+          ],
+          "area_pixels": 573,
+          "mean_manipulation_score": 0.6577,
+          "peak_manipulation_score": 0.8994,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.90."
+        }
+      ],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "animal",
+          "class_name": "elephant",
+          "overlap_percentage": 22.45,
+          "overlap_area_pixels": 28087,
+          "local_evidence_level": "MODERATE",
+          "interpretation": "Forensic anomaly overlaps this detected animal (elephant #1) by 22.4% (28087 pixels)."
+        },
+        {
+          "subject_id": 2,
+          "category": "animal",
+          "class_name": "elephant",
+          "overlap_percentage": 1.93,
+          "overlap_area_pixels": 629,
+          "local_evidence_level": "LOW",
+          "interpretation": "Forensic anomaly overlaps this detected animal (elephant #2) by 1.9% (629 pixels)."
+        },
+        {
+          "subject_id": 3,
+          "category": "object",
+          "class_name": "laptop",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected object (laptop #3) by 0.0% (0 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/7e42824a3092/heatmap.png",
+        "overlay_url": "/api/results/forensic/7e42824a3092/overlay.png",
+        "mask_url": "/api/results/forensic/7e42824a3092/mask.png",
+        "reliability_url": "/api/results/forensic/7e42824a3092/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 3346.19,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 2 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.0780, Peak: 0.9993, Reliability: HIGH (0.9442)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          848,
+          478
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "frequency_forensics": null,
+    "temporal_forensics": null,
+    "tracks": null,
+    "assessment": {
+      "final_assessment": "LIKELY_MANIPULATED",
+      "confidence_level": "MEDIUM",
+      "agreement_state": "PARTIAL_AGREEMENT",
+      "decision_factors": [
+        {
+          "source": "GenD Gate",
+          "finding": "GenD vote suppressed (no face detected)",
+          "influence": "neutral"
+        },
+        {
+          "source": "UniVFD",
+          "finding": "UniVFD whole-image synthetic likelihood: 0.0149",
+          "influence": "negative"
+        },
+        {
+          "source": "GenD",
+          "finding": "GenD score: 0.0000 (vote suppressed by confidence gate)",
+          "influence": "neutral"
+        },
+        {
+          "source": "TruFor (Localization Only)",
+          "finding": "TruFor peak localization anomaly: 0.9993 (visualization only, no voting power)",
+          "influence": "neutral"
+        }
+      ],
+      "explanation": [
+        "Simplified 2-model fusion score: 0.6163 (Decision threshold: 0.5000).",
+        "Evaluated models: UniVFD (0.0149) and GenD (2.972920798427481e-10, suppressed).",
+        "Final assessment classified as LIKELY_MANIPULATED with MEDIUM confidence.",
+        "GenD vote suppressed (no face detected)"
+      ],
+      "global_evidence": {
+        "synthetic_score": 0.0149,
+        "classification": "LIKELY_AUTHENTIC",
+        "strength": "NONE",
+        "reliability": "HIGH",
+        "available": true
+      },
+      "local_evidence": {
+        "forgery_detection_score": 0.5192,
+        "integrity_score": 0.5192,
+        "peak_local_evidence": 0.9993,
+        "mean_local_evidence": 0.078,
+        "suspicious_pixel_coverage": 5.65,
+        "suspicious_region_count": 2,
+        "strength": "STRONG_LOCAL_ANOMALY",
+        "reliability": "HIGH",
+        "available": true
+      },
+      "frequency_evidence": {
+        "frequency_score": null,
+        "calibrated_score": null,
+        "grid_artifact_detected": false,
+        "spectral_bands": null,
+        "strength": "NONE",
+        "reliability": "LOW",
+        "available": false
+      },
+      "temporal_evidence": null,
+      "subject_evidence": {
+        "subject_count": 3,
+        "subject_types": [
+          "animal",
+          "object"
+        ],
+        "detection_confidence_mean": 0.751,
+        "face_visibility_count": 0,
+        "anomaly_overlap_count": 2,
+        "track_persistence_summary": null
+      },
+      "quality": {
+        "scannable": true,
+        "resolution": "848x478",
+        "blur": 875.5,
+        "brightness": 139.4,
+        "information_content": true,
+        "valid_frame_ratio": 1.0,
+        "status": "GOOD",
+        "compression_tier": "PRISTINE",
+        "compression_profile": {
+          "univfd": 0.5,
+          "gend": 0.5
+        }
+      },
+      "warnings": [],
+      "limitations": [
+        "Automated forensic analysis provides probabilistic evidence and cannot establish authenticity or manipulation with absolute certainty.",
+        "TruFor noise localization is utilized strictly for spatial artifact visualization, not binary voting."
+      ],
+      "artifact_urls": {
+        "heatmap": "/api/results/forensic/7e42824a3092/heatmap.png",
+        "overlay": "/api/results/forensic/7e42824a3092/overlay.png",
+        "mask": "/api/results/forensic/7e42824a3092/mask.png",
+        "reliability": "/api/results/forensic/7e42824a3092/reliability.png"
+      },
+      "fusion_mode": "simple_average_univfd_gend",
+      "meta_fusion_version": null,
+      "meta_classifier_version": null,
+      "meta_fusion_confidence": 0.6163,
+      "top_3_feature_contributions": [
+        {
+          "feature": "univfd_score",
+          "importance": 0.5,
+          "value": 0.0149
+        },
+        {
+          "feature": "gend_score",
+          "importance": 0.0,
+          "value": 2.972920798427481e-10
+        }
+      ],
+      "detector_contributions": {
+        "learned_fusion_head": 1.0
+      },
+      "ood_status": "normal",
+      "ood_distance": 0.0,
+      "ood_threshold": null,
+      "ood_trigger": false,
+      "ood_override_applied": false,
+      "ood_override_reason": null,
+      "localization_override_applied": false,
+      "localization_override_details": null,
+      "trufor_safety_override_applied": false,
+      "global_authentic_veto_applied": false,
+      "global_authentic_veto_details": null,
+      "manipulated_objects": [
+        {
+          "id": 1,
+          "label": "elephant",
+          "bbox": [
+            123,
+            105,
+            509,
+            430
+          ],
+          "confidence": 0.9718,
+          "manipulation_coverage": 0.1866,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "animal",
+            "face_detected": null,
+            "coverage_percent": 18.7
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 2,
+          "label": "elephant",
+          "bbox": [
+            523,
+            163,
+            741,
+            313
+          ],
+          "confidence": 0.9471,
+          "manipulation_coverage": 0.0269,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "animal",
+            "face_detected": null,
+            "coverage_percent": 2.7
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 3,
+          "label": "laptop",
+          "bbox": [
+            787,
+            316,
+            848,
+            415
+          ],
+          "confidence": 0.3337,
+          "manipulation_coverage": 0.0045,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "object",
+            "face_detected": null,
+            "coverage_percent": 0.4
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 1.5%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 0.0149,
+        "details": {
+          "model": "EfficientNet-B2",
+          "reliability": "HIGH"
+        }
+      },
+      {
+        "module": "GenD Deepfake Detector",
+        "description": "GenD deepfake likelihood: 0.0%, verdict: LIKELY_AUTHENTIC",
+        "severity": "info",
+        "score": 2.972920798427481e-10,
+        "details": {
+          "model": "GenD (CLIP ViT-L/14)"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 2 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9993,
+        "details": {
+          "regions_count": 2
+        }
+      }
+    ],
+    "processing_time_ms": 23721.18,
+    "preprocessed_resolution": "848x478",
+    "gradcam_url": null,
+    "localization_mask_url": null,
+    "manipulated_objects": [
+      {
+        "id": 1,
+        "label": "elephant",
+        "bbox": [
+          123,
+          105,
+          509,
+          430
+        ],
+        "confidence": 0.9718,
+        "manipulation_coverage": 0.1866,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "animal",
+          "face_detected": null,
+          "coverage_percent": 18.7
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 2,
+        "label": "elephant",
+        "bbox": [
+          523,
+          163,
+          741,
+          313
+        ],
+        "confidence": 0.9471,
+        "manipulation_coverage": 0.0269,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "animal",
+          "face_detected": null,
+          "coverage_percent": 2.7
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 3,
+        "label": "laptop",
+        "bbox": [
+          787,
+          316,
+          848,
+          415
+        ],
+        "confidence": 0.3337,
+        "manipulation_coverage": 0.0045,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "object",
+          "face_detected": null,
+          "coverage_percent": 0.4
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      }
+    ],
+    "detector_contributions": {
+      "learned_fusion_head": 1.0
+    },
+    "fusion_mode": "simple_average_univfd_gend",
+    "meta_classifier_version": null,
+    "ood_status": "normal",
+    "ood_distance": 0.0,
+    "ood_threshold": null,
+    "ood_trigger": false,
+    "ood_override_applied": false,
+    "ood_override_reason": null,
+    "localization_override_applied": false,
+    "localization_override_details": null,
+    "trufor_safety_override_applied": false,
+    "global_authentic_veto_applied": false,
+    "global_authentic_veto_details": null,
+    "unscannable_reason_code": null
+  },
+  "real_webcam": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_AUTHENTIC",
+    "message": "Simplified 2-model fusion score: 0.2018 (Decision threshold: 0.5000).",
+    "metadata": {
+      "filename": "26fa261aa0e54e579e198ef994ba732f_WIN_20260728_11_20_18_Pro.jpg",
+      "file_size_bytes": 171571,
+      "media_type": "image",
+      "format": null,
+      "width": 1280,
+      "height": 720,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 4352.78,
+        "brightness": 132.23,
+        "blur_score": 128.28,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null,
+        "unscannable_reason_code": null,
+        "compression_tier": "PRISTINE",
+        "estimated_jpeg_quality": 90
+      },
+      "preprocessed_resolution": "1024x576"
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.9547,
+        "bbox": [
+          915.06,
+          24.86,
+          1278.55,
+          716.48
+        ],
+        "face_detected": true,
+        "associated_face_id": 2,
+        "attributes": {
+          "raw_confidence": 0.9547
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 2,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.9426,
+        "bbox": [
+          14.37,
+          301.93,
+          566.33,
+          716.86
+        ],
+        "face_detected": true,
+        "associated_face_id": 1,
+        "attributes": {
+          "raw_confidence": 0.9426
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 3,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.8452,
+        "bbox": [
+          833.15,
+          432.95,
+          897.8,
+          506.85
+        ],
+        "face_detected": true,
+        "associated_face_id": 3,
+        "attributes": {
+          "raw_confidence": 0.8452
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 4,
+        "class_name": "tv",
+        "class_id": 62,
+        "category": "object",
+        "confidence": 0.5928,
+        "bbox": [
+          734.86,
+          505.54,
+          952.07,
+          667.75
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.5928
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 5,
+        "class_name": "couch",
+        "class_id": 57,
+        "category": "object",
+        "confidence": 0.4268,
+        "bbox": [
+          0.32,
+          573.45,
+          228.11,
+          714.94
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.4268
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 6,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.3574,
+        "bbox": [
+          960.96,
+          468.67,
+          1012.0,
+          510.59
+        ],
+        "face_detected": false,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.3574
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 7,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.2007,
+        "bbox": [
+          960.86,
+          468.6,
+          1025.11,
+          515.92
+        ],
+        "face_detected": false,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.2007
+        },
+        "is_weak_detection": false
+      },
+      {
+        "id": 8,
+        "class_name": "tv",
+        "class_id": 62,
+        "category": "object",
+        "confidence": 0.1609,
+        "bbox": [
+          735.02,
+          499.45,
+          979.61,
+          710.67
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "raw_confidence": 0.1609
+        },
+        "is_weak_detection": false
+      }
+    ],
+    "weak_detections": [
+      {
+        "id": 1,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.138,
+        "bbox": [
+          961.06,
+          468.74,
+          1027.7,
+          541.35
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "tier": "weak",
+          "raw_confidence": 0.138
+        },
+        "is_weak_detection": true
+      },
+      {
+        "id": 2,
+        "class_name": "tv",
+        "class_id": 62,
+        "category": "object",
+        "confidence": 0.1234,
+        "bbox": [
+          572.04,
+          497.45,
+          720.17,
+          711.39
+        ],
+        "face_detected": null,
+        "associated_face_id": null,
+        "attributes": {
+          "tier": "weak",
+          "raw_confidence": 0.1234
+        },
+        "is_weak_detection": true
+      }
+    ],
+    "faces": [
+      {
+        "face_id": 1,
+        "confidence": 0.857,
+        "bbox": [
+          349.34,
+          388.05,
+          491.2,
+          567.24
+        ],
+        "approximate_age": 39.6,
+        "age_confidence": 0.95,
+        "appearance_based_gender_estimate": "Male (Appearance-based)",
+        "gender_confidence": 0.9826,
+        "gender_abstention": false,
+        "gender_ensemble_agreement": true,
+        "associated_person_id": 2,
+        "face_quality": 0.857,
+        "is_fallback": false,
+        "landmarks": [
+          [
+            391.8061828613281,
+            448.11785888671875
+          ],
+          [
+            459.3935546875,
+            446.7516784667969
+          ],
+          [
+            429.50909423828125,
+            492.368896484375
+          ],
+          [
+            399.0165710449219,
+            521.539794921875
+          ],
+          [
+            450.810302734375,
+            520.50048828125
+          ]
+        ],
+        "multicrop_scores": {
+          "full": 0.0001,
+          "mouth": 0.7307,
+          "eyes": 0.0,
+          "max": 0.7307,
+          "score": 0.7307,
+          "delta": 0.7307,
+          "localized_reenactment": 1.0,
+          "flag": "Localized facial reenactment detected."
+        },
+        "localized_reenactment": true,
+        "attributes": {
+          "has_landmarks": true,
+          "landmark_count": 5,
+          "landmarks": [
+            [
+              391.8061828613281,
+              448.11785888671875
+            ],
+            [
+              459.3935546875,
+              446.7516784667969
+            ],
+            [
+              429.50909423828125,
+              492.368896484375
+            ],
+            [
+              399.0165710449219,
+              521.539794921875
+            ],
+            [
+              450.810302734375,
+              520.50048828125
+            ]
+          ],
+          "primary_gender": "Male",
+          "primary_gender_conf": 0.99,
+          "secondary_gender": "Male",
+          "secondary_gender_conf": 0.9751
+        }
+      },
+      {
+        "face_id": 2,
+        "confidence": 0.7736,
+        "bbox": [
+          1053.13,
+          124.18,
+          1322.35,
+          435.66
+        ],
+        "approximate_age": 44.2,
+        "age_confidence": 0.95,
+        "appearance_based_gender_estimate": "Male (Appearance-based)",
+        "gender_confidence": 0.9252,
+        "gender_abstention": false,
+        "gender_ensemble_agreement": true,
+        "associated_person_id": 1,
+        "face_quality": 0.7736,
+        "is_fallback": false,
+        "landmarks": [
+          [
+            1112.189208984375,
+            258.49456787109375
+          ],
+          [
+            1237.166748046875,
+            243.46600341796875
+          ],
+          [
+            1174.7056884765625,
+            314.8996887207031
+          ],
+          [
+            1138.971923828125,
+            370.5461730957031
+          ],
+          [
+            1243.5244140625,
+            358.4652099609375
+          ]
+        ],
+        "multicrop_scores": {
+          "full": 0.0023,
+          "mouth": 0.1158,
+          "eyes": 0.5147,
+          "max": 0.5147,
+          "score": 0.5147,
+          "delta": 0.5124,
+          "localized_reenactment": 1.0,
+          "flag": "Localized facial reenactment detected."
+        },
+        "localized_reenactment": true,
+        "attributes": {
+          "has_landmarks": true,
+          "landmark_count": 5,
+          "landmarks": [
+            [
+              1112.189208984375,
+              258.49456787109375
+            ],
+            [
+              1237.166748046875,
+              243.46600341796875
+            ],
+            [
+              1174.7056884765625,
+              314.8996887207031
+            ],
+            [
+              1138.971923828125,
+              370.5461730957031
+            ],
+            [
+              1243.5244140625,
+              358.4652099609375
+            ]
+          ],
+          "primary_gender": "Male",
+          "primary_gender_conf": 0.88,
+          "secondary_gender": "Male",
+          "secondary_gender_conf": 0.9705
+        }
+      },
+      {
+        "face_id": 3,
+        "confidence": 0.5932,
+        "bbox": [
+          868.25,
+          451.17,
+          892.62,
+          480.17
+        ],
+        "approximate_age": 29.2,
+        "age_confidence": 0.67,
+        "appearance_based_gender_estimate": "Demographics suppressed (low confidence)",
+        "gender_confidence": 0.1293,
+        "gender_abstention": true,
+        "gender_ensemble_agreement": false,
+        "associated_person_id": 3,
+        "face_quality": 0.5932,
+        "is_fallback": false,
+        "landmarks": [
+          [
+            882.9812622070312,
+            461.42529296875
+          ],
+          [
+            890.14599609375,
+            461.90057373046875
+          ],
+          [
+            889.3024291992188,
+            468.40447998046875
+          ],
+          [
+            882.015625,
+            473.4444274902344
+          ],
+          [
+            886.8552856445312,
+            474.0752868652344
+          ]
+        ],
+        "multicrop_scores": {
+          "full": 1.0,
+          "mouth": 1.0,
+          "eyes": 0.0074,
+          "max": 1.0,
+          "score": 1.0,
+          "delta": 0.0,
+          "localized_reenactment": 0.0,
+          "flag": null
+        },
+        "localized_reenactment": false,
+        "attributes": {
+          "has_landmarks": true,
+          "landmark_count": 5,
+          "landmarks": [
+            [
+              882.9812622070312,
+              461.42529296875
+            ],
+            [
+              890.14599609375,
+              461.90057373046875
+            ],
+            [
+              889.3024291992188,
+              468.40447998046875
+            ],
+            [
+              882.015625,
+              473.4444274902344
+            ],
+            [
+              886.8552856445312,
+              474.0752868652344
+            ]
+          ],
+          "primary_gender": "Female",
+          "primary_gender_conf": 0.75,
+          "secondary_gender": "Male",
+          "secondary_gender_conf": 0.8793
+        }
+      }
+    ],
+    "annotated_image_url": "/api/results/3244ea4e5709_26fa261aa0e54e579e198ef994ba732f_WIN_20260728_11_20_18_Pro_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "EfficientNet-B2",
+      "model_version": "efficientnet_b2",
+      "classification": "INDETERMINATE",
+      "synthetic_probability": 0.4892,
+      "authentic_probability": 0.5108,
+      "raw_score": 0.1747,
+      "confidence": 0.5108,
+      "reliability": "LOW",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 114.79,
+      "notes": [
+        "Evaluated whole-image synthetic authenticity with efficientnet_b2.",
+        "Spatial-Frequency Fusion: 2D Haar Wavelet energy ratio=0.119.",
+        "Forensic detector did not produce sufficiently strong evidence to exceed decision thresholds."
+      ],
+      "details": {
+        "backbone": "efficientnet_b2",
+        "device": "cpu",
+        "spatial_probability": 0.5436,
+        "wavelet_metrics": {
+          "hf_energy_l1": 0.004628,
+          "hf_energy_l2": 0.038884,
+          "energy_ratio": 0.119,
+          "hf_std": 0.035598,
+          "frequency_anomaly_score": 0.0
+        },
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "forgery_detection_score": 0.0818,
+      "integrity_score": 0.0818,
+      "mean_manipulation_score": 0.0461,
+      "max_manipulation_score": 0.266,
+      "peak_local_evidence": null,
+      "reliability_score": 0.8609,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "person",
+          "class_name": "person",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected person (person #1) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 2,
+          "category": "person",
+          "class_name": "person",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected person (person #2) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 3,
+          "category": "person",
+          "class_name": "person",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected person (person #3) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 4,
+          "category": "object",
+          "class_name": "tv",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected object (tv #4) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 5,
+          "category": "object",
+          "class_name": "couch",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected object (couch #5) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 6,
+          "category": "person",
+          "class_name": "person",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected person (person #6) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 7,
+          "category": "person",
+          "class_name": "person",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected person (person #7) by 0.0% (0 pixels)."
+        },
+        {
+          "subject_id": 8,
+          "category": "object",
+          "class_name": "tv",
+          "overlap_percentage": 0.0,
+          "overlap_area_pixels": 0,
+          "local_evidence_level": "NONE",
+          "interpretation": "Forensic anomaly overlaps this detected object (tv #8) by 0.0% (0 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/e0526b49d202/heatmap.png",
+        "overlay_url": "/api/results/forensic/e0526b49d202/overlay.png",
+        "mask_url": "/api/results/forensic/e0526b49d202/mask.png",
+        "reliability_url": "/api/results/forensic/e0526b49d202/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 5602.12,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 0 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.0461, Peak: 0.2660, Reliability: HIGH (0.8609)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          1024,
+          576
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "frequency_forensics": null,
+    "temporal_forensics": null,
+    "tracks": null,
+    "assessment": {
+      "final_assessment": "LIKELY_AUTHENTIC",
+      "confidence_level": "MEDIUM",
+      "agreement_state": "STRONG_AGREEMENT",
+      "decision_factors": [
+        {
+          "source": "UniVFD",
+          "finding": "UniVFD whole-image synthetic likelihood: 0.4892",
+          "influence": "negative"
+        },
+        {
+          "source": "GenD",
+          "finding": "GenD deepfake detection score: 1.0000 (damping factor: 0.5 applied for small face in wide shot)",
+          "influence": "positive"
+        },
+        {
+          "source": "TruFor (Localization Only)",
+          "finding": "TruFor peak localization anomaly: 0.2660 (visualization only, no voting power)",
+          "influence": "neutral"
+        },
+        {
+          "source": "Multi-Crop Facial Forensics",
+          "finding": "Localized facial reenactment detected.",
+          "influence": "positive"
+        }
+      ],
+      "explanation": [
+        "Simplified 2-model fusion score: 0.2018 (Decision threshold: 0.5000).",
+        "Evaluated models: UniVFD (0.4892) and GenD (1.0, damped (0.5)).",
+        "Final assessment classified as LIKELY_AUTHENTIC with MEDIUM confidence.",
+        "Localized facial reenactment detected.",
+        "GenD vote retained with 0.5 damping factor (wide shot confident face: 9.1% area, confidence 0.86 >= 0.70)"
+      ],
+      "global_evidence": {
+        "synthetic_score": 0.4892,
+        "classification": "INDETERMINATE",
+        "strength": "WEAK",
+        "reliability": "LOW",
+        "available": true
+      },
+      "local_evidence": {
+        "forgery_detection_score": 0.0818,
+        "integrity_score": 0.0818,
+        "peak_local_evidence": 0.266,
+        "mean_local_evidence": 0.0461,
+        "suspicious_pixel_coverage": 0.0,
+        "suspicious_region_count": 0,
+        "strength": "NO_LOCAL_ANOMALY",
+        "reliability": "HIGH",
+        "available": true
+      },
+      "frequency_evidence": {
+        "frequency_score": null,
+        "calibrated_score": null,
+        "grid_artifact_detected": false,
+        "spectral_bands": null,
+        "strength": "NONE",
+        "reliability": "LOW",
+        "available": false
+      },
+      "temporal_evidence": null,
+      "subject_evidence": {
+        "subject_count": 8,
+        "subject_types": [
+          "object",
+          "person"
+        ],
+        "detection_confidence_mean": 0.56,
+        "face_visibility_count": 3,
+        "anomaly_overlap_count": 0,
+        "track_persistence_summary": null
+      },
+      "quality": {
+        "scannable": true,
+        "resolution": "1280x720",
+        "blur": 128.3,
+        "brightness": 132.2,
+        "information_content": true,
+        "valid_frame_ratio": 1.0,
+        "status": "GOOD",
+        "compression_tier": "PRISTINE",
+        "compression_profile": {
+          "univfd": 0.5,
+          "gend": 0.5
+        }
+      },
+      "warnings": [],
+      "limitations": [
+        "Automated forensic analysis provides probabilistic evidence and cannot establish authenticity or manipulation with absolute certainty.",
+        "TruFor noise localization is utilized strictly for spatial artifact visualization, not binary voting."
+      ],
+      "artifact_urls": {
+        "heatmap": "/api/results/forensic/e0526b49d202/heatmap.png",
+        "overlay": "/api/results/forensic/e0526b49d202/overlay.png",
+        "mask": "/api/results/forensic/e0526b49d202/mask.png",
+        "reliability": "/api/results/forensic/e0526b49d202/reliability.png",
+        "gradcam": "/api/results/forensic/e0526b49d202/gradcam.png"
+      },
+      "fusion_mode": "simple_average_univfd_gend",
+      "meta_fusion_version": null,
+      "meta_classifier_version": null,
+      "meta_fusion_confidence": 0.2018,
+      "top_3_feature_contributions": [
+        {
+          "feature": "univfd_score",
+          "importance": 0.5,
+          "value": 0.4892
+        },
+        {
+          "feature": "gend_score",
+          "importance": 0.5,
+          "value": 1.0
+        }
+      ],
+      "detector_contributions": {
+        "learned_fusion_head": 1.0
+      },
+      "ood_status": "normal",
+      "ood_distance": 0.0,
+      "ood_threshold": null,
+      "ood_trigger": false,
+      "ood_override_applied": false,
+      "ood_override_reason": null,
+      "localization_override_applied": false,
+      "localization_override_details": null,
+      "trufor_safety_override_applied": false,
+      "global_authentic_veto_applied": true,
+      "global_authentic_veto_details": "Global Authentic Veto: Global detector (0.4892 < 0.55) authenticates pristine media, vetoing uncentered/wide-shot GenD spike (1.0000).",
+      "manipulated_objects": [
+        {
+          "id": 1,
+          "label": "person",
+          "bbox": [
+            915,
+            25,
+            1279,
+            716
+          ],
+          "confidence": 0.9547,
+          "manipulation_coverage": 0.1914,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "person",
+            "face_detected": true,
+            "coverage_percent": 19.1
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 2,
+          "label": "person",
+          "bbox": [
+            14,
+            302,
+            566,
+            717
+          ],
+          "confidence": 0.9426,
+          "manipulation_coverage": 0.1307,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "person",
+            "face_detected": true,
+            "coverage_percent": 13.1
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 3,
+          "label": "person",
+          "bbox": [
+            833,
+            433,
+            898,
+            507
+          ],
+          "confidence": 0.8452,
+          "manipulation_coverage": 0.2524,
+          "status": "POSSIBLY MANIPULATED",
+          "attributes": {
+            "category": "person",
+            "face_detected": true,
+            "coverage_percent": 25.2
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 4,
+          "label": "tv",
+          "bbox": [
+            735,
+            506,
+            952,
+            668
+          ],
+          "confidence": 0.5928,
+          "manipulation_coverage": 0.1066,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "object",
+            "face_detected": null,
+            "coverage_percent": 10.7
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 5,
+          "label": "couch",
+          "bbox": [
+            0,
+            573,
+            228,
+            715
+          ],
+          "confidence": 0.4268,
+          "manipulation_coverage": 0.1623,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "object",
+            "face_detected": null,
+            "coverage_percent": 16.2
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 6,
+          "label": "person",
+          "bbox": [
+            961,
+            469,
+            1012,
+            511
+          ],
+          "confidence": 0.3574,
+          "manipulation_coverage": 0.1244,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "person",
+            "face_detected": false,
+            "coverage_percent": 12.4
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 7,
+          "label": "person",
+          "bbox": [
+            961,
+            469,
+            1025,
+            516
+          ],
+          "confidence": 0.2007,
+          "manipulation_coverage": 0.1138,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "person",
+            "face_detected": false,
+            "coverage_percent": 11.4
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": 8,
+          "label": "tv",
+          "bbox": [
+            735,
+            499,
+            980,
+            711
+          ],
+          "confidence": 0.1609,
+          "manipulation_coverage": 0.1194,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "object",
+            "face_detected": null,
+            "coverage_percent": 11.9
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": null,
+          "label": "Face #1",
+          "bbox": [
+            349,
+            388,
+            491,
+            567
+          ],
+          "confidence": 0.857,
+          "manipulation_coverage": 0.1851,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "face",
+            "associated_person_id": 2,
+            "gender": "Male (Appearance-based)",
+            "age": 39.6,
+            "coverage_percent": 18.5
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": null,
+          "label": "Face #2",
+          "bbox": [
+            1053,
+            124,
+            1322,
+            436
+          ],
+          "confidence": 0.7736,
+          "manipulation_coverage": 0.2912,
+          "status": "POSSIBLY MANIPULATED",
+          "attributes": {
+            "category": "face",
+            "associated_person_id": 1,
+            "gender": "Male (Appearance-based)",
+            "age": 44.2,
+            "coverage_percent": 29.1
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": null,
+          "label": "Face #3",
+          "bbox": [
+            868,
+            451,
+            893,
+            480
+          ],
+          "confidence": 0.5932,
+          "manipulation_coverage": 0.23,
+          "status": "POSSIBLY MANIPULATED",
+          "attributes": {
+            "category": "face",
+            "associated_person_id": 3,
+            "gender": "Demographics suppressed (low confidence)",
+            "age": 29.2,
+            "coverage_percent": 23.0
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "module": "Multi-Crop Facial Forensics",
+        "description": "Localized facial reenactment detected across anatomical sub-regions (eyes/mouth).",
+        "severity": "warning",
+        "score": 1.0,
+        "details": {
+          "flag": "Localized facial reenactment detected.",
+          "multicrop_enabled": true
+        }
+      },
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 48.9%, verdict: INDETERMINATE",
+        "severity": "info",
+        "score": 0.4892,
+        "details": {
+          "model": "EfficientNet-B2",
+          "reliability": "LOW"
+        }
+      },
+      {
+        "module": "GenD Deepfake Detector",
+        "description": "GenD deepfake likelihood: 100.0%, verdict: LIKELY_MANIPULATED",
+        "severity": "warning",
+        "score": 1.0,
+        "details": {
+          "model": "GenD (CLIP ViT-L/14)"
+        }
+      }
+    ],
+    "processing_time_ms": 25245.9,
+    "preprocessed_resolution": "1024x576",
+    "gradcam_url": "/api/results/forensic/e0526b49d202/gradcam.png",
+    "localization_mask_url": "/api/results/forensic/e0526b49d202/localization_mask.png",
+    "manipulated_objects": [
+      {
+        "id": 1,
+        "label": "person",
+        "bbox": [
+          915,
+          25,
+          1279,
+          716
+        ],
+        "confidence": 0.9547,
+        "manipulation_coverage": 0.1914,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "person",
+          "face_detected": true,
+          "coverage_percent": 19.1
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 2,
+        "label": "person",
+        "bbox": [
+          14,
+          302,
+          566,
+          717
+        ],
+        "confidence": 0.9426,
+        "manipulation_coverage": 0.1307,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "person",
+          "face_detected": true,
+          "coverage_percent": 13.1
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 3,
+        "label": "person",
+        "bbox": [
+          833,
+          433,
+          898,
+          507
+        ],
+        "confidence": 0.8452,
+        "manipulation_coverage": 0.2524,
+        "status": "POSSIBLY MANIPULATED",
+        "attributes": {
+          "category": "person",
+          "face_detected": true,
+          "coverage_percent": 25.2
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 4,
+        "label": "tv",
+        "bbox": [
+          735,
+          506,
+          952,
+          668
+        ],
+        "confidence": 0.5928,
+        "manipulation_coverage": 0.1066,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "object",
+          "face_detected": null,
+          "coverage_percent": 10.7
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 5,
+        "label": "couch",
+        "bbox": [
+          0,
+          573,
+          228,
+          715
+        ],
+        "confidence": 0.4268,
+        "manipulation_coverage": 0.1623,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "object",
+          "face_detected": null,
+          "coverage_percent": 16.2
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 6,
+        "label": "person",
+        "bbox": [
+          961,
+          469,
+          1012,
+          511
+        ],
+        "confidence": 0.3574,
+        "manipulation_coverage": 0.1244,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "person",
+          "face_detected": false,
+          "coverage_percent": 12.4
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 7,
+        "label": "person",
+        "bbox": [
+          961,
+          469,
+          1025,
+          516
+        ],
+        "confidence": 0.2007,
+        "manipulation_coverage": 0.1138,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "person",
+          "face_detected": false,
+          "coverage_percent": 11.4
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": 8,
+        "label": "tv",
+        "bbox": [
+          735,
+          499,
+          980,
+          711
+        ],
+        "confidence": 0.1609,
+        "manipulation_coverage": 0.1194,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "object",
+          "face_detected": null,
+          "coverage_percent": 11.9
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": null,
+        "label": "Face #1",
+        "bbox": [
+          349,
+          388,
+          491,
+          567
+        ],
+        "confidence": 0.857,
+        "manipulation_coverage": 0.1851,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "face",
+          "associated_person_id": 2,
+          "gender": "Male (Appearance-based)",
+          "age": 39.6,
+          "coverage_percent": 18.5
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": null,
+        "label": "Face #2",
+        "bbox": [
+          1053,
+          124,
+          1322,
+          436
+        ],
+        "confidence": 0.7736,
+        "manipulation_coverage": 0.2912,
+        "status": "POSSIBLY MANIPULATED",
+        "attributes": {
+          "category": "face",
+          "associated_person_id": 1,
+          "gender": "Male (Appearance-based)",
+          "age": 44.2,
+          "coverage_percent": 29.1
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": null,
+        "label": "Face #3",
+        "bbox": [
+          868,
+          451,
+          893,
+          480
+        ],
+        "confidence": 0.5932,
+        "manipulation_coverage": 0.23,
+        "status": "POSSIBLY MANIPULATED",
+        "attributes": {
+          "category": "face",
+          "associated_person_id": 3,
+          "gender": "Demographics suppressed (low confidence)",
+          "age": 29.2,
+          "coverage_percent": 23.0
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      }
+    ],
+    "detector_contributions": {
+      "learned_fusion_head": 1.0
+    },
+    "fusion_mode": "simple_average_univfd_gend",
+    "meta_classifier_version": null,
+    "ood_status": "normal",
+    "ood_distance": 0.0,
+    "ood_threshold": null,
+    "ood_trigger": false,
+    "ood_override_applied": false,
+    "ood_override_reason": null,
+    "localization_override_applied": false,
+    "localization_override_details": null,
+    "trufor_safety_override_applied": false,
+    "global_authentic_veto_applied": false,
+    "global_authentic_veto_details": null,
+    "unscannable_reason_code": null
+  },
+  "deepfake": {
+    "status": "success",
+    "media_type": "image",
+    "scannable": true,
+    "classification": "LIKELY_MANIPULATED",
+    "message": "Simplified 2-model fusion score: 0.8530 (Decision threshold: 0.5000).",
+    "metadata": {
+      "filename": "284b377ca19f479d8c89e0201f0fc18e_003_000_frame_000151.jpg",
+      "file_size_bytes": 46475,
+      "media_type": "image",
+      "format": null,
+      "width": 640,
+      "height": 480,
+      "channels": 3,
+      "fps": null,
+      "frame_count": null,
+      "duration_seconds": null,
+      "codec": null,
+      "quality_metrics": {
+        "variance": 1792.03,
+        "brightness": 74.37,
+        "blur_score": 114.12,
+        "is_effectively_black": false,
+        "is_effectively_white": false,
+        "has_meaningful_content": true,
+        "unscannable_reason": null,
+        "unscannable_reason_code": null,
+        "compression_tier": "PRISTINE",
+        "estimated_jpeg_quality": 95
+      },
+      "preprocessed_resolution": "640x480"
+    },
+    "detections": [
+      {
+        "id": 1,
+        "class_name": "person",
+        "class_id": 0,
+        "category": "person",
+        "confidence": 0.9626,
+        "bbox": [
+          124.75,
+          37.96,
+          506.57,
+          478.77
+        ],
+        "face_detected": true,
+        "associated_face_id": 1,
+        "attributes": {
+          "raw_confidence": 0.9626
+        },
+        "is_weak_detection": false
+      }
+    ],
+    "weak_detections": [],
+    "faces": [
+      {
+        "face_id": 1,
+        "confidence": 0.8865,
+        "bbox": [
+          251.79,
+          54.63,
+          348.6,
+          196.91
+        ],
+        "approximate_age": 22.0,
+        "age_confidence": 0.95,
+        "appearance_based_gender_estimate": "Male (Appearance-based)",
+        "gender_confidence": 0.94,
+        "gender_abstention": false,
+        "gender_ensemble_agreement": true,
+        "associated_person_id": 1,
+        "face_quality": 0.8865,
+        "is_fallback": false,
+        "landmarks": [
+          [
+            279.96368408203125,
+            124.08296203613281
+          ],
+          [
+            319.52276611328125,
+            120.1736068725586
+          ],
+          [
+            302.003173828125,
+            145.89535522460938
+          ],
+          [
+            290.20977783203125,
+            168.8397216796875
+          ],
+          [
+            318.84906005859375,
+            165.02752685546875
+          ]
+        ],
+        "multicrop_scores": {
+          "full": 1.0,
+          "mouth": 1.0,
+          "eyes": 1.0,
+          "max": 1.0,
+          "score": 1.0,
+          "delta": 0.0,
+          "localized_reenactment": 0.0,
+          "flag": null
+        },
+        "localized_reenactment": false,
+        "attributes": {
+          "has_landmarks": true,
+          "landmark_count": 5,
+          "landmarks": [
+            [
+              279.96368408203125,
+              124.08296203613281
+            ],
+            [
+              319.52276611328125,
+              120.1736068725586
+            ],
+            [
+              302.003173828125,
+              145.89535522460938
+            ],
+            [
+              290.20977783203125,
+              168.8397216796875
+            ],
+            [
+              318.84906005859375,
+              165.02752685546875
+            ]
+          ],
+          "primary_gender": "Male",
+          "primary_gender_conf": 0.9,
+          "secondary_gender": "Male",
+          "secondary_gender_conf": 0.9801
+        }
+      }
+    ],
+    "annotated_image_url": "/api/results/ebc66477a09c_284b377ca19f479d8c89e0201f0fc18e_003_000_frame_000151_annotated.jpg",
+    "video_frames": null,
+    "forensics": {
+      "available": true,
+      "model_name": "EfficientNet-B2",
+      "model_version": "efficientnet_b2",
+      "classification": "LIKELY_AI_GENERATED",
+      "synthetic_probability": 0.8996,
+      "authentic_probability": 0.1004,
+      "raw_score": 7.7755,
+      "confidence": 0.8996,
+      "reliability": "HIGH",
+      "scope": "WHOLE_IMAGE",
+      "processing_time_ms": 49.95,
+      "notes": [
+        "Evaluated whole-image synthetic authenticity with efficientnet_b2.",
+        "Spatial-Frequency Fusion: 2D Haar Wavelet energy ratio=0.0761."
+      ],
+      "details": {
+        "backbone": "efficientnet_b2",
+        "device": "cpu",
+        "spatial_probability": 0.9996,
+        "wavelet_metrics": {
+          "hf_energy_l1": 0.002166,
+          "hf_energy_l2": 0.028457,
+          "energy_ratio": 0.0761,
+          "hf_std": 0.025052,
+          "frequency_anomaly_score": 0.0
+        },
+        "high_threshold": 0.65,
+        "low_threshold": 0.35
+      }
+    },
+    "local_forensics": {
+      "available": true,
+      "status": "SUCCESS",
+      "model_name": "TruFor",
+      "model_version": "CVPR2023",
+      "forgery_detection_score": 0.4619,
+      "integrity_score": 0.4619,
+      "mean_manipulation_score": 0.3349,
+      "max_manipulation_score": 0.9849,
+      "peak_local_evidence": null,
+      "reliability_score": 0.7623,
+      "reliability_tier": "HIGH",
+      "suspicious_regions": [
+        {
+          "region_id": 1,
+          "bbox": [
+            124,
+            36,
+            381,
+            444
+          ],
+          "area_pixels": 107081,
+          "mean_manipulation_score": 0.8368,
+          "peak_manipulation_score": 0.9849,
+          "evidence_level": "HIGH",
+          "notes": "Contiguous anomaly component with peak evidence 0.98."
+        }
+      ],
+      "subject_associations": [
+        {
+          "subject_id": 1,
+          "category": "person",
+          "class_name": "person",
+          "overlap_percentage": 63.9,
+          "overlap_area_pixels": 107639,
+          "local_evidence_level": "HIGH",
+          "interpretation": "Forensic anomaly overlaps this detected person (person #1) by 63.9% (107639 pixels)."
+        }
+      ],
+      "artifacts": {
+        "heatmap_url": "/api/results/forensic/dbe68758019f/heatmap.png",
+        "overlay_url": "/api/results/forensic/dbe68758019f/overlay.png",
+        "mask_url": "/api/results/forensic/dbe68758019f/mask.png",
+        "reliability_url": "/api/results/forensic/dbe68758019f/reliability.png"
+      },
+      "scope": "LOCAL_MANIPULATION_LOCALIZATION",
+      "processing_time_ms": 2437.42,
+      "notes": [
+        "Evaluated pixel-level manipulation evidence using TruFor.",
+        "Extracted 1 suspicious forensic region(s).",
+        "Mean manipulation evidence: 0.3349, Peak: 0.9849, Reliability: HIGH (0.7623)."
+      ],
+      "details": {
+        "anomaly_threshold": 0.5,
+        "min_region_area": 150,
+        "original_dimensions": [
+          640,
+          480
+        ],
+        "artifacts_saved": true
+      }
+    },
+    "frequency_forensics": null,
+    "temporal_forensics": null,
+    "tracks": null,
+    "assessment": {
+      "final_assessment": "LIKELY_MANIPULATED",
+      "confidence_level": "HIGH",
+      "agreement_state": "STRONG_AGREEMENT",
+      "decision_factors": [
+        {
+          "source": "UniVFD",
+          "finding": "UniVFD whole-image synthetic likelihood: 0.8996",
+          "influence": "positive"
+        },
+        {
+          "source": "GenD",
+          "finding": "GenD deepfake detection score: 1.0000 (damping factor: 0.5 applied for small face in wide shot)",
+          "influence": "positive"
+        },
+        {
+          "source": "TruFor (Localization Only)",
+          "finding": "TruFor peak localization anomaly: 0.9849 (visualization only, no voting power)",
+          "influence": "neutral"
+        }
+      ],
+      "explanation": [
+        "Simplified 2-model fusion score: 0.8530 (Decision threshold: 0.5000).",
+        "Evaluated models: UniVFD (0.8996) and GenD (1.0, damped (0.5)).",
+        "Final assessment classified as LIKELY_MANIPULATED with HIGH confidence.",
+        "GenD vote retained with 0.5 damping factor (wide shot confident face: 4.5% area, confidence 0.89 >= 0.70)"
+      ],
+      "global_evidence": {
+        "synthetic_score": 0.8996,
+        "classification": "LIKELY_AI_GENERATED",
+        "strength": "STRONG",
+        "reliability": "HIGH",
+        "available": true
+      },
+      "local_evidence": {
+        "forgery_detection_score": 0.4619,
+        "integrity_score": 0.4619,
+        "peak_local_evidence": 0.9849,
+        "mean_local_evidence": 0.3349,
+        "suspicious_pixel_coverage": 21.42,
+        "suspicious_region_count": 1,
+        "strength": "STRONG_LOCAL_ANOMALY",
+        "reliability": "HIGH",
+        "available": true
+      },
+      "frequency_evidence": {
+        "frequency_score": null,
+        "calibrated_score": null,
+        "grid_artifact_detected": false,
+        "spectral_bands": null,
+        "strength": "NONE",
+        "reliability": "LOW",
+        "available": false
+      },
+      "temporal_evidence": null,
+      "subject_evidence": {
+        "subject_count": 1,
+        "subject_types": [
+          "person"
+        ],
+        "detection_confidence_mean": 0.963,
+        "face_visibility_count": 1,
+        "anomaly_overlap_count": 1,
+        "track_persistence_summary": null
+      },
+      "quality": {
+        "scannable": true,
+        "resolution": "640x480",
+        "blur": 114.1,
+        "brightness": 74.4,
+        "information_content": true,
+        "valid_frame_ratio": 1.0,
+        "status": "GOOD",
+        "compression_tier": "PRISTINE",
+        "compression_profile": {
+          "univfd": 0.5,
+          "gend": 0.5
+        }
+      },
+      "warnings": [],
+      "limitations": [
+        "Automated forensic analysis provides probabilistic evidence and cannot establish authenticity or manipulation with absolute certainty.",
+        "TruFor noise localization is utilized strictly for spatial artifact visualization, not binary voting."
+      ],
+      "artifact_urls": {
+        "heatmap": "/api/results/forensic/dbe68758019f/heatmap.png",
+        "overlay": "/api/results/forensic/dbe68758019f/overlay.png",
+        "mask": "/api/results/forensic/dbe68758019f/mask.png",
+        "reliability": "/api/results/forensic/dbe68758019f/reliability.png",
+        "gradcam": "/api/results/forensic/dbe68758019f/gradcam.png"
+      },
+      "fusion_mode": "simple_average_univfd_gend",
+      "meta_fusion_version": null,
+      "meta_classifier_version": null,
+      "meta_fusion_confidence": 0.853,
+      "top_3_feature_contributions": [
+        {
+          "feature": "univfd_score",
+          "importance": 0.5,
+          "value": 0.8996
+        },
+        {
+          "feature": "gend_score",
+          "importance": 0.5,
+          "value": 1.0
+        }
+      ],
+      "detector_contributions": {
+        "learned_fusion_head": 1.0
+      },
+      "ood_status": "normal",
+      "ood_distance": 0.0,
+      "ood_threshold": null,
+      "ood_trigger": false,
+      "ood_override_applied": false,
+      "ood_override_reason": null,
+      "localization_override_applied": false,
+      "localization_override_details": null,
+      "trufor_safety_override_applied": false,
+      "global_authentic_veto_applied": false,
+      "global_authentic_veto_details": null,
+      "manipulated_objects": [
+        {
+          "id": 1,
+          "label": "person",
+          "bbox": [
+            125,
+            38,
+            507,
+            479
+          ],
+          "confidence": 0.9626,
+          "manipulation_coverage": 0.1172,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "person",
+            "face_detected": true,
+            "coverage_percent": 11.7
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        },
+        {
+          "id": null,
+          "label": "Face #1",
+          "bbox": [
+            252,
+            55,
+            349,
+            197
+          ],
+          "confidence": 0.8865,
+          "manipulation_coverage": 0.0781,
+          "status": "NO EVIDENCE OF MANIPULATION",
+          "attributes": {
+            "category": "face",
+            "associated_person_id": 1,
+            "gender": "Male (Appearance-based)",
+            "age": 22.0,
+            "coverage_percent": 7.8
+          },
+          "frames_with_high_coverage": null,
+          "mean_coverage": null
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "module": "Global Forensics (UnivFD)",
+        "description": "Whole-image synthetic likelihood: 90.0%, verdict: LIKELY_AI_GENERATED",
+        "severity": "warning",
+        "score": 0.8996,
+        "details": {
+          "model": "EfficientNet-B2",
+          "reliability": "HIGH"
+        }
+      },
+      {
+        "module": "GenD Deepfake Detector",
+        "description": "GenD deepfake likelihood: 100.0%, verdict: LIKELY_MANIPULATED",
+        "severity": "warning",
+        "score": 1.0,
+        "details": {
+          "model": "GenD (CLIP ViT-L/14)"
+        }
+      },
+      {
+        "module": "Local Forensics (TruFor)",
+        "description": "Detected 1 high-evidence suspicious manipulation region(s).",
+        "severity": "anomalous",
+        "score": 0.9849,
+        "details": {
+          "regions_count": 1
+        }
+      }
+    ],
+    "processing_time_ms": 8002.47,
+    "preprocessed_resolution": "640x480",
+    "gradcam_url": "/api/results/forensic/dbe68758019f/gradcam.png",
+    "localization_mask_url": "/api/results/forensic/dbe68758019f/localization_mask.png",
+    "manipulated_objects": [
+      {
+        "id": 1,
+        "label": "person",
+        "bbox": [
+          125,
+          38,
+          507,
+          479
+        ],
+        "confidence": 0.9626,
+        "manipulation_coverage": 0.1172,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "person",
+          "face_detected": true,
+          "coverage_percent": 11.7
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      },
+      {
+        "id": null,
+        "label": "Face #1",
+        "bbox": [
+          252,
+          55,
+          349,
+          197
+        ],
+        "confidence": 0.8865,
+        "manipulation_coverage": 0.0781,
+        "status": "NO EVIDENCE OF MANIPULATION",
+        "attributes": {
+          "category": "face",
+          "associated_person_id": 1,
+          "gender": "Male (Appearance-based)",
+          "age": 22.0,
+          "coverage_percent": 7.8
+        },
+        "frames_with_high_coverage": null,
+        "mean_coverage": null
+      }
+    ],
+    "detector_contributions": {
+      "learned_fusion_head": 1.0
+    },
+    "fusion_mode": "simple_average_univfd_gend",
+    "meta_classifier_version": null,
+    "ood_status": "normal",
+    "ood_distance": 0.0,
+    "ood_threshold": null,
+    "ood_trigger": false,
+    "ood_override_applied": false,
+    "ood_override_reason": null,
+    "localization_override_applied": false,
+    "localization_override_details": null,
+    "trufor_safety_override_applied": false,
+    "global_authentic_veto_applied": false,
+    "global_authentic_veto_details": null,
+    "unscannable_reason_code": null
+  }
+}

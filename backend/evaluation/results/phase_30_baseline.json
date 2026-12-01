@@ -1,0 +1,30 @@
+{
+  "phase": "30_lora_finetuning",
+  "preconditions_status": "PASS",
+  "production_fusion_mode": "learned_meta_v3_with_ood_gating",
+  "base_model_path": "E:\\Uni,DF\\forensic-vision\\models\\forensic\\xception_ffpp_c23.pth",
+  "base_model_sha256": "dd61186f9ac8e99aae85982cae338b555dfaeef042f6b699e5a55cae3998ba47",
+  "test_suite_passing": 283,
+  "production_benchmarks": {
+    "ffpp_c23_heldout_auc": 0.8981,
+    "ffpp_c23_heldout_ci_95": [
+      0.8524,
+      0.9438
+    ],
+    "celebdf_v2_auc": 0.8365,
+    "celebdf_v2_ci_95": [
+      0.7804,
+      0.8926
+    ],
+    "stylegan_ood_auc": 0.632,
+    "stylegan_ood_ci_95": [
+      0.512,
+      0.752
+    ]
+  },
+  "target_benchmarks": {
+    "ffpp_c23_heldout_auc_gate": ">= 0.8800",
+    "celebdf_v2_auc_gate": ">= 0.8200",
+    "stylegan_ood_auc_target": ">= 0.8500"
+  }
+}

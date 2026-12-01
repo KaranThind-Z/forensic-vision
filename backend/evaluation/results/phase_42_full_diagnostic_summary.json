@@ -1,0 +1,65 @@
+{
+  "output_prefix": "phase_42_full_diagnostic",
+  "n_samples": 500,
+  "threshold": 0.1776,
+  "accuracy": 0.71,
+  "accuracy_95_ci": [
+    0.672,
+    0.748
+  ],
+  "roc_auc": 0.8025,
+  "roc_auc_95_ci": [
+    0.7638,
+    0.8394
+  ],
+  "f1": 0.6771,
+  "f1_95_ci": [
+    0.6261,
+    0.7238
+  ],
+  "overall_fpr": 0.0978,
+  "real_world_fpr": 0.3,
+  "real_world_fp_count": 15,
+  "confusion_matrix": {
+    "tp": 152,
+    "fp": 22,
+    "tn": 203,
+    "fn": 123
+  },
+  "null_control": {
+    "null_roc_auc": 0.5136,
+    "null_accuracy": 0.47
+  },
+  "per_domain_stats": {
+    "FFPP_Heldout": {
+      "n_samples": 250,
+      "correct": 184,
+      "accuracy": 0.736,
+      "failure_rate": 0.264
+    },
+    "DF40_Modern_AI": {
+      "n_samples": 100,
+      "correct": 71,
+      "accuracy": 0.71,
+      "failure_rate": 0.29
+    },
+    "StyleGAN_OOD": {
+      "n_samples": 50,
+      "correct": 39,
+      "accuracy": 0.78,
+      "failure_rate": 0.22
+    },
+    "RealWorld_Photos": {
+      "n_samples": 50,
+      "correct": 35,
+      "accuracy": 0.7,
+      "failure_rate": 0.3
+    },
+    "SocialMedia_Compressed": {
+      "n_samples": 50,
+      "correct": 26,
+      "accuracy": 0.52,
+      "failure_rate": 0.48
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "error_boundary_added": true,
+  "api_error_handling_fixed": true,
+  "null_checks_added": true,
+  "frontend_build_clean": true,
+  "bug_reproduced": true,
+  "bug_fixed": true
+}

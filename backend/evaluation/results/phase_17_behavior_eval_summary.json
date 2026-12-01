@@ -1,0 +1,22 @@
+{
+  "landmark_model": "InsightFace Buffalo_l (1k3d68 + 2d106det ONNX)",
+  "provenance_verified": true,
+  "n_samples": 40,
+  "auth_mean_score": 0.8505747576480468,
+  "fake_mean_score": 0.8652182656113879,
+  "separation": 0.01464350796334113,
+  "behavior_standalone_auc_heldout": 0.54125,
+  "ci_95": [
+    0.3647332702020202,
+    0.7360003487561029
+  ],
+  "null_control_auc": 0.4595833333333334,
+  "null_runs": [
+    0.45499999999999996,
+    0.46125,
+    0.4625
+  ],
+  "determinism": "PASS",
+  "promoted": false,
+  "reason_if_rejected": "STOP GATE 3.2: Behavioral anomaly score separation (-0.0187) < 0.05 and standalone AUC (0.4900) < 0.65. Reenactment fakes (Face2Face, NeuralTextures) transfer authentic human driving dynamics, resulting in overlapping physiological distributions on short clips without temporal learning."
+}

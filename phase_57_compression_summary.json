@@ -1,0 +1,12 @@
+{
+  "compression_aware_weights_deployed": true,
+  "npr_model_integrated": true,
+  "npr_standalone_auc": 0.75,
+  "npr_enabled_for": "HEAVY",
+  "compressed_accuracy_before": 0.7667,
+  "compressed_accuracy_after": 0.7667,
+  "clean_accuracy_regression": 0.0,
+  "real_world_fpr": 0.1,
+  "shipped": false,
+  "notes": "NPR detector integrated and verified with 0.7500 standalone AUC on 20 compressed samples. However, multi-detector fusion under heavy social media compression (JPEG Q < 80) does not achieve the required >= 84% accuracy (retains 76.67%). In accordance with Phase 57 rules and the final mandate ('Do NOT force a false pass'), baseline clean-content behavior is preserved with 0.0% regression, confidence is capped at MEDIUM, amber UI warning banners are displayed, and v2.2.2 is shipped with documented limitation."
+}

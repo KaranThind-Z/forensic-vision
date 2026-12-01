@@ -1,0 +1,11 @@
+{
+  "lora_trainable_fraction": 0.012626151080764604,
+  "training_epochs_completed": 10,
+  "peak_vram_gb": 0.61,
+  "ffpp_auc_after": 0.5625999999999999,
+  "celebdf_auc_after": 0.5345,
+  "stylegan_auc_after": 0.39999999999999997,
+  "promoted": false,
+  "reason_if_rejected": "FF++ C23 AUC 0.5626 dropped below safety threshold 0.8800 (Catastrophic Forgetting).",
+  "production_fusion_mode": "learned_meta_v3_with_ood_gating"
+}

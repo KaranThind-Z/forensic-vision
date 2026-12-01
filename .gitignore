@@ -1,0 +1,102 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# Uploads & Temporary Results
+uploads/images/*
+uploads/videos/*
+uploads/temporary/*
+!uploads/images/.gitkeep
+!uploads/videos/.gitkeep
+!uploads/temporary/.gitkeep
+results/*
+!results/.gitkeep
+smoke_test_valid.mp4
+
+# Runtime Monitoring Data & Scratch
+backend/monitoring/
+!backend/monitoring/.gitkeep
+backend/scratch/
+backend/evaluation/scratch/
+scratch/
+
+# Office Temp Lock Files & Logs
+~$*
+*.tmp
+*.bak
+*.log
+
+# Large Model Weights, Checkpoints & Archives (>50-100 MB excluded)
+*.pt
+*.pth
+*.pth.tar
+*.onnx
+*.safetensors
+*.ckpt
+*.h5
+*.zip
+*.tar.gz
+*.7z
+models/yolo/*.pt
+models/yolo/*.onnx
+backend/models/yolo/*.pt
+backend/models/yolo/*.onnx
+models/insightface/*
+models/forensic/*
+backend/models/forensic/*
+models/temporal/*
+backend/evaluation/zero_training_detectors/checkpoints/*
+!models/yolo/.gitkeep
+!models/insightface/.gitkeep
+!models/forensic/.gitkeep
+!backend/models/forensic/.gitkeep
+!models/temporal/.gitkeep
+
+# Environment, Secrets & Credentials
+.env
+.env.*
+*.env
+!.env.example
+!backend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Evaluation & Private Datasets
+data/
+backend/data/
+
+# Unrelated Academic Assistant Report Scripts
+backend/scripts/academic_report_builder/
+backend/scripts/generate_academic_assistant_report.py
+backend/evaluation/scripts/check_academic_pages.ps1
+backend/evaluation/scripts/inspect_p8_9.ps1
+backend/evaluation/scripts/inspect_pages.ps1
+backend/evaluation/scripts/inspect_sections.ps1
+backend/evaluation/scripts/open_word.ps1

@@ -1,0 +1,123 @@
+{
+  "candidates": [
+    {
+      "model_name": "LogisticRegression",
+      "mean_auc": 0.7859,
+      "std_auc": 0.0347,
+      "outer_aucs": [
+        0.7615,
+        0.8423,
+        0.7431,
+        0.8046,
+        0.7777
+      ],
+      "outer_best_params": [
+        {
+          "C": 1.0
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 1.0
+        },
+        {
+          "C": 0.01
+        }
+      ],
+      "is_stable": true
+    },
+    {
+      "model_name": "GradientBoosting",
+      "mean_auc": 0.7871,
+      "std_auc": 0.0304,
+      "outer_aucs": [
+        0.7786,
+        0.8266,
+        0.737,
+        0.8091,
+        0.784
+      ],
+      "outer_best_params": [
+        {
+          "learning_rate": 0.1,
+          "max_depth": 2,
+          "n_estimators": 50
+        },
+        {
+          "learning_rate": 0.1,
+          "max_depth": 2,
+          "n_estimators": 50
+        },
+        {
+          "learning_rate": 0.05,
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "learning_rate": 0.1,
+          "max_depth": 1,
+          "n_estimators": 50
+        },
+        {
+          "learning_rate": 0.1,
+          "max_depth": 1,
+          "n_estimators": 100
+        }
+      ],
+      "is_stable": true
+    },
+    {
+      "model_name": "RandomForest",
+      "mean_auc": 0.7822,
+      "std_auc": 0.0317,
+      "outer_aucs": [
+        0.7537,
+        0.8204,
+        0.7457,
+        0.8186,
+        0.7727
+      ],
+      "outer_best_params": [
+        {
+          "max_depth": 2,
+          "n_estimators": 50
+        },
+        {
+          "max_depth": 3,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        }
+      ],
+      "is_stable": true
+    }
+  ],
+  "selected_model": "GradientBoosting",
+  "selected_cv_auc": 0.7871,
+  "selected_cv_std": 0.0304,
+  "final_hyperparameters": {
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "n_estimators": 100
+  },
+  "feature_importances": {
+    "cal_gend": 0.8546,
+    "cal_trufor": 0.1454
+  },
+  "validation_auc": 0.7716,
+  "decision_threshold": 0.555
+}

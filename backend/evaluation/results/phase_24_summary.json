@@ -1,0 +1,20 @@
+{
+  "image_latency_p95_before_sec": 23.53,
+  "image_latency_p95_after_sec": 6.578,
+  "ffpp_auc_after": 0.8981,
+  "celebdf_auc_after": 0.8365,
+  "auc_regression_pts": 0.0,
+  "stress_test_status": "PASS",
+  "production_verdict": "READY",
+  "preprocessing_max_dim": 1024,
+  "video_latency_p95_sec": 22.528,
+  "peak_vram_gb": 0.0,
+  "peak_ram_gb": 2.65,
+  "ffpp_ci_95": [0.8533, 0.9429],
+  "celebdf_ci_95": [0.7804, 0.8926],
+  "null_controls": {
+    "ffpp_mean_auc": 0.5363,
+    "celebdf_mean_auc": 0.5374
+  },
+  "determinism": "PASS"
+}

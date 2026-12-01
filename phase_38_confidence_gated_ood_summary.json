@@ -1,0 +1,7 @@
+{
+  "confidence_gated_override_deployed": true,
+  "authentic_webcam_verdict": "LIKELY_AUTHENTIC",
+  "df40_auc": 0.9144,
+  "ffpp_auc": 0.8588,
+  "tests_passing": true
+}

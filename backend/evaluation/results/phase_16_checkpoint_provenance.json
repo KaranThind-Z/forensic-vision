@@ -1,0 +1,14 @@
+{
+  "target_model": "F3-Net (Qian et al., ECCV 2020) / SPSL (Liu et al., CVPR 2021)",
+  "official_sources_searched": [
+    "https://github.com/jinyuanqi/F3-Net (Non-existent repository)",
+    "https://github.com/yyk-wew/F3Net (No weights released; author confirmed unavailability in issues)",
+    "https://github.com/Leminhbinh0209/F3Net (Unofficial community reproduction; no weights)",
+    "https://github.com/SCLBD/DeepfakeBench (Framework codebase; requires user-side training on FF++)",
+    "https://huggingface.co/models (No official author-published F3-Net or SPSL .pth checkpoint with published hash)"
+  ],
+  "download_date": "2026-09-19",
+  "status": "BLOCKED_UNAVAILABLE",
+  "verified_against_published": false,
+  "reason": "Official authors (Qian et al. ECCV 2020, Liu et al. CVPR 2021) did not release official pretrained .pth checkpoints with verifiable cryptographic SHA-256 signatures. In accordance with Phase 16 hard rules, simulation and random weight initialization are strictly prohibited."
+}

@@ -1,0 +1,7 @@
+{
+  "top_k_mean_applied": true,
+  "gend_suppression_relaxed_for_video": true,
+  "deepfake_videos_correct": 4,
+  "real_videos_correct": 5,
+  "benchmark_accuracy_after": 75.33
+}

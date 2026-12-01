@@ -1,0 +1,11 @@
+{
+  "trufor_fix_applied": true,
+  "aggregation_changed_to_mean": true,
+  "persistence_gate_added": true,
+  "ood_escalation_in_video": true,
+  "real_videos_correct": 1,
+  "fake_videos_correct": 3,
+  "real_images_correct": 5,
+  "phase41_accuracy": 0.82,
+  "phase41_fpr": 0.10
+}

@@ -1,0 +1,7 @@
+{
+  "localization_override_deployed": true,
+  "new_ood_threshold": 48.0,
+  "authentic_webcam_verdict": "LIKELY_AUTHENTIC",
+  "ai_image_verdict": "LIKELY_MANIPULATED",
+  "tests_passing": true
+}

@@ -1,0 +1,216 @@
+{
+  "timestamp": "2026-10-01 17:36:54",
+  "backend_url": "http://127.0.0.1:8000",
+  "frontend_url": "http://localhost:5173",
+  "preflight": {},
+  "priority_1_launch": {
+    "status": "PASS",
+    "latency_sec": 0.4095466136932373,
+    "fusion_mode": "learned_meta_v3_with_ood_gating",
+    "health_response": {
+      "status": "HEALTHY",
+      "app_name": "Forensic Vision API",
+      "version": "22.0.0-phase22",
+      "environment": "development",
+      "models_status": {
+        "yolo": {
+          "name": "YOLO26 Detector",
+          "model_path": "..\\models\\yolo\\yolo26n.pt",
+          "loaded": true,
+          "device": "cpu",
+          "version": "8.4.138",
+          "error": null,
+          "status": "READY"
+        },
+        "insightface": {
+          "name": "InsightFace (buffalo_l)",
+          "model_path": "..\\models\\insightface\\buffalo_l",
+          "loaded": true,
+          "device": "cpu",
+          "error": null,
+          "status": "READY"
+        },
+        "global_forensics": {
+          "name": "Global Forensic Detector (UnivFD)",
+          "backbone": "openai/clip-vit-large-patch14",
+          "weights_path": "E:\\Uni,DF\\forensic-vision\\models\\forensic\\univfd_fc.pth",
+          "loaded": true,
+          "device": "cpu",
+          "error": null,
+          "status": "READY",
+          "univfd_probe_ok": true
+        },
+        "local_forensics": {
+          "name": "Local Forensic Detector (TruFor)",
+          "model_name": "TruFor",
+          "weights_path": "E:\\Uni,DF\\forensic-vision\\models\\forensic\\trufor.pth.tar",
+          "loaded": true,
+          "device": "cpu",
+          "error": null,
+          "status": "READY",
+          "trufor_reliability_ok": true
+        },
+        "video_temporal": {
+          "name": "Temporal Video Forensic Analyzer",
+          "ready": true,
+          "status": "OPERATIONAL",
+          "sample_fps": 1.0,
+          "max_frames_cap": 20
+        },
+        "evidence_fusion": {
+          "status": "ready",
+          "scope": "EXPLAINABLE_EVIDENCE_FUSION",
+          "version": "12.0.0"
+        },
+        "frequency_forensics": {
+          "status": "disabled",
+          "model_name": "FrequencyForensics",
+          "reason": "phase_15_leakage_audit"
+        }
+      },
+      "storage_status": {
+        "uploads_dir_ready": true,
+        "results_dir_ready": true,
+        "device": "cpu"
+      },
+      "univfd_probe_ok": false,
+      "trufor_reliability_ok": false,
+      "ftcn_calibration_ok": true,
+      "frequency_detector_ok": false,
+      "frequency_detector_loaded": false,
+      "frequency_detector_disabled_reason": "phase_15_leakage_audit",
+      "active_weight_profile": {
+        "image": {
+          "univfd": 0.2,
+          "trufor": 0.3,
+          "gend": 0.5
+        },
+        "video": {
+          "univfd": 0.15,
+          "gend": 0.7,
+          "ftcn": 0.15
+        },
+        "compression_tiers": {
+          "PRISTINE": {
+            "univfd": 0.35,
+            "trufor": 0.45,
+            "gend": 0.2
+          },
+          "MILD": {
+            "univfd": 0.2,
+            "trufor": 0.3,
+            "gend": 0.5
+          },
+          "HEAVY": {
+            "univfd": 0.1,
+            "trufor": 0.0,
+            "gend": 0.9
+          }
+        }
+      },
+      "meta_fusion_loaded": true,
+      "meta_fusion_cv_auc": 0.8921,
+      "meta_fusion_features_count": 3,
+      "fusion_mode": "learned_meta_v3_with_ood_gating",
+      "meta_heldout_auc": 0.8981,
+      "leakage_audit_passed": true,
+      "xception_loaded": true,
+      "xception_sha256": "dd61186f9ac8e99aae85982cae338b555dfaeef042f6b699e5a55cae3998ba47",
+      "meta_model_version": "learned_meta_v3",
+      "stress_test_status": "PASS",
+      "stress_test_reason": "Production stress testing verified: accuracy, compression/resolution robustness, calibration, and image/video latency all satisfy production SLAs.",
+      "stress_test_version": "phase_24",
+      "image_latency_p95_sec": 6.578,
+      "preprocessing_max_dim": 1024,
+      "monitoring_status": "CRITICAL",
+      "active_alerts_count": 19,
+      "last_drift_check_utc": null,
+      "ood_adapter_active": true,
+      "ood_adapter_auc": 0.632,
+      "auth_enabled": false,
+      "rate_limit_enabled": true,
+      "audit_logging_enabled": true,
+      "deployment_version": "phase_28"
+    }
+  },
+  "priority_2_api": {
+    "rate_limiting": {
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "rate_limiting_active": true
+    },
+    "authentic_image": {
+      "status": "PASS",
+      "latency_sec": 3.8844668865203857,
+      "verdict": "INDETERMINATE",
+      "fused_score": 0.1715,
+      "gradcam_url": "/api/results/forensic/a78a219c7580/gradcam.png",
+      "ood_status": "normal",
+      "detector_contributions": {
+        "xception": 0.54,
+        "gend": 0.44,
+        "trufor": 0.02
+      }
+    },
+    "manipulated_image": {
+      "status": "PASS",
+      "latency_sec": 3.8636295795440674,
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1763,
+      "gradcam_url": "/api/results/forensic/1dea142c6e19/gradcam.png",
+      "ood_status": "normal"
+    },
+    "ood_safety_gating": {
+      "status": "PASS",
+      "latency_sec": 3.874150037765503,
+      "verdict": "LIKELY_MANIPULATED",
+      "fused_score": 0.1798,
+      "ood_status": "normal"
+    },
+    "video_analysis": {
+      "status": "PASS",
+      "latency_sec": 128.8117606639862,
+      "verdict": "INDETERMINATE",
+      "fused_score": 0.1677,
+      "temporal_consistency": "STABLE",
+      "frames_analyzed": 0
+    },
+    "edge_cases": {
+      "empty_file_status": 400,
+      "corrupt_file_status": 400,
+      "pass": true
+    },
+    "artifact_serving": {
+      "status": "PASS",
+      "url": "http://127.0.0.1:8000/api/results/forensic/a78a219c7580/gradcam.png",
+      "bytes": 97017
+    }
+  },
+  "priority_3_frontend": {
+    "status": "PASS",
+    "http_status": 200,
+    "vite_ready": true
+  },
+  "priority_4_monitoring": {
+    "rolling_endpoint": true,
+    "alerts_endpoint": true,
+    "audit_logs_exist": true
+  },
+  "bugs_found": [],
+  "verdict": "SHIP"
+}

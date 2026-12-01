@@ -1,0 +1,374 @@
+{
+  "timestamp": "2026-09-13T12:25:54.220395",
+  "manifest_info": {
+    "name": "FaceForensics++ C23 20-Sample Benchmark Pilot Manifest",
+    "version": "1.0.0"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "total_entries": 20,
+    "errors": [],
+    "warnings": [],
+    "duplicate_sample_ids": [],
+    "duplicate_file_paths": [],
+    "missing_files": [],
+    "hash_collisions": [],
+    "prohibited_fields_detected": [],
+    "empty_manifest_status": null,
+    "dataset_breakdown": {
+      "FaceForensics++": 20
+    },
+    "ground_truth_breakdown": {
+      "AUTHENTIC": 10,
+      "MANIPULATED": 10
+    },
+    "media_type_breakdown": {
+      "video": 20
+    }
+  },
+  "total_samples": 20,
+  "valid_samples": 20,
+  "has_valid_data": true,
+  "status": "COMPLETED",
+  "dataset_breakdown": {
+    "ground_truth": {
+      "AUTHENTIC": 10,
+      "MANIPULATED": 10
+    },
+    "media_type": {
+      "video": 20
+    }
+  },
+  "multiclass_metrics": {
+    "total_samples": 20,
+    "overall_accuracy": 0.5,
+    "macro_f1": 0.3333,
+    "weighted_f1": 0.3333,
+    "per_class_metrics": {
+      "AUTHENTIC": {
+        "class_name": "AUTHENTIC",
+        "support": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0
+      },
+      "MANIPULATED": {
+        "class_name": "MANIPULATED",
+        "support": 10,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1_score": 0.6667
+      },
+      "AI_GENERATED": {
+        "class_name": "AI_GENERATED",
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0
+      }
+    },
+    "indeterminate_count": 0,
+    "unscannable_count": 0
+  },
+  "binary_metrics": {
+    "task_name": "Overall Authenticity Detection",
+    "total_samples": 20,
+    "tp": 10,
+    "fp": 10,
+    "tn": 0,
+    "fn": 0,
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "specificity": 0.0,
+    "f1_score": 0.6667,
+    "false_positive_rate": 1.0,
+    "false_negative_rate": 0.0,
+    "roc_auc": null,
+    "pr_auc": null
+  },
+  "confusion_matrix": {
+    "labels": [
+      "AUTHENTIC",
+      "MANIPULATED",
+      "AI_GENERATED",
+      "INDETERMINATE",
+      "UNSCANNABLE",
+      "ERROR"
+    ],
+    "matrix": {
+      "AUTHENTIC": {
+        "AUTHENTIC": 0,
+        "MANIPULATED": 10,
+        "AI_GENERATED": 0,
+        "INDETERMINATE": 0,
+        "UNSCANNABLE": 0,
+        "ERROR": 0
+      },
+      "MANIPULATED": {
+        "AUTHENTIC": 0,
+        "MANIPULATED": 10,
+        "AI_GENERATED": 0,
+        "INDETERMINATE": 0,
+        "UNSCANNABLE": 0,
+        "ERROR": 0
+      },
+      "AI_GENERATED": {
+        "AUTHENTIC": 0,
+        "MANIPULATED": 0,
+        "AI_GENERATED": 0,
+        "INDETERMINATE": 0,
+        "UNSCANNABLE": 0,
+        "ERROR": 0
+      }
+    },
+    "total_samples": 20
+  },
+  "confusion_matrix_markdown": "### \ud83d\udd32 Multi-Class Confusion Matrix\n*Total Evaluated Samples: 20*\n\n| Ground Truth \\ Predicted | AUTHENTIC | MANIPULATED | AI_GENERATED | INDETERMINATE | UNSCANNABLE | ERROR | Total Support |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **AUTHENTIC** | 0 | 10 | 0 | 0 | 0 | 0 | **10** |\n| **MANIPULATED** | 0 | 10 | 0 | 0 | 0 | 0 | **10** |\n| **AI_GENERATED** | 0 | 0 | 0 | 0 | 0 | 0 | **0** |",
+  "model_isolation": {
+    "UnivFD Global Alone": {
+      "task_name": "UnivFD Global Synthetic Detection",
+      "total_samples": 20,
+      "tp": 0,
+      "fp": 0,
+      "tn": 20,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "roc_auc": null,
+      "pr_auc": null
+    },
+    "TruFor Local Alone": {
+      "task_name": "TruFor Local Manipulation Detection",
+      "total_samples": 20,
+      "tp": 10,
+      "fp": 10,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.6667,
+      "false_positive_rate": 1.0,
+      "false_negative_rate": 0.0,
+      "roc_auc": 0.69,
+      "pr_auc": 0.6007
+    },
+    "Final Fusion System": {
+      "task_name": "Overall Authenticity Detection",
+      "total_samples": 20,
+      "tp": 10,
+      "fp": 10,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.6667,
+      "false_positive_rate": 1.0,
+      "false_negative_rate": 0.0,
+      "roc_auc": null,
+      "pr_auc": null
+    }
+  },
+  "confidence_tiers": [
+    {
+      "confidence_tier": "HIGH",
+      "sample_count": 19,
+      "correct_count": 10,
+      "incorrect_count": 9,
+      "indeterminate_count": 0,
+      "empirical_accuracy": 0.5263
+    },
+    {
+      "confidence_tier": "MEDIUM",
+      "sample_count": 1,
+      "correct_count": 0,
+      "incorrect_count": 1,
+      "indeterminate_count": 0,
+      "empirical_accuracy": 0.0
+    }
+  ],
+  "failure_summary": {
+    "MECH_EDGE_TEXTURE_FALSE_ALARM": 10
+  },
+  "failure_cases": [
+    {
+      "sample_id": "FFPP_C23_ORIG_000",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2807,
+      "trufor_forgery_score": 0.5818,
+      "trufor_peak_evidence": 0.9963,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 12.33,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "640x480"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_001",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2655,
+      "trufor_forgery_score": 0.5692,
+      "trufor_peak_evidence": 0.9999,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 52.5,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "1280x720"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_002",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2556,
+      "trufor_forgery_score": 0.5559,
+      "trufor_peak_evidence": 0.9979,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 17.91,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "1280x720"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_003",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2726,
+      "trufor_forgery_score": 0.9228,
+      "trufor_peak_evidence": 0.9962,
+      "trufor_reliability": "MEDIUM",
+      "subject_overlap_pct": 67.11,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "640x480"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_004",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2849,
+      "trufor_forgery_score": 0.3948,
+      "trufor_peak_evidence": 0.9985,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 99.08,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "1280x720"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_005",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2954,
+      "trufor_forgery_score": 0.6223,
+      "trufor_peak_evidence": 0.9984,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 57.61,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "720x480"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_006",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2177,
+      "trufor_forgery_score": 0.9053,
+      "trufor_peak_evidence": 0.9986,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 99.32,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "1280x720"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_007",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2655,
+      "trufor_forgery_score": 0.3344,
+      "trufor_peak_evidence": 0.9892,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 63.6,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "600x480"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_008",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.261,
+      "trufor_forgery_score": 0.1862,
+      "trufor_peak_evidence": 0.9931,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 20.76,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "640x480"
+    },
+    {
+      "sample_id": "FFPP_C23_ORIG_009",
+      "ground_truth": "AUTHENTIC",
+      "final_verdict": "LIKELY_MANIPULATED",
+      "failure_type": "FALSE_POSITIVE",
+      "failure_mechanism": "MECH_EDGE_TEXTURE_FALSE_ALARM",
+      "mechanism_notes": "High TruFor localized peak anomaly on authentic media against low global synthetic baseline.",
+      "univfd_synthetic_prob": 0.2906,
+      "trufor_forgery_score": 0.3822,
+      "trufor_peak_evidence": 0.9912,
+      "trufor_reliability": "HIGH",
+      "subject_overlap_pct": 20.43,
+      "video_persistence": true,
+      "fusion_rule_triggered": "UnivFD Global",
+      "quality_status": "GOOD",
+      "resolution": "640x480"
+    }
+  ]
+}

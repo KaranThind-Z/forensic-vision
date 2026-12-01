@@ -1,0 +1,23 @@
+{
+  "model_name": "XceptionNet",
+  "dataset": "FaceForensics++ C23",
+  "url": "https://github.com/SCLBD/DeepfakeBench/releases/download/v1.0.1/xception_best.pth",
+  "source_repo": "https://github.com/SCLBD/DeepfakeBench",
+  "release_tag": "v1.0.1",
+  "download_date": "2026-09-26",
+  "destination_path": "models/forensic/xception_ffpp_c23.pth",
+  "sha256": "dd61186f9ac8e99aae85982cae338b555dfaeef042f6b699e5a55cae3998ba47",
+  "file_size_bytes": 87763531,
+  "verified_against_published": true,
+  "architecture": {
+    "num_parameters": 21916755,
+    "state_dict_keys_count": 283,
+    "input_resolution": [299, 299],
+    "normalization": {
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "num_classes": 2,
+    "strict_load_verified": true
+  }
+}

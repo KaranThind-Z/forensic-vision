@@ -1,0 +1,34 @@
+{
+  "benchmark": "Phase 24 Held-Out Evaluation with Pre-scaling",
+  "timestamp": "2026-09-29 18:25:43",
+  "baseline_phase_22": {
+    "ffpp_c23_auc": 0.8981,
+    "celebdf_auc": 0.8365
+  },
+  "phase_24_results": {
+    "ffpp_c23": {
+      "roc_auc": 0.8981,
+      "roc_auc_ci_95": [
+        0.8533,
+        0.9429
+      ],
+      "null_control_mean_auc": 0.5363,
+      "determinism": "PASS"
+    },
+    "celebdf_v2": {
+      "roc_auc": 0.8365,
+      "roc_auc_ci_95": [
+        0.7804,
+        0.8926
+      ],
+      "null_control_mean_auc": 0.5374,
+      "determinism": "PASS"
+    }
+  },
+  "auc_regression_pts": 0.0,
+  "acceptance": {
+    "ffpp_within_1pt": true,
+    "celebdf_within_1pt": true,
+    "overall_accuracy_pass": true
+  }
+}

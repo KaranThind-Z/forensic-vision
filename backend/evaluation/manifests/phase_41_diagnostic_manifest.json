@@ -1,0 +1,4515 @@
+{
+  "manifest_name": "Phase 41 Comprehensive Diagnostic Benchmark Manifest",
+  "version": "1.0.0",
+  "total_samples": 500,
+  "domain_breakdown": {
+    "ffpp_heldout_authentic": 150,
+    "ffpp_heldout_deepfake": 100,
+    "df40_modern_ai": 100,
+    "stylegan_ood": 50,
+    "realworld_photos": 50,
+    "social_media_compressed": 50
+  },
+  "entries": [
+    {
+      "sample_id": "P41_FFPP_ORIG_500",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_500.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/500.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 500
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_501",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_501.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/501.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 501
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_502",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_502.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/502.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 502
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_503",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_503.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/503.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 503
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_504",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_504.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/504.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 504
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_505",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_505.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/505.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 505
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_506",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_506.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/506.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 506
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_507",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_507.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/507.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 507
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_508",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_508.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/508.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 508
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_509",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_509.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/509.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 509
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_510",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_510.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/510.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 510
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_511",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_511.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/511.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 511
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_512",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_512.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/512.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 512
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_513",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_513.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/513.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 513
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_514",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_514.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/514.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 514
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_515",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_515.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/515.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 515
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_516",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_516.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/516.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 516
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_517",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_517.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/517.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 517
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_518",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_518.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/518.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 518
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_519",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_519.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/519.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 519
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_520",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_520.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/520.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 520
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_521",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_521.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/521.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 521
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_522",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_522.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/522.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 522
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_523",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_523.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/523.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 523
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_524",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_524.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/524.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 524
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_525",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_525.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/525.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 525
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_526",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_526.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/526.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 526
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_527",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_527.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/527.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 527
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_528",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_528.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/528.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 528
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_529",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_529.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/529.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 529
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_530",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_530.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/530.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 530
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_531",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_531.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/531.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 531
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_532",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_532.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/532.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 532
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_533",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_533.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/533.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 533
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_534",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_534.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/534.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 534
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_535",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_535.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/535.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 535
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_536",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_536.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/536.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 536
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_537",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_537.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/537.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 537
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_538",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_538.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/538.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 538
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_539",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_539.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/539.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 539
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_540",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_540.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/540.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 540
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_541",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_541.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/541.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 541
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_542",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_542.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/542.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 542
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_543",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_543.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/543.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 543
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_544",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_544.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/544.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 544
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_545",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_545.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/545.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 545
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_546",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_546.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/546.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 546
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_547",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_547.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/547.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 547
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_548",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_548.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/548.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 548
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_549",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_549.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/549.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 549
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_550",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_550.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/550.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 550
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_551",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_551.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/551.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 551
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_552",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_552.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/552.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 552
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_553",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_553.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/553.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 553
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_554",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_554.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/554.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 554
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_555",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_555.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/555.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 555
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_556",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_556.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/556.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 556
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_557",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_557.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/557.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 557
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_558",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_558.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/558.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 558
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_559",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_559.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/559.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 559
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_560",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_560.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/560.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 560
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_561",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_561.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/561.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 561
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_562",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_562.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/562.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 562
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_563",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_563.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/563.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 563
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_564",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_564.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/564.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 564
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_565",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_565.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/565.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 565
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_566",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_566.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/566.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 566
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_567",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_567.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/567.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 567
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_568",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_568.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/568.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 568
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_569",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_569.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/569.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 569
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_570",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_570.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/570.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 570
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_571",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_571.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/571.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 571
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_572",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_572.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/572.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 572
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_573",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_573.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/573.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 573
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_574",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_574.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/574.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 574
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_575",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_575.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/575.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 575
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_576",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_576.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/576.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 576
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_577",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_577.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/577.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 577
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_578",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_578.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/578.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 578
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_579",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_579.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/579.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 579
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_580",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_580.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/580.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 580
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_581",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_581.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/581.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 581
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_582",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_582.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/582.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 582
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_583",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_583.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/583.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 583
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_584",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_584.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/584.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 584
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_585",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_585.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/585.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 585
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_586",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_586.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/586.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 586
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_587",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_587.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/587.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 587
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_588",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_588.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/588.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 588
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_589",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_589.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/589.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 589
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_590",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_590.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/590.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 590
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_591",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_591.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/591.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 591
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_592",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_592.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/592.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 592
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_593",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_593.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/593.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 593
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_594",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_594.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/594.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 594
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_595",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_595.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/595.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 595
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_596",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_596.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/596.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 596
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_597",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_597.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/597.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 597
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_598",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_598.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/598.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 598
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_599",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_599.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/599.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 599
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_600",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_600.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/600.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 600
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_601",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_601.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/601.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 601
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_602",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_602.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/602.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 602
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_603",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_603.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/603.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 603
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_604",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_604.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/604.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 604
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_605",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_605.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/605.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 605
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_606",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_606.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/606.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 606
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_607",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_607.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/607.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 607
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_608",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_608.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/608.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 608
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_609",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_609.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/609.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 609
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_610",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_610.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/610.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 610
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_611",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_611.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/611.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 611
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_612",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_612.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/612.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 612
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_613",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_613.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/613.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 613
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_614",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_614.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/614.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 614
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_615",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_615.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/615.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 615
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_616",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_616.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/616.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 616
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_617",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_617.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/617.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 617
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_618",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_618.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/618.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 618
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_619",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_619.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/619.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 619
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_620",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_620.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/620.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 620
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_621",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_621.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/621.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 621
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_622",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_622.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/622.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 622
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_623",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_623.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/623.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 623
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_624",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_624.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/624.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 624
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_625",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_625.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/625.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 625
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_626",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_626.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/626.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 626
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_627",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_627.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/627.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 627
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_628",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_628.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/628.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 628
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_629",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_629.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/629.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 629
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_630",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_630.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/630.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 630
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_631",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_631.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/631.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 631
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_632",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_632.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/632.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 632
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_633",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_633.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/633.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 633
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_634",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_634.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/634.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 634
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_635",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_635.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/635.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 635
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_636",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_636.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/636.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 636
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_637",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_637.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/637.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 637
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_638",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_638.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/638.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 638
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_639",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_639.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/639.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 639
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_640",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_640.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/640.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 640
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_641",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_641.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/641.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 641
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_642",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_642.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/642.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 642
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_643",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_643.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/643.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 643
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_644",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_644.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/644.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 644
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_645",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_645.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/645.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 645
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_646",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_646.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/646.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 646
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_647",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_647.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/647.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 647
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_648",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_648.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/648.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 648
+    },
+    {
+      "sample_id": "P41_FFPP_ORIG_649",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_orig_649.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/original/649.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Camera_Original",
+      "ground_truth": "AUTHENTIC",
+      "label": 0,
+      "actor_id": 649
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_500_592",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_500_592.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/500_592.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_502_504",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_502_504.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/502_504.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_503_756",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_503_756.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/503_756.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_504_502",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_504_502.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/504_502.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_505_600",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_505_600.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/505_600.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_508_831",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_508_831.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/508_831.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_509_525",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_509_525.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/509_525.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_510_528",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_510_528.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/510_528.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_515_519",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_515_519.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/515_519.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_516_555",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_516_555.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/516_555.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_517_521",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_517_521.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/517_521.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_519_515",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_519_515.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/519_515.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_520_542",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_520_542.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/520_542.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_521_517",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_521_517.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/521_517.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_523_541",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_523_541.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/523_541.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_524_580",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_524_580.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/524_580.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_525_509",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_525_509.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/525_509.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_528_510",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_528_510.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/528_510.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_529_633",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_529_633.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/529_633.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_DEEPFAKES_530_594",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_deepfakes_530_594.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Deepfakes/530_594.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Deepfakes",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Deepfakes"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_500_592",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_500_592.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/500_592.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_502_504",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_502_504.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/502_504.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_503_756",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_503_756.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/503_756.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_504_502",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_504_502.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/504_502.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_505_600",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_505_600.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/505_600.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_508_831",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_508_831.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/508_831.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_509_525",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_509_525.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/509_525.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_510_528",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_510_528.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/510_528.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_515_519",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_515_519.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/515_519.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_516_555",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_516_555.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/516_555.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_517_521",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_517_521.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/517_521.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_519_515",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_519_515.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/519_515.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_520_542",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_520_542.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/520_542.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_521_517",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_521_517.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/521_517.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_523_541",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_523_541.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/523_541.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_524_580",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_524_580.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/524_580.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_525_509",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_525_509.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/525_509.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_528_510",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_528_510.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/528_510.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_529_633",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_529_633.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/529_633.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACE2FACE_530_594",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_face2face_530_594.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/Face2Face/530_594.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "Face2Face",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "Face2Face"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_500_592",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_500_592.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/500_592.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_502_504",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_502_504.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/502_504.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_503_756",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_503_756.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/503_756.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_504_502",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_504_502.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/504_502.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_505_600",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_505_600.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/505_600.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_508_831",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_508_831.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/508_831.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_509_525",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_509_525.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/509_525.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_510_528",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_510_528.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/510_528.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_515_519",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_515_519.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/515_519.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_516_555",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_516_555.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/516_555.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_517_521",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_517_521.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/517_521.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_519_515",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_519_515.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/519_515.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_520_542",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_520_542.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/520_542.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_521_517",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_521_517.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/521_517.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_523_541",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_523_541.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/523_541.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_524_580",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_524_580.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/524_580.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_525_509",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_525_509.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/525_509.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_528_510",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_528_510.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/528_510.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_529_633",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_529_633.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/529_633.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESWAP_530_594",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceswap_530_594.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceSwap/530_594.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceSwap",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceSwap"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_500_592",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_500_592.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/500_592.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_502_504",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_502_504.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/502_504.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_503_756",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_503_756.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/503_756.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_504_502",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_504_502.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/504_502.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_505_600",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_505_600.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/505_600.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_508_831",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_508_831.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/508_831.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_509_525",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_509_525.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/509_525.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_510_528",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_510_528.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/510_528.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_515_519",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_515_519.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/515_519.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_516_555",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_516_555.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/516_555.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_517_521",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_517_521.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/517_521.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_519_515",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_519_515.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/519_515.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_520_542",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_520_542.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/520_542.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_521_517",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_521_517.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/521_517.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_523_541",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_523_541.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/523_541.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_524_580",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_524_580.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/524_580.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_525_509",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_525_509.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/525_509.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_528_510",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_528_510.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/528_510.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_529_633",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_529_633.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/529_633.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_NEURALTEXTURES_530_594",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_neuraltextures_530_594.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/NeuralTextures/530_594.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "NeuralTextures",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "NeuralTextures"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_500_592",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_500_592.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/500_592.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_502_504",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_502_504.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/502_504.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_503_756",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_503_756.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/503_756.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_504_502",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_504_502.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/504_502.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_505_600",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_505_600.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/505_600.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_508_831",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_508_831.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/508_831.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_509_525",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_509_525.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/509_525.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_510_528",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_510_528.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/510_528.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_515_519",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_515_519.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/515_519.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_516_555",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_516_555.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/516_555.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_517_521",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_517_521.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/517_521.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_519_515",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_519_515.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/519_515.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_520_542",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_520_542.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/520_542.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_521_517",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_521_517.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/521_517.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_523_541",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_523_541.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/523_541.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_524_580",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_524_580.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/524_580.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_525_509",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_525_509.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/525_509.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_528_510",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_528_510.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/528_510.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_529_633",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_529_633.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/529_633.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_FFPP_FACESHIFTER_530_594",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/ffpp_faceshifter_530_594.jpg",
+      "source_media": "D:/AutoCAD 2022/archive/FaceForensics++_C23/FaceShifter/530_594.mp4",
+      "domain": "FFPP_Heldout",
+      "technique": "FaceShifter",
+      "ground_truth": "MANIPULATED",
+      "label": 1,
+      "family": "FaceShifter"
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_000",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/001DDU0NI4.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_001",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/002KDWZBHU.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_002",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/002PMM0QG9.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_003",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/002TJAKUYX.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_004",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/003IRD4LS5.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_005",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00A0WLZE5X.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_006",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00AUP94LQS.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_007",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00B4R41FLE.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_008",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00C64W8TYZ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_009",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00CB415UQ7.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_010",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00ELJIYESN.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_011",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00ELSET7NI.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_012",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00G7CTY1FF.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_013",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00GO3W8WCY.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_014",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00GYML2PNL.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_015",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00HZSJQ99D.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_016",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00JC8ESFO5.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_017",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00M23E4K4I.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_018",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00NDQUECJA.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_MIDJOURNEY_019",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00NEVKRNFZ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "Midjourney",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_000",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00NVFY3Y64.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_001",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00NZWX01HF.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_002",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00ONA5N3VR.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_003",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00P2LUXJW3.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_004",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00PYA83V1P.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_005",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00QZ9OQ733.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_006",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00S2D5CDKQ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_007",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00TMYXA5DF.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_008",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00TN6MYLOE.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_009",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00UBMGCRGR.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_010",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00V98STKS1.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_011",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00XN46VW5G.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_012",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/00Y1BXXWM2.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_013",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01A68PBQYP.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_014",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01APKJ1WLK.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_015",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01AV0VOUAX.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_016",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01CSPULCOW.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_017",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01H47SC7ON.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_018",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01HUIAWIOM.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_DALLE_3_019",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01HYNP6M67.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "DALLE_3",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_000",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01I9EL2G0I.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_001",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01IIBDIPSS.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_002",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01JB1ZI4VZ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_003",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01L86ORZ10.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_004",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01N5I6ZKOH.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_005",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01PC1U2LDY.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_006",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01PGW4LBRJ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_007",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01Q46DK7EP.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_008",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01Q4I7HMNL.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_009",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01R3N4195O.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_010",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01RNCNP0M5.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_011",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01THSKAAU5.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_012",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01TLT6JPSK.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_013",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01TQHXIHET.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_014",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01TTMTHTCW.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_015",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01UROTRG1Y.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_016",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01V3KXRA0T.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_017",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01VV22XXKG.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_018",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01WIL4POL6.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_STABLEDIFFUSION_019",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01XW0BTXRK.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "StableDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_000",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01Y75WNW8X.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_001",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01YB647TLZ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_002",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/01Z8WD996A.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_003",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02D9DUVM04.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_004",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02DSE5U804.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_005",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02FLCBDAGA.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_006",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02FQA8738W.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_007",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02GWGTZU59.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_008",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02I7PF4RBV.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_009",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02IFZQLKLG.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_010",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02IGXFVRAQ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_011",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02JEFNOGD4.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_012",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02K1YOKFOA.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_013",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02K36SIMUI.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_014",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02KUD3O15K.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_015",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02P5FJ8I1D.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_016",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02Q9VQSTFT.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_017",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02QR3HTRQJ.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_018",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02S93BS396.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_LATENTDIFFUSION_019",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02S9HYYXM0.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "LatentDiffusion",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_000",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02SGKRWC2M.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_001",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02SHH5LT0P.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_002",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02UU4XQZQ3.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_003",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02VVQ8EUPO.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_004",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02W237BTME.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_005",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02W69XBIS3.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_006",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02W7568NA2.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_007",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02X1Y827VY.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_008",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02X326TGHN.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_009",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02XOZ8D2GM.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_010",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02YB6ET13V.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_011",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/02ZD3DCZUO.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_012",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03B31BUXHR.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_013",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03CRFQ82RO.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_014",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03DKOSNW8S.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_015",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03EDDIK6UX.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_016",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03EG3IN9KA.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_017",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03EZPUXP7Y.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_018",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03FJQY19LW.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_DF40_INSTANTID_MODERN_019",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03HFJLWDFM.jpg",
+      "domain": "DF40_Modern_AI",
+      "technique": "InstantID_Modern",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_000",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03ICKBS17S.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_001",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/03IXLO9KW2.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_002",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A05HOR94C.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_003",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A0IAK9X2W.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_004",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A2773S7ZX.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_005",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A32S7HAA9.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_006",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A4922JAK9.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_007",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A52ADV5M5.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_008",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A53VI57MP.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_009",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A5HZJG7ZQ.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_010",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A7043GFJA.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_011",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0A93USXUHR.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_012",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AA5DLE3RL.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_013",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AAL138YM3.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_014",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AAY6DBXJA.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_015",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AAZGFNCB1.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_016",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AC8YPJO06.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_017",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AFCORCTG3.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_018",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AFDSP8FHN.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_019",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AFMUQURL6.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_020",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AHL98NI7Q.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_021",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AIBUENHZT.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_022",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AIFZB4IE6.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_023",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AJ9686EX0.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_024",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AJ9SDYUL5.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_025",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AKOB1K3ZH.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_026",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AMO1SB5CD.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_027",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0ANYC3AEN8.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_028",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AOS90ACZ0.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_029",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AQEIBRSIT.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_030",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AQEWAAR2I.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_031",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AREP3D2QH.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_032",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0ARLZFGN0B.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_033",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AS16QER71.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_034",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AVBZYCGE9.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_035",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AWDJI25RA.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_036",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AX7T4WQ9M.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_037",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AXHHERY5S.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_038",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AXST11X3J.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_039",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AY05JO3BI.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_040",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0AZIV8J8A7.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_041",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B1802D9EH.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_042",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B66QSA6YR.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_043",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B85575QHS.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_044",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B8BMXPG7V.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_045",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B925CPFSK.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_046",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B96Q8K85K.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_047",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0B9YONMNWF.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_048",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0BBNVDM688.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_STYLEGAN_049",
+      "file_path": "D:/movies/archive/Final Dataset/Fake/0BCKW9HHGW.jpg",
+      "domain": "StyleGAN_OOD",
+      "technique": "StyleGAN2_ADA",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_000",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/010010bc6cd44f558a74a34356459522_WIN_20260728_11_20_19_Pro.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_001",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/01bdb1d90e6a4ddc8055e891c5175252_fusion_test_image.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_002",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/04a124662de049e6a4b4f4a0a78ab9f4_5afc2c2e7ae941e2a0e0deb75be5859c_df1.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_003",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/04f03880d38e44adb1a6bd80affa4d7b_IMG-20250106-WA0011jk.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_004",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/060a0c3417a446bd982cd1cb4adca862_IMG-20250106-WA0011jk.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_005",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/078795d76ca14c3caccb8abef325c31a_test_valid.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_006",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/0945f73d4169416caf7b798ad908f190_5afc2c2e7ae941e2a0e0deb75be5859c_df1.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_007",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/0a8c23107ea746228b69f29e9ed59e76_spliced.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_008",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/0d23367ab0d64a36ac7944e1bf5d0d24_0a8c23107ea746228b69f29e9ed59e76_spliced.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_009",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/0db698b81ba04dec84ee71f50ec729e6_fusion_test_image.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_010",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/0ec23e9182294afabda31e7057ad75e9_WIN_20260728_11_20_18_Pro.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_011",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/1146eec1df5340d39e48fa3fa2a11836_WIN_20260728_11_20_19_Pro.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_012",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/123b14a700434ef4b61fc64c36af2801_solid_black.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_013",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/1255741fa42a419a9295376bea8a2e48_solid_white.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_014",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/1445b96e17484df18e278f0ab6ce8637_4d0657120b8c4bdf80857a5ec9c6a619_IMG-20250106-WA0011jk.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_015",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/16f2a4b5f2994f9896909027ba8b5b01_220f4297669341da8274ed17bc829f13_2c6d70b919194872a1b6ca62d365d2a8_id0_id9_0002_face_973.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_016",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/170a850a823c4e21a017fae640e07f02_04f03880d38e44adb1a6bd80affa4d7b_IMG-20250106-WA0011jk.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_017",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/17ec1af4fe124638852b405551c0b2df_WIN_20260728_11_20_14_Pro.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_018",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/199c12e55e6848898569d9f7e1d3eb4f_000110004.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_019",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/1b50052e7c94480f9c01710c2ffbae3f_df1.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_020",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/1c79150555dd4f6e8716e7eb1d6d3b73_test_disabled_cam.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_021",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/1f45e7a8996a40cca61243528356be49_WIN_20260728_11_20_19_Pro.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_022",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/2165954563c54af89177d7088be6240a_natural_scene.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_023",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/220f4297669341da8274ed17bc829f13_2c6d70b919194872a1b6ca62d365d2a8_id0_id9_0002_face_973.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_UPLOAD_024",
+      "file_path": "E:/Uni,DF/forensic-vision/uploads/images/27ade1b1e55a49d4bf07533c0aed7c9e_solid_white.png",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Upload",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_000",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00000.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_001",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00002.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_002",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00003.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_003",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00006.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_004",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00009.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_005",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00010.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_006",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00011.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_007",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00012.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_008",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00013.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_009",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00014.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_010",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00015.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_011",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00017.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_012",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00018.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_013",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00019.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_014",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00021.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_015",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00022.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_016",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00027.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_017",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00029.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_018",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00030.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_019",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00031.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_020",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00033.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_021",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00035.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_022",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00036.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_023",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00038.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_REALWORLD_REF_024",
+      "file_path": "D:/movies/archive/Final Dataset/Real/00040.jpg",
+      "domain": "RealWorld_Photos",
+      "technique": "Camera_Original_Reference",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_000",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_000.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_001",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_001.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_002",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_002.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_003",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_003.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_004",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_004.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_005",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_005.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_006",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_006.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_007",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_007.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_008",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_008.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_009",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_009.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_010",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_010.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_011",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_011.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_012",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_012.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_013",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_013.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_014",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_014.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_015",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_015.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_016",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_016.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_017",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_017.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_018",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_018.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_019",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_019.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_020",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_020.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_021",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_021.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_022",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_022.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_023",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_023.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_REAL_024",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_real_024.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Real",
+      "ground_truth": "AUTHENTIC",
+      "label": 0
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_000",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_000.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_001",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_001.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_002",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_002.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_003",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_003.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_004",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_004.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_005",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_005.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_006",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_006.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_007",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_007.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_008",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_008.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_009",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_009.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_010",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_010.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_011",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_011.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_012",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_012.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_013",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_013.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_014",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_014.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_015",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_015.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_016",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_016.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_017",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_017.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_018",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_018.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_019",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_019.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_020",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_020.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_021",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_021.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_022",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_022.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_023",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_023.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    },
+    {
+      "sample_id": "P41_SOCIAL_COMP_FAKE_024",
+      "file_path": "E:/Uni,DF/forensic-vision/data/diagnostic_dataset/social_comp_fake_024.jpg",
+      "domain": "SocialMedia_Compressed",
+      "technique": "JPEG_Chroma_Subsampled_Fake",
+      "ground_truth": "MANIPULATED",
+      "label": 1
+    }
+  ]
+}

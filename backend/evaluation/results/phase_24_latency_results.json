@@ -1,0 +1,29 @@
+{
+  "benchmark": "Phase 24 Latency and Memory Profile with Pre-scaling",
+  "timestamp": "2026-09-29 18:23:58",
+  "preprocessing_max_dim": 1024,
+  "image_latency": {
+    "p95_before_sec": 23.53,
+    "mean_sec": 6.442,
+    "median_sec": 6.443,
+    "p95_sec": 6.578,
+    "min_sec": 6.253,
+    "max_sec": 6.595
+  },
+  "video_latency": {
+    "mean_sec": 10.811,
+    "median_sec": 8.171,
+    "p95_sec": 22.528
+  },
+  "memory_profile": {
+    "peak_vram_gb": 0.0,
+    "peak_ram_gb": 2.651,
+    "total_vram_gb": 0.0
+  },
+  "acceptance_criteria": {
+    "image_p95_le_8s": true,
+    "video_p95_le_45s": true,
+    "peak_vram_le_3_5gb": true,
+    "overall_pass": true
+  }
+}

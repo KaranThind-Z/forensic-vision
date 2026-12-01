@@ -1,0 +1,6 @@
+{
+  "clip_ood_detector_added": true,
+  "fusion_safety_gate_updated": true,
+  "ui_ood_badge_updated": true,
+  "tests_passing": true
+}

@@ -1,0 +1,154 @@
+{
+  "benchmark": "Phase 23 Compression Robustness Sweep",
+  "timestamp": "2026-09-26 15:08:33",
+  "baseline_auc": 0.8981,
+  "crf_levels": [
+    18,
+    23,
+    28,
+    33,
+    38
+  ],
+  "n_samples_per_crf": 40,
+  "metrics_per_crf": {
+    "crf18": {
+      "test_name": "CRF_18",
+      "n_samples": 40,
+      "auc": 0.985,
+      "ci_95": [
+        0.946,
+        1.0
+      ],
+      "mean_authentic": 0.2715,
+      "mean_fake": 0.8412,
+      "separation": 0.5696,
+      "accuracy": 0.925,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.5142,
+      "null_control_runs": [
+        0.6275,
+        0.355,
+        0.56
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.8125,
+        "cal_trufor": 0.475,
+        "cal_xception_score": 0.9775
+      },
+      "determinism_pass": true
+    },
+    "crf23": {
+      "test_name": "CRF_23",
+      "n_samples": 40,
+      "auc": 0.99,
+      "ci_95": [
+        0.9582,
+        1.0
+      ],
+      "mean_authentic": 0.2518,
+      "mean_fake": 0.8307,
+      "separation": 0.5788,
+      "accuracy": 0.9,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.5217,
+      "null_control_runs": [
+        0.6375,
+        0.3675,
+        0.56
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.78,
+        "cal_trufor": 0.44,
+        "cal_xception_score": 0.98
+      },
+      "determinism_pass": true
+    },
+    "crf28": {
+      "test_name": "CRF_28",
+      "n_samples": 40,
+      "auc": 0.9925,
+      "ci_95": [
+        0.965,
+        1.0
+      ],
+      "mean_authentic": 0.2733,
+      "mean_fake": 0.851,
+      "separation": 0.5777,
+      "accuracy": 0.95,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.4967,
+      "null_control_runs": [
+        0.47,
+        0.5325,
+        0.4875
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.8562,
+        "cal_trufor": 0.4675,
+        "cal_xception_score": 0.975
+      },
+      "determinism_pass": true
+    },
+    "crf33": {
+      "test_name": "CRF_33",
+      "n_samples": 40,
+      "auc": 0.975,
+      "ci_95": [
+        0.9246,
+        1.0
+      ],
+      "mean_authentic": 0.3346,
+      "mean_fake": 0.8321,
+      "separation": 0.4975,
+      "accuracy": 0.9,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.4975,
+      "null_control_runs": [
+        0.5975,
+        0.3875,
+        0.5075
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.755,
+        "cal_trufor": 0.4075,
+        "cal_xception_score": 0.9275
+      },
+      "determinism_pass": true
+    },
+    "crf38": {
+      "test_name": "CRF_38",
+      "n_samples": 40,
+      "auc": 0.92,
+      "ci_95": [
+        0.8298,
+        1.0
+      ],
+      "mean_authentic": 0.3847,
+      "mean_fake": 0.8303,
+      "separation": 0.4455,
+      "accuracy": 0.875,
+      "threshold": 0.52,
+      "null_control_mean_auc": 0.4575,
+      "null_control_runs": [
+        0.5425,
+        0.325,
+        0.505
+      ],
+      "detector_aucs": {
+        "cal_gend": 0.7788,
+        "cal_trufor": 0.3875,
+        "cal_xception_score": 0.87
+      },
+      "determinism_pass": true
+    }
+  },
+  "acceptance_criteria": {
+    "crf18_within_5pts": true,
+    "crf23_within_5pts": true,
+    "crf28_ge_75": true,
+    "crf33_ge_75": true,
+    "crf38_ge_65": true,
+    "crf23_ge_80": true,
+    "overall_pass": true
+  }
+}

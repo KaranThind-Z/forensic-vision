@@ -1,0 +1,14 @@
+{
+  "report_title": "DeepShield AI \u2014 Progress Report II",
+  "format": "docx",
+  "total_words": 4477,
+  "estimated_pages": 36,
+  "target_pages": "35-40",
+  "chapters": 10,
+  "tables": 13,
+  "diagrams": 3,
+  "references": 15,
+  "markdown_artifacts_present": false,
+  "generated_at": "2026-10-04T19:42:52.943652",
+  "output_path": "backend\\evaluation\\reports\\DeepShield_Progress_Report_II.docx"
+}

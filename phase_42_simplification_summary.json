@@ -1,0 +1,26 @@
+{
+  "fusion_mode": "simple_average_univfd_gend",
+  "old_accuracy": 0.25,
+  "new_accuracy": 0.71,
+  "new_accuracy_heldout_test": 0.7167,
+  "old_auc": 0.634,
+  "new_auc": 0.8025,
+  "new_auc_heldout_test": 0.8353,
+  "old_fpr": 0.26,
+  "new_fpr": 0.0978,
+  "new_fpr_heldout_test": 0.0963,
+  "threshold": 0.1776,
+  "models_removed": [
+    "xception",
+    "efficientnet",
+    "wavelet_clip",
+    "meta_classifier",
+    "ood_gate"
+  ],
+  "models_kept": [
+    "univfd",
+    "gend",
+    "trufor_localization_only"
+  ],
+  "shipped": true
+}
